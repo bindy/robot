@@ -1,0 +1,36 @@
+{
+  "id": "page", "name": "穿越周期", "component": "sceneContainer", "version": 1,
+  "theme": {"ink": "#0C2338", "paper": "#FFF3D9", "accent": "#FF693C", "text": "#FFFFFF"},
+  "layout": "vertical", "height": "auto", "gap": 0, "padding": [0,0], "clip": true, "color": "$ink",
+  "children": [
+    {
+      "id": "cover", "name": "封面", "component": "sceneContainer", "layout": "vertical",
+      "color": "$paper", "clip": true,
+      "children": [
+        {
+          "id": "heading", "name": "标题组", "component": "sceneContainer", "layout": "vertical",
+          "padding": [26,26,0,26], "gap": 6,
+          "children": [
+            {"id":"label","name":"栏目名","component":"text","text":"投 教 手 记    /    INVESTMENT NOTES","size":11,"weight":700,"color":"$ink"},
+            {"id":"title","name":"主标题","component":"text","text":"穿越周期","size":64,"weight":900,"tracking":3,"lineHeight":1.23,"color":"$ink",
+              "responsive":[{"min":0,"max":364,"size":52},{"min":640,"size":80}]},
+            {"id":"english","name":"英文副标题","component":"text","text":"Beyond the Cycle","font":"serif","italic":true,"size":24,"lineHeight":1.1,"color":"$ink"}
+          ],
+          "decorations":[{"id":"issue","name":"期号","component":"text","text":"VOL. 01","size":11,"weight":700,"tracking":1,"anchor":"top-right","offset":[-26,26],"color":"$ink"}]
+        },
+        {"id":"mountains","name":"日升山海","component":"art","preset":"mountains","height":270,"color":"$ink","accent":"$accent",
+          "responsive":[{"min":640,"height":325}]}
+      ]
+    },
+    {
+      "id": "story", "name":"导读", "component":"sceneContainer","layout":"vertical","gap":12,"padding":[8,28,30,28],
+      "responsive":[{"min":640,"layout":"grid","columns":2,"padding":[14,40,38,40],"gap":24}],
+      "children":[
+        {"id":"intro","name":"导读标题","component":"text","text":"在波动中，看见长期价值","size":23,"weight":700,"lineHeight":1.4,"color":"$text"},
+        {"id":"copy","name":"正文","component":"text","text":"市场起伏如同山峦。拉长时间的尺度，换一个视角，重新认识投资中的周期与风险。","size":14,"lineHeight":1.85,"color":"#CBD6DF"},
+        {"id":"cta","name":"阅读按钮","component":"text","text":"开始阅读　 ↗","size":14,"weight":700,"lineHeight":1.4,"color":"$ink","fill":"$accent","padding":[12,22],"radius":26,"width":146,"align":"center"}
+      ],
+      "decorations":[{"id":"contour","name":"等高线","component":"art","preset":"contours","color":"$paper","width":156,"height":106,"anchor":"bottom-right","opacity":0.28}]
+    }
+  ]
+}

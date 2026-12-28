@@ -1,0 +1,218 @@
+#shaderOpen {
+  gap: 6px;
+  color: #454460;
+  margin-right: 5px;
+}
+#shaderOpen svg,
+.fxLink {
+  color: var(--accent);
+}
+#shaderOpen.isOn,
+#editShader,
+.fxBadge {
+  background: var(--active);
+  color: var(--accent);
+}
+.fxBadge {
+  padding: 2px 7px;
+  font-size: 11px;
+  border-radius: 6px;
+}
+.fxLink {
+  padding: 3px 5px;
+  font-size: 12px;
+}
+.shaderGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+.shaderGrid button {
+  border: 1px solid var(--line);
+  flex-direction: column;
+  font-size: 11px;
+  padding: 3px 3px 5px;
+  gap: 4px;
+}
+.shaderGrid button[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--active);
+  font-weight: 600;
+}
+.shaderGrid img {
+  border-radius: 4px;
+  width: 100%;
+  aspect-ratio: 1.65;
+  object-fit: cover;
+}
+.shaderGrid #resetEffect {
+  background: var(--soft);
+  color: var(--dim);
+  gap: 12px;
+}
+#resetEffect:hover {
+  color: var(--accent);
+}
+.shaderSwatches {
+  display: flex;
+  gap: 6px;
+}
+.shaderSwatches input[type='color'] {
+  appearance: none;
+  border: 1px solid #0001;
+  padding: 0;
+  border-radius: 6px;
+  background: white;
+  overflow: hidden;
+  min-width: 0;
+  flex: 1;
+  height: 32px;
+  cursor: pointer;
+}
+.shaderSwatches input::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+.shaderSwatches input::-webkit-color-swatch {
+  border: none;
+}
+#inspector .shaderParam {
+  gap: 7px;
+  font-size: 12px;
+  color: var(--dim);
+}
+#inspector .shaderParam input[type='range'] {
+  flex: 1;
+  min-width: 40px;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--accent);
+}
+#inspector .shaderParam input[type='number'] {
+  padding: 5px 2px 5px 5px;
+  width: 60px;
+  font-size: 12px;
+}
+#saveShader,
+#watchShader {
+  padding: 7px;
+  font-size: 12px;
+  flex: 1;
+}
+@media (max-width: 1320px) {
+  header {
+    gap: 2px;
+    padding-inline: 10px;
+  }
+  header button {
+    padding: 6px;
+  }
+  #shaderOpen,
+  #interactionOpen,
+  #directorOpen,
+  #graphicsOpen,
+  #composerOpen {
+    margin-right: 0;
+    gap: 4px;
+  }
+}
+@media (max-width: 1160px) {
+  header .version,
+  header .slash,
+  header .product {
+    display: none;
+  }
+}
+@media (max-width: 1010px) {
+  header
+    button:is(
+      #shaderOpen,
+      #interactionOpen,
+      #directorOpen,
+      #graphicsOpen,
+      #composerOpen,
+      #libraryOpen
+    )
+    svg {
+    display: none;
+  }
+}
+@media (max-width: 840px) {
+  header .brand {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 750px) {
+  header button:is(#shaderOpen, #interactionOpen, #directorOpen, #graphicsOpen, #composerOpen) {
+    font-size: 0;
+    gap: 0;
+  }
+  header
+    button:is(#shaderOpen, #interactionOpen, #directorOpen, #graphicsOpen, #composerOpen)::after {
+    font-size: 12px;
+  }
+  #shaderOpen:after {
+    content: '特效';
+  }
+  #interactionOpen:after {
+    content: '交互';
+  }
+  #directorOpen:after {
+    content: '动效';
+  }
+  #graphicsOpen:after {
+    content: '图形';
+  }
+  #composerOpen:after {
+    content: '合成';
+  }
+}
+@media (max-width: 540px) {
+  header .brand {
+    display: none;
+  }
+  header {
+    padding: 0 4px;
+    gap: 0;
+  }
+  header button,
+  #shaderOpen,
+  #interactionOpen {
+    padding: 6px 4px;
+  }
+}
+@media (max-width: 416px) {
+  header #export {
+    padding: 6px;
+    font-size: 0;
+    gap: 0;
+  }
+  header #export svg {
+    display: block;
+  }
+  header #libraryOpen {
+    font-size: 12px;
+  }
+}
+@media (max-width: 350px) {
+  header button,
+  #shaderOpen,
+  #interactionOpen {
+    padding: 6px 2px;
+  }
+}
+@media (max-width: 1000px) {
+  #filters {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 440px) {
+  #editShader {
+    font-size: 12px;
+    padding: 4px;
+  }
+  #editShader svg {
+    display: none;
+  }
+}

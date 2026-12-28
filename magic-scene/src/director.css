@@ -1,0 +1,498 @@
+#directorOpen {
+  color: #454460;
+  gap: 7px;
+  margin-right: 6px;
+}
+#directorOpen svg,
+.directorTitle svg {
+  color: var(--accent);
+}
+#directorOpen.isOn,
+#focusLayer[aria-pressed='true'],
+#addTrack,
+#watch {
+  background: var(--active);
+  color: var(--accent);
+}
+#director {
+  --progress: 0%;
+  --division: 12.5%;
+  --label: 188px;
+  background: #fff;
+  min-width: 0;
+  border-top: 1px solid #dfe1ec;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 -4px 12px #17174703;
+  position: relative;
+  z-index: 5;
+}
+.transport {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 54px;
+  padding: 0 15px;
+  border-bottom: 1px solid var(--line);
+}
+.transport button {
+  font-size: 12px;
+  gap: 4px;
+  padding: 6px 9px;
+}
+#timelinePlay {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background: var(--accent);
+  color: white;
+  border-radius: 50%;
+  padding: 0;
+}
+#timelinePlay:hover {
+  background: #4244cb;
+}
+#timelineReset {
+  padding: 5px;
+}
+#timelineTime,
+#timelineLength {
+  font:
+    500 12px ui-monospace,
+    monospace;
+  white-space: nowrap;
+}
+#timelineTime {
+  color: var(--accent);
+  font-weight: 650;
+}
+#timelineLength {
+  color: var(--dim);
+}
+#watch {
+  background: #5556db;
+  color: white;
+}
+#watch:hover {
+  background: #4244cb;
+}
+#ruler,
+.lane {
+  display: grid;
+  grid-template-columns: var(--label) 1fr;
+  align-items: stretch;
+  padding-right: 16px;
+}
+#ruler {
+  height: 32px;
+  align-items: stretch;
+  border-bottom: 1px solid var(--line);
+  background: #fafaff;
+  user-select: none;
+}
+#ticks {
+  position: relative;
+  border-left: 1px solid var(--line);
+  background: repeating-linear-gradient(
+      90deg,
+      #c6c8dc 0 1px,
+      transparent 1px calc(var(--division) / 5)
+    )
+    bottom/100% 5px no-repeat;
+}
+#ticks span {
+  position: absolute;
+  font:
+    11px ui-monospace,
+    monospace;
+  color: #72758b;
+  top: 5px;
+  transform: translateX(-50%);
+}
+#ticks span:first-child {
+  transform: translateX(4px);
+}
+#ticks span:last-of-type {
+  transform: translateX(-100%);
+}
+#ticks:before,
+.trackLine:after {
+  position: absolute;
+  content: '';
+  width: 1.5px;
+  background: #f04e69;
+  left: var(--progress);
+  top: 0;
+  bottom: -1px;
+  z-index: 3;
+  pointer-events: none;
+}
+#ticks:before {
+  top: 20px;
+}
+#ticks:after {
+  content: '';
+  position: absolute;
+  z-index: 4;
+  top: 19px;
+  left: var(--progress);
+  width: 11px;
+  height: 12px;
+  border-radius: 1px;
+  background: #f04e69;
+  clip-path: polygon(0 0, 100% 0, 100% 64%, 50% 100%, 0 64%);
+  transform: translateX(-43%);
+  pointer-events: none;
+}
+#seek {
+  opacity: 0;
+  cursor: ew-resize;
+  position: absolute;
+  inset: 0 -8px;
+  width: calc(100% + 16px);
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+#ticks:focus-within {
+  outline: 2px solid #bcb9fa;
+}
+#laneCount {
+  margin: auto 16px;
+  color: var(--dim);
+}
+#lanes {
+  height: clamp(120px, 20vh, 220px);
+  overflow: auto;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+}
+#lanes::-webkit-scrollbar {
+  display: none;
+}
+.lane {
+  height: 34px;
+  border-bottom: 1px solid #eeeff7;
+}
+.lane.chosen {
+  background: #f1f2ff;
+}
+.laneName {
+  gap: 8px;
+  padding: 0 12px 0 15px;
+  min-width: 0;
+  justify-content: start;
+  font-weight: 500;
+  text-align: left;
+  font-size: 12px;
+}
+.laneName i,
+.trackDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--track);
+  flex-shrink: 0;
+}
+.laneName span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.laneName small {
+  color: #777a90;
+  margin-left: auto;
+  font-size: 11px;
+}
+.lane.chosen .laneName {
+  color: var(--accent);
+}
+.trackLine {
+  border-left: 1px solid var(--line);
+  position: relative;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 calc(var(--division) - 1px),
+    #eaeaf4 calc(var(--division) - 1px) var(--division)
+  );
+  cursor: crosshair;
+  min-width: 0;
+}
+.clip {
+  display: block;
+  height: 22px;
+  position: absolute;
+  top: 5px;
+  border-radius: 5px;
+  min-width: 4px;
+  cursor: grab;
+  text-align: center;
+  touch-action: none;
+  padding: 0;
+  container-type: inline-size;
+  font:
+    500 10px ui-monospace,
+    monospace;
+  color: var(--track);
+  background: color-mix(in srgb, var(--track) 17%, white);
+  border: 1px solid color-mix(in srgb, var(--track) 36%, white);
+}
+.clip:hover:not(:disabled),
+.chosen .clip {
+  background: var(--track);
+  border-color: var(--track);
+  color: white;
+}
+.clip:active {
+  cursor: grabbing;
+}
+.clip span {
+  display: block;
+  margin: 0 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  pointer-events: none;
+}
+@container (width < 66px) {
+  .clip span {
+    display: none;
+  }
+}
+.shortProperty {
+  display: none;
+}
+.clip i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: min(9px, 32%);
+  cursor: ew-resize;
+  display: grid;
+  place-items: center;
+}
+.clip i:before {
+  content: '';
+  width: 2px;
+  height: 10px;
+  background: currentColor;
+  opacity: 0.7;
+  border-radius: 1px;
+}
+.clip i:last-child {
+  left: auto;
+  right: 0;
+}
+.muted .clip,
+.muted .laneName {
+  opacity: 0.4;
+}
+.emptyTracks {
+  padding: 22px 16px;
+  color: var(--dim);
+}
+.collapsed #ruler,
+.collapsed #lanes {
+  display: none;
+}
+#filmDialog {
+  width: min(95vw, 410px);
+  max-width: 100%;
+  height: min(92dvh, 875px);
+  display: none;
+}
+#filmDialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+#filmDialog .close {
+  position: static;
+}
+#filmDialog .transport {
+  flex-shrink: 0;
+}
+#film {
+  border: 0;
+  display: block;
+  width: 100%;
+  flex: 1;
+  background: #050828;
+}
+.directorTitle h3 {
+  font-size: 15px;
+}
+#inspector .row .trackDot ~ label.check {
+  flex: none;
+}
+#director.collapsed .transport {
+  border-bottom: 0;
+}
+@media (max-width: 1080px) {
+  header {
+    padding: 0 10px;
+    gap: 2px;
+  }
+  header button {
+    padding: 7px 6px;
+  }
+  #composerOpen,
+  #graphicsOpen,
+  #directorOpen {
+    margin: 0;
+  }
+  .version {
+    display: none;
+  }
+  #director {
+    --label: 138px;
+  }
+  .laneName {
+    padding: 0 7px;
+    gap: 5px;
+  }
+  .transport {
+    padding: 0 7px;
+    gap: 5px;
+  }
+  .transport button {
+    padding: 5px;
+  }
+  #timelineLength {
+    display: none;
+  }
+  .tabs {
+    gap: 12px;
+  }
+}
+@media (min-width: 881px) and (max-width: 1025px) {
+  #director {
+    --label: 102px;
+  }
+  .laneName small,
+  #focusLayer svg,
+  #addTrack svg,
+  #watch svg {
+    display: none;
+  }
+  .laneName .shortProperty {
+    display: inline;
+    font-size: 10px;
+  }
+}
+@media (max-width: 835px) {
+  header .slash,
+  header .product {
+    display: none;
+  }
+}
+@media (max-width: 710px) {
+  #directorOpen {
+    font-size: 12px;
+    padding: 5px;
+  }
+  #directorOpen svg {
+    display: none;
+  }
+  .laneName small {
+    display: none;
+  }
+  .laneName .shortProperty {
+    display: inline;
+    font-size: 10px;
+  }
+  #director {
+    --label: 108px;
+  }
+  #lanes {
+    height: clamp(80px, 15dvh, 145px);
+  }
+  .transport {
+    height: 43px;
+  }
+  #focusLayer svg,
+  #watch svg,
+  #addTrack svg {
+    display: none;
+  }
+  #timelinePlay {
+    width: 28px;
+    height: 28px;
+  }
+  #timelineTime {
+    font-size: 11px;
+  }
+  #ticks span {
+    font-size: 10px;
+  }
+  .clip {
+    font-size: 9px;
+  }
+}
+@media (max-width: 535px) {
+  header {
+    padding: 0 6px;
+  }
+  header .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  #directorOpen,
+  #graphicsOpen,
+  #composerOpen,
+  #libraryOpen {
+    padding: 4px;
+  }
+  header #export {
+    padding: 6px;
+    margin: 0;
+    font-size: 11px;
+  }
+  header #export svg {
+    display: none;
+  }
+}
+@media (max-width: 439px) {
+  header .brand {
+    display: none;
+  }
+  header {
+    padding: 0 4px;
+    gap: 0;
+  }
+  header button {
+    padding: 5px 4px;
+  }
+  #directorOpen,
+  #graphicsOpen,
+  #composerOpen,
+  #libraryOpen {
+    padding: 4px 3px;
+  }
+  header .grow {
+    display: none;
+  }
+  header {
+    justify-content: space-between;
+  }
+}
+@media (max-width: 374px) {
+  header #redo {
+    display: none;
+  }
+  .transport {
+    gap: 1px;
+  }
+  .transport button {
+    font-size: 11px;
+  }
+}
+@media (max-height: 520px) {
+  #lanes {
+    height: 62px;
+  }
+  .transport {
+    height: 37px;
+  }
+  #ruler {
+    height: 24px;
+  }
+}

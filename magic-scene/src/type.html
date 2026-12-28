@@ -1,0 +1,91 @@
+<section id="typeLab" hidden aria-label="魔方艺术字工坊">
+  <div class="tyMast">
+    <div class="tyInner">
+      <svg width="36" height="36" viewBox="-22 -22 44 44" fill="#ee482c" aria-hidden="true">
+        <path
+          id="tyMark"
+          d="M-4 -21H4L3 -6L11 -18L18 -11L6 -3L21 -4V4L6 3L18 11L11 18L3 6L4 21H-4L-3 6L-11 18L-18 11L-6 3L-21 4V-4L-6 -3L-18 -11L-11 -18L-3 -6Z"
+        />
+      </svg>
+      <strong>字造</strong>
+      <span>魔方艺术字工坊</span>
+      <div class="grow"></div>
+      <button id="typeBack" data-icon="back">返回画布</button>
+      <button id="typePNG" data-icon="download">导出 PNG</button>
+      <button id="typeEdit" class="tyBlack" title="进入场景编辑，继续排版或导出 H5 和 JSON">
+        场景编辑<svg
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          stroke="currentColor"
+          stroke-width="1.5"
+          fill="none"
+        >
+          <path d="M3 13L13 3M4 3H13V12" />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="tyBody">
+    <div class="tyMain">
+      <div id="typePaper">
+        <div id="typeStage"></div>
+      </div>
+      <div class="tyPlayback">
+        <button id="typePlay" aria-label="播放"></button>
+        <output id="typeTime">0.00 s</output>
+        <input
+          id="typeTimeline"
+          type="range"
+          aria-label="预览进度"
+          min="0"
+          max="6"
+          step=".01"
+          value="0"
+        />
+        <label title="隐藏底图与装饰，导出透明艺术字"
+          ><input id="typeAlpha" type="checkbox" />透明背景</label
+        >
+      </div>
+      <div class="tyHeading">
+        <h2>风格预设</h2>
+        <span>05</span>
+      </div>
+      <div id="typeChoices"></div>
+    </div>
+    <div class="tyPanel">
+      <div class="tyHeading">
+        <h2>字效设置</h2>
+        <div class="grow"></div>
+        <button data-icon="reset" id="typeReset">重置</button>
+      </div>
+      <label for="typeWords" class="tyLabel">标题文字 <output id="typeMeasure"></output></label>
+      <textarea id="typeWords" rows="2" spellcheck="false" maxlength="300"></textarea>
+      <div id="typeError" role="alert" hidden></div>
+      <div class="tyPair">
+        <label
+          >字体<select id="typeFont">
+            <option value="serif">宋体</option>
+            <option value="sans">黑体</option>
+          </select></label
+        >
+        <label>动画<select id="typeMotion"></select></label>
+      </div>
+      <div class="tySection">
+        <div class="tyLabel">文字排列</div>
+        <div id="typeShapes" role="group" aria-label="文字排列"></div>
+        <div id="typePath"></div>
+        <div id="typeSliders"></div>
+      </div>
+      <div class="tyPair tyColors">
+        <label
+          >主色<span><input type="color" id="typeColor" /><output></output></span
+        ></label>
+        <label
+          >辅助色<span><input type="color" id="typeAccent" /><output></output></span
+        ></label>
+      </div>
+      <button id="typeWeekly" data-icon="phone">套用到骏马周报</button>
+    </div>
+  </div>
+</section>

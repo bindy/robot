@@ -1,0 +1,702 @@
+{
+  "component": "sceneContainer",
+  "id": "dividend",
+  "name": "基金分红知多少 · 场内基金",
+  "children": [
+    {
+      "component": "sceneContainer",
+      "id": "cover",
+      "name": "头图",
+      "children": [
+        {
+          "id": "headline",
+          "component": "creativeText",
+          "name": "主标题",
+          "text": "基金分红知多少",
+          "shape": "line",
+          "material": "pop",
+          "width": 340,
+          "height": 61,
+          "size": 43,
+          "weight": 900,
+          "font": "sans",
+          "tracking": 1.5,
+          "slant": 13,
+          "depth": 0,
+          "finish": "fundHeadline",
+          "color": "$title",
+          "accent": "#B92F10",
+          "outline": 0,
+          "autoFit": true,
+          "motion": "none",
+          "anchor": "top",
+          "offset": [
+            0,
+            10
+          ]
+        },
+        {
+          "component": "text",
+          "id": "topic",
+          "name": "副标题",
+          "text": "·  场内基金  ·",
+          "size": 19,
+          "weight": 600,
+          "lineHeight": 1.32,
+          "color": "#FFFFFF",
+          "tracking": 1,
+          "align": "center",
+          "padding": [
+            2,
+            16,
+            3,
+            16
+          ],
+          "radius": 8,
+          "finish": "fundTopic",
+          "anchor": "top",
+          "offset": [
+            0,
+            80
+          ]
+        },
+        {
+          "id": "calendar",
+          "name": "分红日历与火箭",
+          "component": "imageComposer",
+          "image": "fundCalendar",
+          "fit": "contain",
+          "width": 340,
+          "height": 277,
+          "effects": {
+            "shadowColor": "#DF4211",
+            "shadowBlur": 7,
+            "shadowY": 6,
+            "shadowStrength": 21,
+            "saturation": 94
+          },
+          "anchor": "top",
+          "offset": [
+            3,
+            124
+          ]
+        }
+      ],
+      "layout": "free",
+      "height": 422,
+      "background": {
+        "component": "art",
+        "id": "sunrise",
+        "name": "暖橙晨光",
+        "preset": "peachMorning"
+      },
+      "decorations": [
+        {
+          "component": "art",
+          "id": "envelope",
+          "name": "红包",
+          "preset": "redEnvelope",
+          "width": 123,
+          "height": 123,
+          "anchor": "bottom-left",
+          "offset": [
+            -40,
+            16
+          ],
+          "rotate": -9
+        }
+      ]
+    },
+    {
+      "component": "sceneContainer",
+      "id": "chapters",
+      "name": "分红知识卡片",
+      "children": [
+        {
+          "component": "sceneContainer",
+          "id": "tax",
+          "name": "场内基金分红吗",
+          "children": [
+            {
+              "component": "text",
+              "id": "taxLabel",
+              "name": "章节标题",
+              "text": "场内基金分红吗",
+              "size": 19.5,
+              "weight": 800,
+              "lineHeight": 1.36,
+              "color": "#FFF9DE",
+              "finish": "lessonTab",
+              "width": 216,
+              "align": "center",
+              "padding": [
+                3,
+                5,
+                4,
+                5
+              ],
+              "radius": 36
+            },
+            {
+              "component": "sceneContainer",
+              "id": "taxBody",
+              "name": "正文",
+              "children": [
+                {
+                  "component": "text",
+                  "id": "lead",
+                  "name": "分红与税收",
+                  "text": "场内基金也会分红。能否参与本次分红，要看权益登记日的持有情况。",
+                  "size": 14.5,
+                  "weight": 600,
+                  "lineHeight": 1.86,
+                  "color": "$text",
+                  "marks": [
+                    {
+                      "match": "场内基金也会分红",
+                      "style": "accent"
+                    }
+                  ],
+                  "accent": "$accent"
+                },
+                {
+                  "component": "text",
+                  "id": "points",
+                  "name": "知识要点",
+                  "text": "知识要点",
+                  "size": 16,
+                  "weight": 700,
+                  "lineHeight": 1.58,
+                  "color": "$text"
+                },
+                {
+                  "component": "text",
+                  "id": "taxOne",
+                  "name": "基金层面",
+                  "text": "1. 基金层面的税款可能已由相关主体代扣代缴，影响实际可分配的收益。",
+                  "size": 14.5,
+                  "weight": 500,
+                  "lineHeight": 1.86,
+                  "color": "$text",
+                  "marks": [
+                    {
+                      "match": "基金层面的税款",
+                      "style": "marker"
+                    }
+                  ],
+                  "accent": "$accent"
+                },
+                {
+                  "component": "text",
+                  "id": "taxTwo",
+                  "name": "个人投资者",
+                  "text": "2. 个人投资者取得的公募基金分红，一般暂不征收个人所得税。",
+                  "size": 14.5,
+                  "weight": 500,
+                  "lineHeight": 1.86,
+                  "color": "$text",
+                  "marks": [
+                    {
+                      "match": "个人投资者",
+                      "style": "marker"
+                    }
+                  ],
+                  "accent": "$accent"
+                },
+                {
+                  "component": "text",
+                  "id": "taxThree",
+                  "name": "港股通 ETF",
+                  "text": "3. 港股通 ETF 涉及境外股息时，税务处理可能不同，具体以基金公告为准。",
+                  "size": 14.5,
+                  "weight": 500,
+                  "lineHeight": 1.86,
+                  "color": "$text",
+                  "marks": [
+                    {
+                      "match": "港股通 ETF",
+                      "style": "marker"
+                    }
+                  ],
+                  "accent": "$accent",
+                  "padding": [
+                    0,
+                    12,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "gap": 3,
+              "padding": [
+                10,
+                20,
+                17,
+                20
+              ]
+            }
+          ],
+          "background": {
+            "id": "taxCard",
+            "component": "sceneContainer",
+            "name": "奶油色卡片",
+            "finish": "lessonCard",
+            "radius": 10,
+            "color": "$paper"
+          },
+          "decorations": [
+            {
+              "component": "art",
+              "id": "star",
+              "name": "星星贴纸",
+              "preset": "luckyStar",
+              "width": 60,
+              "height": 60,
+              "anchor": "bottom-right",
+              "offset": [
+                9,
+                17
+              ],
+              "rotate": 5
+            }
+          ]
+        },
+        {
+          "component": "sceneContainer",
+          "id": "payout",
+          "name": "场内基金分红方式",
+          "children": [
+            {
+              "component": "text",
+              "id": "payoutLabel",
+              "name": "章节标题",
+              "text": "场内基金分红方式",
+              "size": 19.5,
+              "weight": 800,
+              "lineHeight": 1.36,
+              "color": "#FFF9DE",
+              "finish": "lessonTab",
+              "width": 223,
+              "align": "center",
+              "padding": [
+                3,
+                5,
+                4,
+                5
+              ],
+              "radius": 36
+            },
+            {
+              "component": "sceneContainer",
+              "id": "payoutBody",
+              "name": "正文",
+              "children": [
+                {
+                  "component": "text",
+                  "id": "cash",
+                  "name": "现金分红",
+                  "text": "场内基金一般采用现金分红，红利会划入投资者的资金账户。",
+                  "size": 14.5,
+                  "weight": 500,
+                  "lineHeight": 1.86,
+                  "color": "$text",
+                  "marks": [
+                    {
+                      "match": "现金分红",
+                      "style": "accent"
+                    }
+                  ],
+                  "accent": "$accent",
+                  "padding": [
+                    4,
+                    0,
+                    8,
+                    0
+                  ]
+                },
+                {
+                  "component": "text",
+                  "id": "dates",
+                  "name": "日期提示",
+                  "text": "分红关键日期",
+                  "size": 16,
+                  "weight": 700,
+                  "lineHeight": 1.86,
+                  "color": "$text"
+                },
+                {
+                  "component": "sceneContainer",
+                  "id": "record",
+                  "name": "权益登记日",
+                  "children": [
+                    {
+                      "component": "art",
+                      "id": "recordArrow",
+                      "name": "指引箭头",
+                      "preset": "lessonPoint",
+                      "color": "$accent",
+                      "width": 16,
+                      "height": 27
+                    },
+                    {
+                      "component": "text",
+                      "id": "recordCopy",
+                      "name": "权益登记日说明",
+                      "text": "权益登记日  收市后登记在册的基金份额，享有本次分红权益。",
+                      "size": 14.5,
+                      "weight": 500,
+                      "lineHeight": 1.86,
+                      "color": "$text",
+                      "marks": [
+                        {
+                          "match": "权益登记日",
+                          "style": "accent"
+                        }
+                      ],
+                      "accent": "$accent"
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "component": "sceneContainer",
+                  "id": "exDate",
+                  "name": "除息日",
+                  "children": [
+                    {
+                      "component": "art",
+                      "id": "exDateArrow",
+                      "name": "指引箭头",
+                      "preset": "lessonPoint",
+                      "color": "$accent",
+                      "width": 16,
+                      "height": 27
+                    },
+                    {
+                      "component": "text",
+                      "id": "exDateCopy",
+                      "name": "除息日说明",
+                      "text": "除息日  基金份额净值扣除每份分红金额。",
+                      "size": 14.5,
+                      "weight": 500,
+                      "lineHeight": 1.86,
+                      "color": "$text",
+                      "marks": [
+                        {
+                          "match": "除息日",
+                          "style": "accent"
+                        }
+                      ],
+                      "accent": "$accent"
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "component": "sceneContainer",
+                  "id": "delivery",
+                  "name": "红利发放日",
+                  "children": [
+                    {
+                      "component": "art",
+                      "id": "deliveryArrow",
+                      "name": "指引箭头",
+                      "preset": "lessonPoint",
+                      "color": "$accent",
+                      "width": 16,
+                      "height": 27
+                    },
+                    {
+                      "component": "text",
+                      "id": "deliveryCopy",
+                      "name": "红利发放日说明",
+                      "text": "红利发放日  基金管理人发放现金红利，到账时间可能因销售机构而异。",
+                      "size": 14.5,
+                      "weight": 500,
+                      "lineHeight": 1.86,
+                      "color": "$text",
+                      "marks": [
+                        {
+                          "match": "红利发放日",
+                          "style": "accent"
+                        }
+                      ],
+                      "accent": "$accent"
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "component": "text",
+                  "id": "note",
+                  "name": "日期说明",
+                  "text": "注  分红信息会在基金公告中披露，具体安排以公告为准。",
+                  "size": 12.5,
+                  "weight": 500,
+                  "lineHeight": 1.76,
+                  "color": "$muted",
+                  "padding": [
+                    4,
+                    66,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "gap": 3,
+              "padding": [
+                10,
+                20,
+                17,
+                20
+              ]
+            }
+          ],
+          "background": {
+            "id": "payoutCard",
+            "component": "sceneContainer",
+            "name": "奶油色卡片",
+            "finish": "lessonCard",
+            "radius": 10,
+            "color": "$paper"
+          },
+          "decorations": [
+            {
+              "component": "art",
+              "id": "pal",
+              "name": "小红熊",
+              "preset": "redPal",
+              "width": 91,
+              "height": 89,
+              "anchor": "bottom-right",
+              "offset": [
+                10,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "component": "sceneContainer",
+          "id": "schedule",
+          "name": "场内基金什么时候分红",
+          "children": [
+            {
+              "component": "text",
+              "id": "scheduleLabel",
+              "name": "章节标题",
+              "text": "场内基金什么时候分红",
+              "size": 19.5,
+              "weight": 800,
+              "lineHeight": 1.36,
+              "color": "#FFF9DE",
+              "finish": "lessonTab",
+              "width": 262,
+              "align": "center",
+              "padding": [
+                3,
+                5,
+                4,
+                5
+              ],
+              "radius": 36
+            },
+            {
+              "component": "sceneContainer",
+              "id": "scheduleBody",
+              "name": "正文",
+              "children": [
+                {
+                  "component": "text",
+                  "id": "when",
+                  "name": "分红时间",
+                  "text": "场内基金分红时间不固定，通常取决于基金的盈利情况和基金合同约定。判断一只基金能否分红，可以先看以下两点。",
+                  "size": 14.5,
+                  "weight": 500,
+                  "lineHeight": 1.86,
+                  "color": "$text",
+                  "marks": [
+                    {
+                      "match": "分红时间不固定",
+                      "style": "accent"
+                    },
+                    {
+                      "match": "盈利情况",
+                      "style": "circle"
+                    },
+                    {
+                      "match": "合同约定",
+                      "style": "circle"
+                    }
+                  ],
+                  "accent": "$accent",
+                  "padding": [
+                    2,
+                    0,
+                    8,
+                    0
+                  ]
+                },
+                {
+                  "component": "sceneContainer",
+                  "id": "profit",
+                  "name": "基金有可分配收益",
+                  "children": [
+                    {
+                      "component": "art",
+                      "id": "profitArrow",
+                      "name": "指引箭头",
+                      "preset": "lessonArrow",
+                      "color": "$accent",
+                      "width": 16,
+                      "height": 27
+                    },
+                    {
+                      "component": "text",
+                      "id": "profitCopy",
+                      "name": "基金有可分配收益说明",
+                      "text": "基金有可分配收益  基金有盈利时，还要看其中有多少收益符合分配条件。",
+                      "size": 14.5,
+                      "weight": 500,
+                      "lineHeight": 1.86,
+                      "color": "$text",
+                      "marks": [
+                        {
+                          "match": "基金有可分配收益",
+                          "style": "accent"
+                        }
+                      ],
+                      "accent": "$accent"
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    5
+                  ]
+                },
+                {
+                  "component": "sceneContainer",
+                  "id": "contract",
+                  "name": "符合基金合同约定",
+                  "children": [
+                    {
+                      "component": "art",
+                      "id": "contractArrow",
+                      "name": "指引箭头",
+                      "preset": "lessonArrow",
+                      "color": "$accent",
+                      "width": 16,
+                      "height": 27
+                    },
+                    {
+                      "component": "text",
+                      "id": "contractCopy",
+                      "name": "符合基金合同约定说明",
+                      "text": "符合基金合同约定  不同基金对分红的次数、比例和条件有不同规定。有的按期评估，有的在达到约定收益后分红。",
+                      "size": 14.5,
+                      "weight": 500,
+                      "lineHeight": 1.86,
+                      "color": "$text",
+                      "marks": [
+                        {
+                          "match": "符合基金合同约定",
+                          "style": "accent"
+                        }
+                      ],
+                      "accent": "$accent"
+                    }
+                  ],
+                  "layout": "horizontal",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    0,
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "gap": 3,
+              "padding": [
+                10,
+                20,
+                17,
+                20
+              ]
+            }
+          ],
+          "background": {
+            "id": "scheduleCard",
+            "component": "sceneContainer",
+            "name": "奶油色卡片",
+            "finish": "lessonCard",
+            "radius": 10,
+            "color": "$paper"
+          }
+        }
+      ],
+      "padding": [
+        0,
+        17,
+        0,
+        17
+      ],
+      "gap": 29
+    },
+    {
+      "component": "text",
+      "id": "risk",
+      "name": "风险提示",
+      "text": "本页为投教排版示例，不构成投资或税务建议。\n基金有风险，投资需谨慎。",
+      "size": 12.5,
+      "weight": 500,
+      "lineHeight": 1.66,
+      "color": "#88401D",
+      "align": "center",
+      "padding": [
+        20,
+        12,
+        21,
+        12
+      ],
+      "finish": "lessonFoot"
+    }
+  ],
+  "version": 1,
+  "designWidth": 390,
+  "clip": true,
+  "color": "#FFC793",
+  "finish": "peachPaper",
+  "theme": {
+    "title": "#F43A12",
+    "accent": "#D94916",
+    "paper": "#FFF4DC",
+    "text": "#493932",
+    "muted": "#715849"
+  }
+}

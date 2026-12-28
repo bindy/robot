@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "typePoster",
+  "name": "山水墨印 · 艺术字",
+  "component": "sceneContainer",
+  "designWidth": 768,
+  "height": 448,
+  "layout": "free",
+  "clip": true,
+  "background": {
+    "component": "art",
+    "id": "paper",
+    "name": "海报底纹",
+    "preset": "paperHills"
+  },
+  "children": [
+    {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "春日来信",
+      "material": "ink",
+      "color": "#104B3E",
+      "accent": "#FCF2CA",
+      "width": 634,
+      "height": 236,
+      "size": 163,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "line",
+      "font": "serif",
+      "depth": 1,
+      "outline": 0.6,
+      "tracking": 9,
+      "motion": "wave",
+      "anchor": "center"
+    }
+  ]
+}

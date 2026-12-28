@@ -1,0 +1,4412 @@
+[
+  {
+    "assetId": "crystal-horse-001",
+    "name": "冰晶骏马",
+    "category": "节日",
+    "tags": [
+      "马年",
+      "骏马",
+      "奔腾",
+      "腾跃",
+      "动物",
+      "冰晶",
+      "低多边形",
+      "金融",
+      "horse",
+      "crystal"
+    ],
+    "renderer": "art",
+    "previewColor": "#102963",
+    "palettes": [
+      [
+        "#226CEF",
+        "#B8F9FF"
+      ],
+      [
+        "#E8622B",
+        "#FFE4A1"
+      ],
+      [
+        "#775BEC",
+        "#FBC2FF"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "crystal-horse",
+      "name": "冰晶骏马",
+      "component": "art",
+      "preset": "crystal-horse",
+      "width": 248,
+      "height": 172,
+      "color": "#226CEF",
+      "fit": "contain",
+      "accent": "#B8F9FF"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "coins-001",
+    "name": "鎏金金币",
+    "category": "金融",
+    "tags": [
+      "财富",
+      "金币",
+      "钱币",
+      "奖励",
+      "理财",
+      "黄金",
+      "coin",
+      "wealth"
+    ],
+    "renderer": "art",
+    "previewColor": "#FFF0CF",
+    "palettes": [
+      [
+        "#CA640E",
+        "#FFDC67"
+      ],
+      [
+        "#4471A6",
+        "#AFE5FF"
+      ],
+      [
+        "#C13725",
+        "#FFA985"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "coins",
+      "name": "鎏金金币",
+      "component": "art",
+      "preset": "coins",
+      "width": 180,
+      "height": 125,
+      "color": "#CA640E",
+      "fit": "contain",
+      "accent": "#FFDC67"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "energy-001",
+    "name": "星核引力",
+    "category": "科技",
+    "tags": [
+      "能量",
+      "星球",
+      "星轨",
+      "旋涡",
+      "宇宙",
+      "极光",
+      "圆环",
+      "energy",
+      "orbit"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#0E082E",
+    "palettes": [
+      [
+        "#794BFF",
+        "#69F6FF"
+      ],
+      [
+        "#D52C82",
+        "#FFB654"
+      ],
+      [
+        "#1660FC",
+        "#A3FCDB"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "energy",
+      "name": "星核引力",
+      "component": "graphicsRender",
+      "width": 248,
+      "height": 172,
+      "color": "#794BFF",
+      "fit": "contain",
+      "accent": "#69F6FF",
+      "nodes": [
+        {
+          "id": "stars",
+          "type": "starfield",
+          "name": "星尘",
+          "colors": [
+            "@accent",
+            "#FFE9EA",
+            "#FFFFFF"
+          ],
+          "count": 140,
+          "size": 1,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "core",
+          "type": "energyPlanet",
+          "name": "引力核心",
+          "colors": [
+            "#0D092D",
+            "@primary",
+            "@accent",
+            "#FFFFFF"
+          ],
+          "radius": 79,
+          "angle": -28,
+          "glow": 55,
+          "animation": {
+            "type": "flow",
+            "speed": 0.17
+          }
+        },
+        {
+          "id": "east",
+          "type": "bezier",
+          "name": "弧线 · east",
+          "colors": [
+            "@primary",
+            "@accent",
+            "#FFFFFF"
+          ],
+          "path": [
+            [
+              33,
+              175
+            ],
+            [
+              14,
+              239
+            ],
+            [
+              390,
+              114
+            ],
+            [
+              352,
+              80
+            ]
+          ],
+          "width": 0.73,
+          "opacity": 1
+        },
+        {
+          "id": "west",
+          "type": "bezier",
+          "name": "弧线 · west",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              33,
+              175
+            ],
+            [
+              42,
+              127
+            ],
+            [
+              362,
+              11
+            ],
+            [
+              352,
+              80
+            ]
+          ],
+          "width": 0.45,
+          "opacity": 0.75
+        },
+        {
+          "id": "orbit",
+          "type": "starburst",
+          "name": "星芒 · orbit",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 303,
+          "y": 121,
+          "radius": 10,
+          "glow": 17,
+          "blend": "screen"
+        }
+      ]
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "mountains-001",
+    "name": "日升山海",
+    "category": "装饰",
+    "tags": [
+      "山峰",
+      "风景",
+      "自然",
+      "远山",
+      "海报",
+      "日出",
+      "插画",
+      "投教",
+      "mountain"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#FFF3D9",
+    "palettes": [
+      [
+        "#0C2338",
+        "#FF693C"
+      ],
+      [
+        "#163F50",
+        "#FFC745"
+      ],
+      [
+        "#272655",
+        "#FD80A3"
+      ]
+    ],
+    "anchor": "center",
+    "role": "children",
+    "source": {
+      "id": "mountains",
+      "name": "日升山海",
+      "component": "graphicsRender",
+      "width": "100%",
+      "height": 270,
+      "color": "#0C2338",
+      "fit": "stretch",
+      "accent": "#FF693C",
+      "nodes": [
+        {
+          "id": "horizon",
+          "type": "gradient",
+          "name": "日出天空",
+          "colors": [
+            "#FFF1D7",
+            "#FFCD98",
+            "@accent"
+          ],
+          "angle": 90
+        },
+        {
+          "id": "sun",
+          "type": "circle",
+          "name": "朝阳",
+          "colors": [
+            "@accent",
+            "#FF7132"
+          ],
+          "x": 275,
+          "y": 90,
+          "radius": 62
+        },
+        {
+          "id": "peaks",
+          "type": "mountains",
+          "name": "远山",
+          "colors": [
+            "#F28B57",
+            "#906778",
+            "#385787"
+          ],
+          "y": 119,
+          "height": 80,
+          "layers": 5,
+          "roughness": 0.74,
+          "seed": 374
+        },
+        {
+          "id": "valley",
+          "type": "mountains",
+          "name": "山谷",
+          "colors": [
+            "#597E9B",
+            "#194772",
+            "@primary"
+          ],
+          "y": 173,
+          "height": 74,
+          "layers": 4,
+          "seed": 128
+        },
+        {
+          "id": "near",
+          "type": "mountains",
+          "name": "山脊",
+          "colors": [
+            "#1C4262",
+            "@primary"
+          ],
+          "y": 229,
+          "height": 47,
+          "layers": 2,
+          "seed": 532
+        }
+      ]
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "ribbon-001",
+    "name": "流金光带",
+    "category": "装饰",
+    "tags": [
+      "光带",
+      "金色",
+      "环绕",
+      "粒子",
+      "飘带",
+      "金融",
+      "丝带",
+      "ribbon"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#231330",
+    "palettes": [
+      [
+        "#FF7330",
+        "#FFE3A0"
+      ],
+      [
+        "#4B6AFF",
+        "#ACF4F7"
+      ],
+      [
+        "#EB4CB9",
+        "#FFEBA0"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "ribbon",
+      "name": "流金光带",
+      "component": "graphicsRender",
+      "width": 320,
+      "height": 222,
+      "color": "#FF7330",
+      "fit": "contain",
+      "accent": "#FFE3A0",
+      "nodes": [
+        {
+          "id": "glow",
+          "type": "lightRibbon",
+          "name": "环境光",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              -16,
+              194
+            ],
+            [
+              125,
+              -82
+            ],
+            [
+              272,
+              393
+            ],
+            [
+              414,
+              58
+            ]
+          ],
+          "width": 18,
+          "glow": 50,
+          "strands": 0,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": 0
+          },
+          "opacity": 0.35,
+          "blend": "screen"
+        },
+        {
+          "id": "silk",
+          "type": "lightRibbon",
+          "name": "边缘细丝",
+          "colors": [
+            "@primary",
+            "@accent",
+            "#FFFFFF",
+            "@primary"
+          ],
+          "path": [
+            [
+              -12,
+              168
+            ],
+            [
+              113,
+              -6
+            ],
+            [
+              247,
+              378
+            ],
+            [
+              423,
+              86
+            ]
+          ],
+          "width": 16,
+          "glow": 16,
+          "strands": 38,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": -0.08
+          },
+          "opacity": 0.68,
+          "blend": "screen"
+        },
+        {
+          "id": "flow",
+          "type": "lightRibbon",
+          "name": "主光束",
+          "colors": [
+            "@primary",
+            "@accent",
+            "#FFFFFF",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              -16,
+              194
+            ],
+            [
+              125,
+              -82
+            ],
+            [
+              272,
+              393
+            ],
+            [
+              414,
+              58
+            ]
+          ],
+          "width": 5,
+          "glow": 12,
+          "strands": 32,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": 0.19
+          },
+          "opacity": 1,
+          "blend": "screen"
+        },
+        {
+          "id": "sparkles",
+          "type": "particles",
+          "name": "流动微粒",
+          "colors": [
+            "@accent",
+            "@primary",
+            "#FFFFFF"
+          ],
+          "path": [
+            [
+              -16,
+              194
+            ],
+            [
+              125,
+              -82
+            ],
+            [
+              272,
+              393
+            ],
+            [
+              414,
+              58
+            ]
+          ],
+          "count": 188,
+          "spread": 49,
+          "size": 1.2,
+          "animation": {
+            "type": "flow",
+            "speed": 0.13
+          },
+          "blend": "screen"
+        },
+        {
+          "id": "west",
+          "type": "starburst",
+          "name": "星芒 · west",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 78,
+          "y": 113,
+          "radius": 9,
+          "glow": 15.299999999999999,
+          "blend": "screen"
+        },
+        {
+          "id": "east",
+          "type": "starburst",
+          "name": "星芒 · east",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 327,
+          "y": 168,
+          "radius": 5,
+          "glow": 8.5,
+          "blend": "screen"
+        }
+      ]
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "lantern-001",
+    "name": "福满灯笼",
+    "category": "节日",
+    "tags": [
+      "春节",
+      "中国风",
+      "灯笼",
+      "喜庆",
+      "流苏",
+      "元宵",
+      "红色",
+      "lantern"
+    ],
+    "renderer": "art",
+    "previewColor": "#FFF1DC",
+    "palettes": [
+      [
+        "#DB2026",
+        "#FFCD65"
+      ],
+      [
+        "#BD285A",
+        "#FFEC8D"
+      ],
+      [
+        "#116989",
+        "#94F9EE"
+      ]
+    ],
+    "anchor": "top-right",
+    "role": "decorations",
+    "source": {
+      "id": "lantern",
+      "name": "福满灯笼",
+      "component": "art",
+      "preset": "lantern",
+      "width": 154,
+      "height": 107,
+      "color": "#DB2026",
+      "fit": "contain",
+      "accent": "#FFCD65"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "globe-001",
+    "name": "水晶地球",
+    "category": "金融",
+    "tags": [
+      "国际",
+      "全球",
+      "地球",
+      "科技",
+      "经纬线",
+      "地图",
+      "蓝色",
+      "立体",
+      "globe"
+    ],
+    "renderer": "art",
+    "previewColor": "#061D42",
+    "palettes": [
+      [
+        "#0969F2",
+        "#67EDFF"
+      ],
+      [
+        "#5E37F4",
+        "#FFABF6"
+      ],
+      [
+        "#007E84",
+        "#BAFDD0"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "globe",
+      "name": "水晶地球",
+      "component": "art",
+      "preset": "globe",
+      "width": 230,
+      "height": 159,
+      "color": "#0969F2",
+      "fit": "contain",
+      "accent": "#67EDFF"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "holo-001",
+    "name": "全息镭射",
+    "category": "材质",
+    "tags": [
+      "镭射",
+      "全息",
+      "虹彩",
+      "背景",
+      "渐变",
+      "激光",
+      "iridescent",
+      "holographic"
+    ],
+    "renderer": "art",
+    "previewColor": "#DBDAFF",
+    "palettes": [
+      [
+        "#7384FB",
+        "#FFC9E4"
+      ],
+      [
+        "#34CEBC",
+        "#D2E6FF"
+      ],
+      [
+        "#F19664",
+        "#FFDB92"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "source": {
+      "id": "holo",
+      "name": "全息镭射",
+      "component": "art",
+      "preset": "holo",
+      "width": 390,
+      "height": 270,
+      "color": "#7384FB",
+      "fit": "stretch",
+      "accent": "#FFC9E4"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "growth-001",
+    "name": "拾级向上",
+    "category": "金融",
+    "tags": [
+      "行情",
+      "柱状图",
+      "上升箭头",
+      "增长",
+      "趋势",
+      "理财",
+      "chart",
+      "growth"
+    ],
+    "renderer": "art",
+    "previewColor": "#DEF6F3",
+    "palettes": [
+      [
+        "#008EA6",
+        "#78F4CB"
+      ],
+      [
+        "#2A50DA",
+        "#69C5FF"
+      ],
+      [
+        "#C7581B",
+        "#FFDA6C"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "growth",
+      "name": "拾级向上",
+      "component": "art",
+      "preset": "growth",
+      "width": 216,
+      "height": 150,
+      "color": "#008EA6",
+      "fit": "contain",
+      "accent": "#78F4CB"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "envelope-001",
+    "name": "新春红包",
+    "category": "节日",
+    "tags": [
+      "红包",
+      "抽奖",
+      "现金",
+      "祝福",
+      "金币",
+      "春节",
+      "red",
+      "envelope"
+    ],
+    "renderer": "art",
+    "previewColor": "#FFE5D1",
+    "palettes": [
+      [
+        "#DF1B2C",
+        "#FFD66C"
+      ],
+      [
+        "#BA2551",
+        "#FFAFA8"
+      ],
+      [
+        "#483ACF",
+        "#C4F3FF"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "envelope",
+      "name": "新春红包",
+      "component": "art",
+      "preset": "envelope",
+      "width": 168,
+      "height": 116,
+      "color": "#DF1B2C",
+      "fit": "contain",
+      "accent": "#FFD66C"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "chip-001",
+    "name": "数字芯片",
+    "category": "科技",
+    "tags": [
+      "芯片",
+      "电路",
+      "AI",
+      "处理器",
+      "计算",
+      "半导体",
+      "chip"
+    ],
+    "renderer": "art",
+    "previewColor": "#0B163A",
+    "palettes": [
+      [
+        "#4254F4",
+        "#72F3FF"
+      ],
+      [
+        "#1C908A",
+        "#C6FF81"
+      ],
+      [
+        "#B333EF",
+        "#FE98E3"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "chip",
+      "name": "数字芯片",
+      "component": "art",
+      "preset": "chip",
+      "width": 224,
+      "height": 155,
+      "color": "#4254F4",
+      "fit": "contain",
+      "accent": "#72F3FF"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "silk-001",
+    "name": "碧海丝绸",
+    "category": "材质",
+    "tags": [
+      "丝绸",
+      "织物",
+      "布料",
+      "渐变",
+      "蓝色",
+      "流动",
+      "背景",
+      "silk"
+    ],
+    "renderer": "art",
+    "previewColor": "#093A5D",
+    "palettes": [
+      [
+        "#00254C",
+        "#61EAEB"
+      ],
+      [
+        "#3B0125",
+        "#FF8A9D"
+      ],
+      [
+        "#231661",
+        "#A991FF"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "source": {
+      "id": "silk",
+      "name": "碧海丝绸",
+      "component": "art",
+      "preset": "silk",
+      "width": 390,
+      "height": 270,
+      "color": "#00254C",
+      "fit": "stretch",
+      "accent": "#61EAEB"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "fireworks-001",
+    "name": "繁星烟花",
+    "category": "节日",
+    "tags": [
+      "烟花",
+      "花火",
+      "跨年",
+      "庆祝",
+      "新年",
+      "粒子",
+      "fireworks"
+    ],
+    "renderer": "art",
+    "previewColor": "#190F38",
+    "palettes": [
+      [
+        "#FF508C",
+        "#FFD177"
+      ],
+      [
+        "#39A9FB",
+        "#A2F9ED"
+      ],
+      [
+        "#FD562D",
+        "#FFE3C6"
+      ]
+    ],
+    "anchor": "top",
+    "role": "decorations",
+    "source": {
+      "id": "fireworks",
+      "name": "繁星烟花",
+      "component": "art",
+      "preset": "fireworks",
+      "width": 250,
+      "height": 173,
+      "color": "#FF508C",
+      "fit": "contain",
+      "accent": "#FFD177"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "bank-001",
+    "name": "金融殿堂",
+    "category": "金融",
+    "tags": [
+      "银行",
+      "建筑",
+      "石柱",
+      "证券",
+      "古典",
+      "金融机构",
+      "bank"
+    ],
+    "renderer": "art",
+    "previewColor": "#E1EBFF",
+    "palettes": [
+      [
+        "#3254AE",
+        "#A8D3FF"
+      ],
+      [
+        "#995223",
+        "#FFE399"
+      ],
+      [
+        "#0B6165",
+        "#9FEDD4"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "bank",
+      "name": "金融殿堂",
+      "component": "art",
+      "preset": "bank",
+      "width": 206,
+      "height": 143,
+      "color": "#3254AE",
+      "fit": "contain",
+      "accent": "#A8D3FF"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "contours-001",
+    "name": "山形等高线",
+    "category": "装饰",
+    "tags": [
+      "等高线",
+      "波纹",
+      "曲线",
+      "细线",
+      "角标",
+      "背景",
+      "contours"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#302978",
+    "palettes": [
+      [
+        "#A4D7FF"
+      ],
+      [
+        "#FFD070"
+      ],
+      [
+        "#FA9AC3"
+      ]
+    ],
+    "anchor": "bottom-right",
+    "role": "decorations",
+    "source": {
+      "id": "contours",
+      "name": "山形等高线",
+      "component": "graphicsRender",
+      "width": 156,
+      "height": 108,
+      "color": "#A4D7FF",
+      "fit": "contain",
+      "nodes": [
+        {
+          "id": "curve0",
+          "type": "bezier",
+          "name": "弧线 · curve0",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              20,
+              280
+            ],
+            [
+              10,
+              70
+            ],
+            [
+              327,
+              265
+            ],
+            [
+              375,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve1",
+          "type": "bezier",
+          "name": "弧线 · curve1",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              35,
+              280
+            ],
+            [
+              25,
+              77
+            ],
+            [
+              338,
+              260
+            ],
+            [
+              381,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve2",
+          "type": "bezier",
+          "name": "弧线 · curve2",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              50,
+              280
+            ],
+            [
+              40,
+              84
+            ],
+            [
+              349,
+              255
+            ],
+            [
+              387,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve3",
+          "type": "bezier",
+          "name": "弧线 · curve3",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              65,
+              280
+            ],
+            [
+              55,
+              91
+            ],
+            [
+              360,
+              250
+            ],
+            [
+              393,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve4",
+          "type": "bezier",
+          "name": "弧线 · curve4",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              80,
+              280
+            ],
+            [
+              70,
+              98
+            ],
+            [
+              371,
+              245
+            ],
+            [
+              399,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve5",
+          "type": "bezier",
+          "name": "弧线 · curve5",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              95,
+              280
+            ],
+            [
+              85,
+              105
+            ],
+            [
+              382,
+              240
+            ],
+            [
+              405,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve6",
+          "type": "bezier",
+          "name": "弧线 · curve6",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              110,
+              280
+            ],
+            [
+              100,
+              112
+            ],
+            [
+              393,
+              235
+            ],
+            [
+              411,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve7",
+          "type": "bezier",
+          "name": "弧线 · curve7",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              125,
+              280
+            ],
+            [
+              115,
+              119
+            ],
+            [
+              404,
+              230
+            ],
+            [
+              417,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve8",
+          "type": "bezier",
+          "name": "弧线 · curve8",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              140,
+              280
+            ],
+            [
+              130,
+              126
+            ],
+            [
+              415,
+              225
+            ],
+            [
+              423,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve9",
+          "type": "bezier",
+          "name": "弧线 · curve9",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              155,
+              280
+            ],
+            [
+              145,
+              133
+            ],
+            [
+              426,
+              220
+            ],
+            [
+              429,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve10",
+          "type": "bezier",
+          "name": "弧线 · curve10",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              170,
+              280
+            ],
+            [
+              160,
+              140
+            ],
+            [
+              437,
+              215
+            ],
+            [
+              435,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve11",
+          "type": "bezier",
+          "name": "弧线 · curve11",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              185,
+              280
+            ],
+            [
+              175,
+              147
+            ],
+            [
+              448,
+              210
+            ],
+            [
+              441,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve12",
+          "type": "bezier",
+          "name": "弧线 · curve12",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              200,
+              280
+            ],
+            [
+              190,
+              154
+            ],
+            [
+              459,
+              205
+            ],
+            [
+              447,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve13",
+          "type": "bezier",
+          "name": "弧线 · curve13",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              215,
+              280
+            ],
+            [
+              205,
+              161
+            ],
+            [
+              470,
+              200
+            ],
+            [
+              453,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve14",
+          "type": "bezier",
+          "name": "弧线 · curve14",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              230,
+              280
+            ],
+            [
+              220,
+              168
+            ],
+            [
+              481,
+              195
+            ],
+            [
+              459,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve15",
+          "type": "bezier",
+          "name": "弧线 · curve15",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              245,
+              280
+            ],
+            [
+              235,
+              175
+            ],
+            [
+              492,
+              190
+            ],
+            [
+              465,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve16",
+          "type": "bezier",
+          "name": "弧线 · curve16",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              260,
+              280
+            ],
+            [
+              250,
+              182
+            ],
+            [
+              503,
+              185
+            ],
+            [
+              471,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve17",
+          "type": "bezier",
+          "name": "弧线 · curve17",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              275,
+              280
+            ],
+            [
+              265,
+              189
+            ],
+            [
+              514,
+              180
+            ],
+            [
+              477,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve18",
+          "type": "bezier",
+          "name": "弧线 · curve18",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              290,
+              280
+            ],
+            [
+              280,
+              196
+            ],
+            [
+              525,
+              175
+            ],
+            [
+              483,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve19",
+          "type": "bezier",
+          "name": "弧线 · curve19",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              305,
+              280
+            ],
+            [
+              295,
+              203
+            ],
+            [
+              536,
+              170
+            ],
+            [
+              489,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve20",
+          "type": "bezier",
+          "name": "弧线 · curve20",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              320,
+              280
+            ],
+            [
+              310,
+              210
+            ],
+            [
+              547,
+              165
+            ],
+            [
+              495,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve21",
+          "type": "bezier",
+          "name": "弧线 · curve21",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              335,
+              280
+            ],
+            [
+              325,
+              217
+            ],
+            [
+              558,
+              160
+            ],
+            [
+              501,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve22",
+          "type": "bezier",
+          "name": "弧线 · curve22",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              350,
+              280
+            ],
+            [
+              340,
+              224
+            ],
+            [
+              569,
+              155
+            ],
+            [
+              507,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        },
+        {
+          "id": "curve23",
+          "type": "bezier",
+          "name": "弧线 · curve23",
+          "colors": [
+            "@primary"
+          ],
+          "path": [
+            [
+              365,
+              280
+            ],
+            [
+              355,
+              231
+            ],
+            [
+              580,
+              150
+            ],
+            [
+              513,
+              -12
+            ]
+          ],
+          "width": 0.79,
+          "opacity": 0.82
+        }
+      ]
+    },
+    "editable": [
+      "color",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "ice-001",
+    "name": "冰晶切面",
+    "category": "材质",
+    "tags": [
+      "棱镜",
+      "晶体",
+      "多边形",
+      "玻璃",
+      "折射",
+      "背景",
+      "冰晶",
+      "ice"
+    ],
+    "renderer": "art",
+    "previewColor": "#6BDAEE",
+    "palettes": [
+      [
+        "#1361C7",
+        "#9BF6FF"
+      ],
+      [
+        "#6A22B9",
+        "#FDD2FF"
+      ],
+      [
+        "#187D8B",
+        "#C9FFAB"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "source": {
+      "id": "ice",
+      "name": "冰晶切面",
+      "component": "art",
+      "preset": "ice",
+      "width": 390,
+      "height": 270,
+      "color": "#1361C7",
+      "fit": "stretch",
+      "accent": "#9BF6FF"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "city-001",
+    "name": "未来之城",
+    "category": "科技",
+    "tags": [
+      "城市",
+      "建筑",
+      "天际线",
+      "数字",
+      "科技城",
+      "夜景",
+      "city"
+    ],
+    "renderer": "art",
+    "previewColor": "#080F36",
+    "palettes": [
+      [
+        "#445DFB",
+        "#57F9F6"
+      ],
+      [
+        "#AD39CC",
+        "#FFB6D8"
+      ],
+      [
+        "#086CB2",
+        "#FFE399"
+      ]
+    ],
+    "anchor": "bottom",
+    "role": "children",
+    "source": {
+      "id": "city",
+      "name": "未来之城",
+      "component": "art",
+      "preset": "city",
+      "width": "100%",
+      "height": 224,
+      "color": "#445DFB",
+      "fit": "stretch",
+      "accent": "#57F9F6"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "divider-001",
+    "name": "星芒分割线",
+    "category": "装饰",
+    "tags": [
+      "标题装饰",
+      "分割线",
+      "横线",
+      "星星",
+      "菱形",
+      "分隔",
+      "divider"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#391936",
+    "palettes": [
+      [
+        "#CC7739",
+        "#FFF0B8"
+      ],
+      [
+        "#6F89FF",
+        "#C2FFED"
+      ],
+      [
+        "#D05899",
+        "#F6CFFF"
+      ]
+    ],
+    "anchor": "center",
+    "role": "children",
+    "source": {
+      "id": "divider",
+      "name": "星芒分割线",
+      "component": "graphicsRender",
+      "width": "100%",
+      "height": 52,
+      "color": "#CC7739",
+      "fit": "contain",
+      "accent": "#FFF0B8",
+      "nodes": [
+        {
+          "id": "line",
+          "type": "bezier",
+          "name": "弧线 · line",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              12,
+              135
+            ],
+            [
+              140,
+              135
+            ],
+            [
+              250,
+              135
+            ],
+            [
+              378,
+              135
+            ]
+          ],
+          "width": 1.5,
+          "opacity": 1
+        },
+        {
+          "id": "gem",
+          "type": "circle",
+          "name": "中心金珠",
+          "colors": [
+            "#FFFFFF",
+            "@accent",
+            "@primary"
+          ],
+          "x": 195,
+          "y": 135,
+          "radius": 10
+        },
+        {
+          "id": "focus",
+          "type": "starburst",
+          "name": "星芒 · focus",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 195,
+          "y": 135,
+          "radius": 29,
+          "glow": 49.3,
+          "blend": "screen"
+        },
+        {
+          "id": "left",
+          "type": "starburst",
+          "name": "星芒 · left",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 151,
+          "y": 135,
+          "radius": 9,
+          "glow": 15.299999999999999,
+          "blend": "screen"
+        },
+        {
+          "id": "right",
+          "type": "starburst",
+          "name": "星芒 · right",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 239,
+          "y": 135,
+          "radius": 9,
+          "glow": 15.299999999999999,
+          "blend": "screen"
+        },
+        {
+          "id": "streak",
+          "type": "rect",
+          "name": "高光条",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "x": 121,
+          "y": 138,
+          "width": 148,
+          "height": 0.8,
+          "radius": 0.4
+        }
+      ]
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "gold-001",
+    "name": "熔金流沙",
+    "category": "材质",
+    "tags": [
+      "黄金",
+      "金色",
+      "流沙",
+      "金属",
+      "金箔",
+      "磨砂",
+      "背景",
+      "gold"
+    ],
+    "renderer": "art",
+    "previewColor": "#E4BB76",
+    "palettes": [
+      [
+        "#693005",
+        "#FFDE82"
+      ],
+      [
+        "#293854",
+        "#E6F4FF"
+      ],
+      [
+        "#772737",
+        "#FFBEB4"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "source": {
+      "id": "gold",
+      "name": "熔金流沙",
+      "component": "art",
+      "preset": "gold",
+      "width": 390,
+      "height": 270,
+      "color": "#693005",
+      "fit": "stretch",
+      "accent": "#FFDE82"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "orbit-001",
+    "name": "星轨环",
+    "category": "科技",
+    "tags": [
+      "行星",
+      "星轨",
+      "星环",
+      "轨迹",
+      "星系",
+      "太空",
+      "宇宙",
+      "planet"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#130F38",
+    "palettes": [
+      [
+        "#8674FF",
+        "#FFCAC6"
+      ],
+      [
+        "#1479F2",
+        "#9FFFE5"
+      ],
+      [
+        "#F77952",
+        "#FFFFAD"
+      ]
+    ],
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "orbit",
+      "name": "星轨环",
+      "component": "graphicsRender",
+      "width": 245,
+      "height": 170,
+      "color": "#8674FF",
+      "fit": "contain",
+      "accent": "#FFCAC6",
+      "nodes": [
+        {
+          "id": "stars",
+          "type": "starfield",
+          "name": "星尘",
+          "colors": [
+            "@accent",
+            "#FFE9EA",
+            "#FFFFFF"
+          ],
+          "count": 180,
+          "size": 1,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "far",
+          "type": "bezier",
+          "name": "弧线 · far",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              32,
+              193
+            ],
+            [
+              0,
+              132
+            ],
+            [
+              359,
+              21
+            ],
+            [
+              358,
+              68
+            ]
+          ],
+          "width": 1.2,
+          "opacity": 1
+        },
+        {
+          "id": "world",
+          "type": "energyPlanet",
+          "name": "暮色行星",
+          "colors": [
+            "#180E41",
+            "@primary",
+            "@accent",
+            "#FFFFFF"
+          ],
+          "angle": -132,
+          "radius": 81,
+          "glow": 23,
+          "animation": null
+        },
+        {
+          "id": "ring0",
+          "type": "bezier",
+          "name": "弧线 · ring0",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              32,
+              193
+            ],
+            [
+              31,
+              244
+            ],
+            [
+              392,
+              128
+            ],
+            [
+              358,
+              68
+            ]
+          ],
+          "width": 0.6,
+          "opacity": 0.46
+        },
+        {
+          "id": "ring1",
+          "type": "bezier",
+          "name": "弧线 · ring1",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              32,
+              193
+            ],
+            [
+              31,
+              249
+            ],
+            [
+              392,
+              133
+            ],
+            [
+              358,
+              68
+            ]
+          ],
+          "width": 0.72,
+          "opacity": 0.51
+        },
+        {
+          "id": "ring2",
+          "type": "bezier",
+          "name": "弧线 · ring2",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              32,
+              193
+            ],
+            [
+              31,
+              254
+            ],
+            [
+              392,
+              138
+            ],
+            [
+              358,
+              68
+            ]
+          ],
+          "width": 0.84,
+          "opacity": 0.56
+        },
+        {
+          "id": "ring3",
+          "type": "bezier",
+          "name": "弧线 · ring3",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              32,
+              193
+            ],
+            [
+              31,
+              259
+            ],
+            [
+              392,
+              143
+            ],
+            [
+              358,
+              68
+            ]
+          ],
+          "width": 0.96,
+          "opacity": 0.6100000000000001
+        },
+        {
+          "id": "ring4",
+          "type": "bezier",
+          "name": "弧线 · ring4",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              32,
+              193
+            ],
+            [
+              31,
+              264
+            ],
+            [
+              392,
+              148
+            ],
+            [
+              358,
+              68
+            ]
+          ],
+          "width": 1.08,
+          "opacity": 0.66
+        },
+        {
+          "id": "ring5",
+          "type": "bezier",
+          "name": "弧线 · ring5",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              32,
+              193
+            ],
+            [
+              31,
+              269
+            ],
+            [
+              392,
+              153
+            ],
+            [
+              358,
+              68
+            ]
+          ],
+          "width": 1.2,
+          "opacity": 0.71
+        },
+        {
+          "id": "moon",
+          "type": "circle",
+          "name": "卫星",
+          "colors": [
+            "#FFFFFF",
+            "@accent",
+            "@primary"
+          ],
+          "x": 87,
+          "y": 199,
+          "radius": 13
+        },
+        {
+          "id": "star",
+          "type": "starburst",
+          "name": "星芒 · star",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 303,
+          "y": 47,
+          "radius": 9,
+          "glow": 15.299999999999999,
+          "blend": "screen"
+        }
+      ]
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "chrome-horse-001",
+    "name": "蓝银骏马",
+    "category": "金融",
+    "tags": [
+      "马年",
+      "腾跃",
+      "骏马",
+      "周报",
+      "金属",
+      "蓝银",
+      "horse",
+      "chrome"
+    ],
+    "renderer": "art",
+    "previewColor": "#0B2169",
+    "palettes": [],
+    "role": "decorations",
+    "anchor": "top-right",
+    "source": {
+      "id": "chromeHorse",
+      "name": "蓝银骏马",
+      "component": "art",
+      "preset": "chromeHorse",
+      "width": 212,
+      "height": 150,
+      "fit": "contain"
+    },
+    "editable": [
+      "opacity",
+      "scale",
+      "rotate"
+    ]
+  },
+  {
+    "assetId": "tide-002",
+    "name": "星河潮汐",
+    "category": "科技",
+    "tags": [
+      "蓝紫",
+      "星球",
+      "光带",
+      "星空",
+      "银河",
+      "宇宙",
+      "节点",
+      "动画",
+      "tide"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#070F2E",
+    "anchor": "center",
+    "role": "children",
+    "source": {
+      "id": "tide",
+      "name": "星河潮汐",
+      "component": "graphicsRender",
+      "nodes": [
+        {
+          "id": "sky",
+          "type": "gradient",
+          "name": "深空底色",
+          "colors": [
+            "#03081F",
+            "#17104D",
+            "#532D94",
+            "#C860A5"
+          ],
+          "angle": 77
+        },
+        {
+          "id": "stars",
+          "type": "starfield",
+          "name": "星尘",
+          "colors": [
+            "@accent",
+            "#FFE9EA",
+            "#FFFFFF"
+          ],
+          "count": 510,
+          "size": 1,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "orbit",
+          "type": "energyPlanet",
+          "name": "暮光星球",
+          "colors": [
+            "#080932",
+            "#31238D",
+            "#C170FF",
+            "#FFC89C"
+          ],
+          "x": 228,
+          "y": 116,
+          "radius": 84,
+          "glow": 58,
+          "angle": -32,
+          "animation": {
+            "type": "flow",
+            "speed": 0.05
+          }
+        },
+        {
+          "id": "orbit-line",
+          "type": "bezier",
+          "name": "弧线 · orbit-line",
+          "colors": [
+            "#482887",
+            "#C28BFF",
+            "#FFE8E3"
+          ],
+          "path": [
+            [
+              61,
+              174
+            ],
+            [
+              71,
+              95
+            ],
+            [
+              361,
+              28
+            ],
+            [
+              378,
+              88
+            ]
+          ],
+          "width": 0.38,
+          "opacity": 0.68
+        },
+        {
+          "id": "ridge",
+          "type": "mountains",
+          "name": "远山剪影",
+          "colors": [
+            "#4D3978",
+            "#16134A",
+            "#050A27"
+          ],
+          "y": 213,
+          "height": 54,
+          "layers": 5,
+          "seed": 13,
+          "roughness": 0.42
+        },
+        {
+          "id": "echo",
+          "type": "lightRibbon",
+          "name": "蓝色波纹",
+          "colors": [
+            "#1451FF",
+            "@primary",
+            "#E0EDFF",
+            "#794DF9"
+          ],
+          "path": [
+            [
+              -18,
+              137
+            ],
+            [
+              104,
+              34
+            ],
+            [
+              214,
+              290
+            ],
+            [
+              424,
+              64
+            ]
+          ],
+          "width": 14,
+          "glow": 36,
+          "strands": 53,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": -0.09
+          },
+          "opacity": 0.83,
+          "blend": "screen"
+        },
+        {
+          "id": "ribbon",
+          "type": "lightRibbon",
+          "name": "流光主带",
+          "colors": [
+            "#36B9FE",
+            "@primary",
+            "#F09FFF",
+            "@accent",
+            "#FFAD73"
+          ],
+          "path": [
+            [
+              -18,
+              166
+            ],
+            [
+              125,
+              -28
+            ],
+            [
+              243,
+              334
+            ],
+            [
+              407,
+              105
+            ]
+          ],
+          "width": 10,
+          "glow": 24,
+          "strands": 52,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": 0.2
+          },
+          "opacity": 1,
+          "blend": "screen"
+        },
+        {
+          "id": "edge",
+          "type": "lightRibbon",
+          "name": "金色细丝",
+          "colors": [
+            "#1CAEEE",
+            "#8A67FE",
+            "@accent",
+            "#FFBA79"
+          ],
+          "path": [
+            [
+              -11,
+              186
+            ],
+            [
+              127,
+              -53
+            ],
+            [
+              264,
+              312
+            ],
+            [
+              410,
+              135
+            ]
+          ],
+          "width": 4,
+          "glow": 11,
+          "strands": 14,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": 0.12
+          },
+          "opacity": 0.77,
+          "blend": "screen"
+        },
+        {
+          "id": "lights",
+          "type": "particles",
+          "name": "流动微粒",
+          "colors": [
+            "@primary",
+            "@accent",
+            "#FFFFFF"
+          ],
+          "path": [
+            [
+              -18,
+              166
+            ],
+            [
+              125,
+              -28
+            ],
+            [
+              243,
+              334
+            ],
+            [
+              407,
+              105
+            ]
+          ],
+          "count": 260,
+          "spread": 43,
+          "size": 1.2,
+          "animation": {
+            "type": "flow",
+            "speed": 0.14
+          },
+          "blend": "screen"
+        },
+        {
+          "id": "nova",
+          "type": "starburst",
+          "name": "星芒 · nova",
+          "colors": [
+            "#FFAC86",
+            "#FFFFFF"
+          ],
+          "x": 299,
+          "y": 71,
+          "radius": 13,
+          "glow": 22.099999999999998,
+          "blend": "screen"
+        },
+        {
+          "id": "mid",
+          "type": "starburst",
+          "name": "星芒 · mid",
+          "colors": [
+            "#B6CFFF",
+            "#FFFFFF"
+          ],
+          "x": 135,
+          "y": 127,
+          "radius": 8,
+          "glow": 13.6,
+          "blend": "screen"
+        },
+        {
+          "id": "far",
+          "type": "starburst",
+          "name": "星芒 · far",
+          "colors": [
+            "#648CFF",
+            "#FFFFFF"
+          ],
+          "x": 72,
+          "y": 46,
+          "radius": 6,
+          "glow": 10.2,
+          "blend": "screen"
+        }
+      ],
+      "color": "#32D7FF",
+      "accent": "#FF6F93",
+      "height": 270,
+      "width": "100%",
+      "fit": "stretch"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ],
+    "palettes": [
+      [
+        "#32D7FF",
+        "#FF6F93"
+      ],
+      [
+        "#6357FF",
+        "#74F6FF"
+      ],
+      [
+        "#F75599",
+        "#FFCE72"
+      ]
+    ]
+  },
+  {
+    "assetId": "grid-002",
+    "name": "赛博地平线",
+    "category": "科技",
+    "tags": [
+      "网格",
+      "科技",
+      "动态",
+      "光栅",
+      "网点",
+      "背景",
+      "grid"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#070F2E",
+    "anchor": "center",
+    "role": "children",
+    "source": {
+      "id": "grid",
+      "name": "赛博地平线",
+      "component": "graphicsRender",
+      "nodes": [
+        {
+          "id": "sky",
+          "type": "gradient",
+          "name": "夜空",
+          "colors": [
+            "#01051D",
+            "#201351",
+            "#981983",
+            "#081132"
+          ]
+        },
+        {
+          "id": "stars",
+          "type": "starfield",
+          "name": "星尘",
+          "colors": [
+            "@accent",
+            "#FFE9EA",
+            "#FFFFFF"
+          ],
+          "count": 300,
+          "size": 1,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "sun",
+          "type": "circle",
+          "name": "落日",
+          "colors": [
+            "@accent",
+            "@primary"
+          ],
+          "radius": 56,
+          "x": 195,
+          "y": 119
+        },
+        {
+          "id": "floor",
+          "type": "rect",
+          "name": "地面",
+          "colors": [
+            "#0C1642",
+            "#100634"
+          ],
+          "x": 0,
+          "y": 145,
+          "width": 390,
+          "height": 125,
+          "radius": 0
+        },
+        {
+          "id": "grid",
+          "type": "techGrid",
+          "name": "透视网格",
+          "colors": [
+            "@accent",
+            "@primary"
+          ],
+          "y": 145,
+          "spacing": 16,
+          "perspective": 0.86,
+          "width": 0.79
+        },
+        {
+          "id": "h",
+          "type": "lightRibbon",
+          "name": "地平线",
+          "colors": [
+            "@primary",
+            "@accent",
+            "@primary"
+          ],
+          "path": [
+            [
+              0,
+              145
+            ],
+            [
+              80,
+              144
+            ],
+            [
+              310,
+              144
+            ],
+            [
+              390,
+              145
+            ]
+          ],
+          "width": 3,
+          "glow": 12,
+          "strands": 4,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": 0.15
+          },
+          "opacity": 1,
+          "blend": "screen"
+        }
+      ],
+      "color": "#FF337A",
+      "accent": "#6AFAFE",
+      "height": 270,
+      "width": "100%",
+      "fit": "stretch"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ],
+    "palettes": [
+      [
+        "#FF337A",
+        "#6AFAFE"
+      ],
+      [
+        "#6357FF",
+        "#74F6FF"
+      ],
+      [
+        "#F75599",
+        "#FFCE72"
+      ]
+    ]
+  },
+  {
+    "assetId": "dust-002",
+    "name": "星尘扫光",
+    "category": "装饰",
+    "tags": [
+      "扫光",
+      "星空",
+      "粒子",
+      "装饰",
+      "高光",
+      "sweep"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#070F2E",
+    "anchor": "center",
+    "role": "decorations",
+    "source": {
+      "id": "dust",
+      "name": "星尘扫光",
+      "component": "graphicsRender",
+      "nodes": [
+        {
+          "id": "stars",
+          "type": "starfield",
+          "name": "星尘",
+          "colors": [
+            "@accent",
+            "#FFE9EA",
+            "#FFFFFF"
+          ],
+          "count": 180,
+          "size": 1,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "dust",
+          "type": "particles",
+          "name": "流动微粒",
+          "colors": [
+            "@primary",
+            "@accent",
+            "#FFFFFF"
+          ],
+          "path": [
+            [
+              -12,
+              162
+            ],
+            [
+              113,
+              -12
+            ],
+            [
+              247,
+              372
+            ],
+            [
+              423,
+              80
+            ]
+          ],
+          "count": 480,
+          "spread": 67,
+          "size": 1.2,
+          "animation": {
+            "type": "flow",
+            "speed": 0.09
+          },
+          "blend": "screen"
+        },
+        {
+          "id": "flash",
+          "type": "sweep",
+          "name": "扫光",
+          "colors": [
+            "@primary",
+            "#FFFFFF"
+          ],
+          "opacity": 0.22,
+          "width": 37,
+          "angle": 24,
+          "position": 0.53,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "spark",
+          "type": "starburst",
+          "name": "星芒 · spark",
+          "colors": [
+            "@accent",
+            "#FFFFFF"
+          ],
+          "x": 215,
+          "y": 104,
+          "radius": 19,
+          "glow": 32.3,
+          "blend": "screen"
+        }
+      ],
+      "color": "#C05CFF",
+      "accent": "#FCACD4",
+      "height": 270,
+      "width": "100%",
+      "fit": "stretch"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ],
+    "palettes": [
+      [
+        "#C05CFF",
+        "#FCACD4"
+      ],
+      [
+        "#6357FF",
+        "#74F6FF"
+      ],
+      [
+        "#F75599",
+        "#FFCE72"
+      ]
+    ]
+  },
+  {
+    "assetId": "sunset-002",
+    "name": "薄暮群山",
+    "category": "装饰",
+    "tags": [
+      "山峦",
+      "夕阳",
+      "暮色",
+      "渐变",
+      "背景",
+      "sunset"
+    ],
+    "renderer": "graphicsRender",
+    "previewColor": "#070F2E",
+    "anchor": "center",
+    "role": "children",
+    "source": {
+      "id": "sunset",
+      "name": "薄暮群山",
+      "component": "graphicsRender",
+      "nodes": [
+        {
+          "id": "sky",
+          "type": "gradient",
+          "name": "薄暮天色",
+          "colors": [
+            "@primary",
+            "#BD88E2",
+            "@accent",
+            "#FFBC8C"
+          ],
+          "angle": 88
+        },
+        {
+          "id": "stars",
+          "type": "starfield",
+          "name": "星尘",
+          "colors": [
+            "@accent",
+            "#FFE9EA",
+            "#FFFFFF"
+          ],
+          "count": 120,
+          "size": 1,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "sun",
+          "type": "circle",
+          "name": "落日",
+          "colors": [
+            "#FFE9CB",
+            "@accent"
+          ],
+          "x": 138,
+          "y": 128,
+          "radius": 54
+        },
+        {
+          "id": "range",
+          "type": "mountains",
+          "name": "山峦",
+          "colors": [
+            "#D17191",
+            "#733D7B",
+            "#271E59",
+            "#080B2C"
+          ],
+          "seed": 52,
+          "layers": 7,
+          "y": 169,
+          "height": 95,
+          "roughness": 0.58
+        }
+      ],
+      "color": "#243191",
+      "accent": "#FFDB9B",
+      "height": 270,
+      "width": "100%",
+      "fit": "stretch"
+    },
+    "editable": [
+      "color",
+      "accent",
+      "opacity",
+      "rotate",
+      "scale"
+    ],
+    "palettes": [
+      [
+        "#243191",
+        "#FFDB9B"
+      ],
+      [
+        "#6357FF",
+        "#74F6FF"
+      ],
+      [
+        "#F75599",
+        "#FFCE72"
+      ]
+    ]
+  },
+  {
+    "name": "鎏金骏马",
+    "assetId": "solar-001",
+    "category": "节日",
+    "tags": [
+      "骏马",
+      "光影",
+      "图片合成",
+      "边缘光",
+      "投影",
+      "抠图素材",
+      "鎏金"
+    ],
+    "renderer": "imageComposer",
+    "previewColor": "#271631",
+    "palettes": [],
+    "role": "decorations",
+    "anchor": "center",
+    "source": {
+      "id": "solar",
+      "component": "imageComposer",
+      "image": "chromeHorse",
+      "name": "鎏金骏马",
+      "width": 240,
+      "height": 166,
+      "fit": "contain",
+      "effects": {
+        "shadows": "#300E25",
+        "middle": "#D97132",
+        "lights": "#FFE590",
+        "tone": 98,
+        "contrast": 6,
+        "brightness": 4,
+        "saturation": 98,
+        "rimColor": "#FFF4BB",
+        "rimStrength": 82,
+        "rimAngle": -45,
+        "rimWidth": 1.55,
+        "glow": 9,
+        "shadowColor": "#240521",
+        "shadowStrength": 72,
+        "shadowX": 1,
+        "shadowY": 5,
+        "shadowBlur": 9,
+        "zoom": 85
+      }
+    },
+    "editable": [
+      "opacity",
+      "scale",
+      "rotate"
+    ]
+  },
+  {
+    "name": "冰蓝骏马",
+    "assetId": "frost-001",
+    "category": "金融",
+    "tags": [
+      "骏马",
+      "光影",
+      "图片合成",
+      "边缘光",
+      "投影",
+      "抠图素材",
+      "冰川"
+    ],
+    "renderer": "imageComposer",
+    "previewColor": "#031344",
+    "palettes": [],
+    "role": "decorations",
+    "anchor": "center",
+    "source": {
+      "id": "frost",
+      "component": "imageComposer",
+      "image": "chromeHorse",
+      "name": "冰蓝骏马",
+      "width": 240,
+      "height": 166,
+      "fit": "contain",
+      "effects": {
+        "shadows": "#081950",
+        "middle": "#298BEB",
+        "lights": "#95F4FF",
+        "tone": 75,
+        "contrast": 7,
+        "brightness": 3,
+        "saturation": 108,
+        "rimColor": "#98F6FF",
+        "rimStrength": 82,
+        "rimAngle": -50,
+        "rimWidth": 1.6,
+        "glow": 9,
+        "shadowColor": "#050D43",
+        "shadowStrength": 66,
+        "shadowX": -3,
+        "shadowY": 6,
+        "shadowBlur": 7,
+        "zoom": 85
+      }
+    },
+    "editable": [
+      "opacity",
+      "scale",
+      "rotate"
+    ]
+  },
+  {
+    "assetId": "vault-coin",
+    "name": "星币",
+    "source": {
+      "id": "coin1",
+      "name": "星币",
+      "component": "art",
+      "width": 126,
+      "height": 88,
+      "preset": "starCoin",
+      "color": "#FFB82C",
+      "accent": "#FFF099"
+    },
+    "renderer": "art",
+    "category": "节日",
+    "tags": [
+      "金币",
+      "星币",
+      "星星",
+      "星光宝藏",
+      "互动"
+    ],
+    "previewColor": "#16144B",
+    "palettes": [
+      [
+        "#FFB82C",
+        "#FFF099"
+      ],
+      [
+        "#EE872D",
+        "#FFECB0"
+      ],
+      [
+        "#6F56E8",
+        "#FFDB94"
+      ]
+    ],
+    "role": "decorations",
+    "anchor": "center",
+    "editable": [
+      "color",
+      "accent",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "vault-closed",
+    "name": "星光宝箱",
+    "source": {
+      "id": "chest",
+      "name": "星光宝箱",
+      "component": "art",
+      "width": 292,
+      "height": 205,
+      "preset": "starChest",
+      "color": "#5167F1",
+      "accent": "#FFE479"
+    },
+    "renderer": "art",
+    "category": "节日",
+    "tags": [
+      "宝箱",
+      "上锁",
+      "星光宝藏",
+      "互动"
+    ],
+    "previewColor": "#16144B",
+    "palettes": [
+      [
+        "#5167F1",
+        "#FFE479"
+      ],
+      [
+        "#EE872D",
+        "#FFECB0"
+      ],
+      [
+        "#6F56E8",
+        "#FFDB94"
+      ]
+    ],
+    "role": "decorations",
+    "anchor": "center",
+    "editable": [
+      "color",
+      "accent",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "vault-open",
+    "name": "满载星光",
+    "source": {
+      "id": "prize",
+      "name": "满载星光",
+      "component": "art",
+      "width": 292,
+      "height": 205,
+      "preset": "openChest",
+      "color": "#5167F1",
+      "accent": "#FFE479"
+    },
+    "renderer": "art",
+    "category": "节日",
+    "tags": [
+      "宝箱",
+      "开箱",
+      "星光宝藏",
+      "互动"
+    ],
+    "previewColor": "#16144B",
+    "palettes": [
+      [
+        "#5167F1",
+        "#FFE479"
+      ],
+      [
+        "#EE872D",
+        "#FFECB0"
+      ],
+      [
+        "#6F56E8",
+        "#FFDB94"
+      ]
+    ],
+    "role": "decorations",
+    "anchor": "center",
+    "editable": [
+      "color",
+      "accent",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "fx-liquidMetal",
+    "name": "液态金属",
+    "source": {
+      "id": "surface",
+      "name": "液态金属",
+      "component": "shaderRender",
+      "width": "100%",
+      "height": 270,
+      "effect": "liquidMetal",
+      "colors": [
+        "#030C33",
+        "#154CFA",
+        "#8FD9FF",
+        "#FFFFFF"
+      ],
+      "noise": {
+        "scale": 2.8,
+        "octaves": 5
+      },
+      "distortion": 0.35,
+      "metallic": 0.95,
+      "speed": 0.25,
+      "grain": 0.014,
+      "seed": 0,
+      "interaction": "pointer"
+    },
+    "renderer": "shaderRender",
+    "category": "材质",
+    "tags": [
+      "反射",
+      "银蓝",
+      "水银",
+      "金属",
+      "liquidMetal",
+      "动态背景",
+      "特效",
+      "WebGL"
+    ],
+    "previewColor": "#030C33",
+    "palettes": [
+      [
+        "#030C33",
+        "#154CFA",
+        "#8FD9FF",
+        "#FFFFFF"
+      ],
+      [
+        "#130925",
+        "#6A24E3",
+        "#FA83AF",
+        "#FFEABA"
+      ],
+      [
+        "#100514",
+        "#83360F",
+        "#F9B754",
+        "#FFFEE6"
+      ],
+      [
+        "#031727",
+        "#14799A",
+        "#56FFCE",
+        "#E6FAE4"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "editable": [
+      "colors",
+      "noise",
+      "distortion",
+      "metallic",
+      "speed",
+      "grain",
+      "seed",
+      "interaction",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "fx-fluidGradient",
+    "name": "流体渐变",
+    "source": {
+      "id": "surface",
+      "name": "流体渐变",
+      "component": "shaderRender",
+      "width": "100%",
+      "height": 270,
+      "effect": "fluidGradient",
+      "colors": [
+        "#3322C4",
+        "#915CF9",
+        "#FE7394",
+        "#FFDE87"
+      ],
+      "noise": {
+        "scale": 1.85,
+        "octaves": 4
+      },
+      "distortion": 0.63,
+      "metallic": 0.32,
+      "speed": 0.28,
+      "grain": 0.062,
+      "seed": 0,
+      "interaction": "pointer"
+    },
+    "renderer": "shaderRender",
+    "category": "材质",
+    "tags": [
+      "弥散",
+      "流体",
+      "渐变",
+      "梦幻",
+      "fluidGradient",
+      "动态背景",
+      "特效",
+      "WebGL"
+    ],
+    "previewColor": "#3322C4",
+    "palettes": [
+      [
+        "#3322C4",
+        "#915CF9",
+        "#FE7394",
+        "#FFDE87"
+      ],
+      [
+        "#130925",
+        "#6A24E3",
+        "#FA83AF",
+        "#FFEABA"
+      ],
+      [
+        "#100514",
+        "#83360F",
+        "#F9B754",
+        "#FFFEE6"
+      ],
+      [
+        "#031727",
+        "#14799A",
+        "#56FFCE",
+        "#E6FAE4"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "editable": [
+      "colors",
+      "noise",
+      "distortion",
+      "metallic",
+      "speed",
+      "grain",
+      "seed",
+      "interaction",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "fx-silk",
+    "name": "动态丝绸",
+    "source": {
+      "id": "surface",
+      "name": "动态丝绸",
+      "component": "shaderRender",
+      "width": "100%",
+      "height": 270,
+      "effect": "silk",
+      "colors": [
+        "#26041C",
+        "#9B0632",
+        "#F64346",
+        "#FFCCA2"
+      ],
+      "noise": {
+        "scale": 2.25,
+        "octaves": 4
+      },
+      "distortion": 0.75,
+      "metallic": 0.85,
+      "speed": 0.26,
+      "grain": 0.03,
+      "seed": 0,
+      "interaction": "pointer"
+    },
+    "renderer": "shaderRender",
+    "category": "材质",
+    "tags": [
+      "红绸",
+      "布料",
+      "节日",
+      "丝绸",
+      "silk",
+      "动态背景",
+      "特效",
+      "WebGL"
+    ],
+    "previewColor": "#26041C",
+    "palettes": [
+      [
+        "#26041C",
+        "#9B0632",
+        "#F64346",
+        "#FFCCA2"
+      ],
+      [
+        "#130925",
+        "#6A24E3",
+        "#FA83AF",
+        "#FFEABA"
+      ],
+      [
+        "#100514",
+        "#83360F",
+        "#F9B754",
+        "#FFFEE6"
+      ],
+      [
+        "#031727",
+        "#14799A",
+        "#56FFCE",
+        "#E6FAE4"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "editable": [
+      "colors",
+      "noise",
+      "distortion",
+      "metallic",
+      "speed",
+      "grain",
+      "seed",
+      "interaction",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "fx-starTunnel",
+    "name": "星空隧道",
+    "source": {
+      "id": "surface",
+      "name": "星空隧道",
+      "component": "shaderRender",
+      "width": "100%",
+      "height": 270,
+      "effect": "starTunnel",
+      "colors": [
+        "#030622",
+        "#4331E5",
+        "#36D6FF",
+        "#FFEAFF"
+      ],
+      "noise": {
+        "scale": 2.65,
+        "octaves": 5
+      },
+      "distortion": 0.46,
+      "metallic": 0.93,
+      "speed": 0.6,
+      "grain": 0.022,
+      "seed": 0,
+      "interaction": "pointer"
+    },
+    "renderer": "shaderRender",
+    "category": "材质",
+    "tags": [
+      "星轨",
+      "穿梭",
+      "星空",
+      "科技",
+      "starTunnel",
+      "动态背景",
+      "特效",
+      "WebGL"
+    ],
+    "previewColor": "#030622",
+    "palettes": [
+      [
+        "#030622",
+        "#4331E5",
+        "#36D6FF",
+        "#FFEAFF"
+      ],
+      [
+        "#130925",
+        "#6A24E3",
+        "#FA83AF",
+        "#FFEABA"
+      ],
+      [
+        "#100514",
+        "#83360F",
+        "#F9B754",
+        "#FFFEE6"
+      ],
+      [
+        "#031727",
+        "#14799A",
+        "#56FFCE",
+        "#E6FAE4"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "editable": [
+      "colors",
+      "noise",
+      "distortion",
+      "metallic",
+      "speed",
+      "grain",
+      "seed",
+      "interaction",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "fx-energyVortex",
+    "name": "能量漩涡",
+    "source": {
+      "id": "surface",
+      "name": "能量漩涡",
+      "component": "shaderRender",
+      "width": "100%",
+      "height": 270,
+      "effect": "energyVortex",
+      "colors": [
+        "#08041C",
+        "#991A28",
+        "#FF8616",
+        "#FFED94"
+      ],
+      "noise": {
+        "scale": 2.62,
+        "octaves": 5
+      },
+      "distortion": 0.71,
+      "metallic": 0.89,
+      "speed": 0.4,
+      "grain": 0.034,
+      "seed": 0,
+      "interaction": "pointer"
+    },
+    "renderer": "shaderRender",
+    "category": "材质",
+    "tags": [
+      "黑洞",
+      "能量",
+      "光环",
+      "漩涡",
+      "energyVortex",
+      "动态背景",
+      "特效",
+      "WebGL"
+    ],
+    "previewColor": "#08041C",
+    "palettes": [
+      [
+        "#08041C",
+        "#991A28",
+        "#FF8616",
+        "#FFED94"
+      ],
+      [
+        "#130925",
+        "#6A24E3",
+        "#FA83AF",
+        "#FFEABA"
+      ],
+      [
+        "#100514",
+        "#83360F",
+        "#F9B754",
+        "#FFFEE6"
+      ],
+      [
+        "#031727",
+        "#14799A",
+        "#56FFCE",
+        "#E6FAE4"
+      ]
+    ],
+    "anchor": "center",
+    "role": "background",
+    "editable": [
+      "colors",
+      "noise",
+      "distortion",
+      "metallic",
+      "speed",
+      "grain",
+      "seed",
+      "interaction",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "type-gold",
+    "name": "赤金浮雕",
+    "renderer": "creativeText",
+    "category": "装饰",
+    "tags": [
+      "黄金",
+      "弧形",
+      "金属",
+      "节庆",
+      "艺术字",
+      "标题",
+      "流金岁月"
+    ],
+    "previewColor": "#831011",
+    "source": {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "流金岁月",
+      "material": "gold",
+      "color": "#FFB632",
+      "accent": "#FFF7C4",
+      "width": "100%",
+      "height": 128,
+      "size": 86,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "arc",
+      "bend": 34,
+      "font": "serif",
+      "depth": 6,
+      "outline": 1.25,
+      "tracking": 3,
+      "motion": "shine"
+    },
+    "anchor": "center",
+    "role": "children",
+    "palettes": [
+      [
+        "#FFB632",
+        "#FFF7C4"
+      ],
+      [
+        "#F58835",
+        "#FFE8A7"
+      ],
+      [
+        "#A0CBFF",
+        "#FBFFFF"
+      ]
+    ],
+    "editable": [
+      "text",
+      "color",
+      "accent",
+      "shape",
+      "material",
+      "size",
+      "weight",
+      "font",
+      "tracking",
+      "bend",
+      "depth",
+      "outline",
+      "slant",
+      "autoFit",
+      "maxLines",
+      "path",
+      "motion",
+      "speed",
+      "stagger",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "type-silver",
+    "name": "冰蓝银铬",
+    "renderer": "creativeText",
+    "category": "装饰",
+    "tags": [
+      "银色",
+      "金融",
+      "金属",
+      "立体",
+      "艺术字",
+      "标题",
+      "破浪而上"
+    ],
+    "previewColor": "#082564",
+    "source": {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "破浪而上",
+      "material": "silver",
+      "color": "#66BBFF",
+      "accent": "#FFFFFF",
+      "width": "100%",
+      "height": 128,
+      "size": 86,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "line",
+      "slant": 12,
+      "font": "sans",
+      "depth": 6,
+      "outline": 1.1,
+      "tracking": 2,
+      "motion": "lift"
+    },
+    "anchor": "center",
+    "role": "children",
+    "palettes": [
+      [
+        "#66BBFF",
+        "#FFFFFF"
+      ],
+      [
+        "#F58835",
+        "#FFE8A7"
+      ],
+      [
+        "#A0CBFF",
+        "#FBFFFF"
+      ]
+    ],
+    "editable": [
+      "text",
+      "color",
+      "accent",
+      "shape",
+      "material",
+      "size",
+      "weight",
+      "font",
+      "tracking",
+      "bend",
+      "depth",
+      "outline",
+      "slant",
+      "autoFit",
+      "maxLines",
+      "path",
+      "motion",
+      "speed",
+      "stagger",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "type-neon",
+    "name": "霓虹灯管",
+    "renderer": "creativeText",
+    "category": "装饰",
+    "tags": [
+      "霓虹",
+      "夜色",
+      "路径",
+      "曲线",
+      "艺术字",
+      "标题",
+      "霓虹夜游"
+    ],
+    "previewColor": "#180633",
+    "source": {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "霓虹夜游",
+      "material": "neon",
+      "color": "#E836FF",
+      "accent": "#FFF6FC",
+      "width": "100%",
+      "height": 128,
+      "size": 86,
+      "weight": 700,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "path",
+      "font": "sans",
+      "depth": 0,
+      "outline": 1.6,
+      "tracking": 5,
+      "motion": "wave",
+      "path": [
+        [
+          0.01,
+          0.68
+        ],
+        [
+          0.27,
+          0.04
+        ],
+        [
+          0.66,
+          0.91
+        ],
+        [
+          0.99,
+          0.24
+        ]
+      ]
+    },
+    "anchor": "center",
+    "role": "children",
+    "palettes": [
+      [
+        "#E836FF",
+        "#FFF6FC"
+      ],
+      [
+        "#F58835",
+        "#FFE8A7"
+      ],
+      [
+        "#A0CBFF",
+        "#FBFFFF"
+      ]
+    ],
+    "editable": [
+      "text",
+      "color",
+      "accent",
+      "shape",
+      "material",
+      "size",
+      "weight",
+      "font",
+      "tracking",
+      "bend",
+      "depth",
+      "outline",
+      "slant",
+      "autoFit",
+      "maxLines",
+      "path",
+      "motion",
+      "speed",
+      "stagger",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "type-ink",
+    "name": "山水墨印",
+    "renderer": "creativeText",
+    "category": "装饰",
+    "tags": [
+      "国风",
+      "水墨",
+      "自然",
+      "春日",
+      "艺术字",
+      "标题",
+      "春日来信"
+    ],
+    "previewColor": "#FFF1CF",
+    "source": {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "春日来信",
+      "material": "ink",
+      "color": "#104B3E",
+      "accent": "#FCF2CA",
+      "width": "100%",
+      "height": 128,
+      "size": 86,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "line",
+      "font": "serif",
+      "depth": 1,
+      "outline": 0.6,
+      "tracking": 4,
+      "motion": "wave"
+    },
+    "anchor": "center",
+    "role": "children",
+    "palettes": [
+      [
+        "#104B3E",
+        "#FCF2CA"
+      ],
+      [
+        "#F58835",
+        "#FFE8A7"
+      ],
+      [
+        "#A0CBFF",
+        "#FBFFFF"
+      ]
+    ],
+    "editable": [
+      "text",
+      "color",
+      "accent",
+      "shape",
+      "material",
+      "size",
+      "weight",
+      "font",
+      "tracking",
+      "bend",
+      "depth",
+      "outline",
+      "slant",
+      "autoFit",
+      "maxLines",
+      "path",
+      "motion",
+      "speed",
+      "stagger",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "type-pop",
+    "name": "撞色漫画",
+    "renderer": "creativeText",
+    "category": "装饰",
+    "tags": [
+      "漫画",
+      "撞色",
+      "潮流",
+      "立体",
+      "艺术字",
+      "标题",
+      "潮流玩家"
+    ],
+    "previewColor": "#2138BC",
+    "source": {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "潮流玩家",
+      "material": "pop",
+      "color": "#FFE940",
+      "accent": "#FF4F2D",
+      "width": "100%",
+      "height": 128,
+      "size": 86,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "arc",
+      "bend": -22,
+      "slant": 9,
+      "font": "sans",
+      "depth": 10,
+      "outline": 2.8,
+      "tracking": 3,
+      "motion": "pulse"
+    },
+    "anchor": "center",
+    "role": "children",
+    "palettes": [
+      [
+        "#FFE940",
+        "#FF4F2D"
+      ],
+      [
+        "#F58835",
+        "#FFE8A7"
+      ],
+      [
+        "#A0CBFF",
+        "#FBFFFF"
+      ]
+    ],
+    "editable": [
+      "text",
+      "color",
+      "accent",
+      "shape",
+      "material",
+      "size",
+      "weight",
+      "font",
+      "tracking",
+      "bend",
+      "depth",
+      "outline",
+      "slant",
+      "autoFit",
+      "maxLines",
+      "path",
+      "motion",
+      "speed",
+      "stagger",
+      "scale",
+      "rotate",
+      "opacity"
+    ]
+  },
+  {
+    "assetId": "fund-calendar",
+    "name": "分红日历与火箭",
+    "renderer": "imageComposer",
+    "source": {
+      "id": "calendar",
+      "name": "分红日历与火箭",
+      "component": "imageComposer",
+      "image": "fundCalendar",
+      "fit": "contain",
+      "width": 340,
+      "height": 277,
+      "effects": {
+        "shadowColor": "#DF4211",
+        "shadowBlur": 7,
+        "shadowY": 6,
+        "shadowStrength": 21,
+        "saturation": 94
+      }
+    },
+    "anchor": "center",
+    "role": "children",
+    "tags": [
+      "投教",
+      "基金分红",
+      "现金",
+      "火箭",
+      "理财",
+      "收益",
+      "图表",
+      "金币"
+    ],
+    "category": "金融",
+    "previewColor": "#FFE3BE",
+    "palettes": [],
+    "editable": [
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "fund-morning",
+    "name": "暖橙晨光",
+    "renderer": "art",
+    "source": {
+      "component": "art",
+      "id": "sunrise",
+      "name": "暖橙晨光",
+      "preset": "peachMorning",
+      "width": "100%",
+      "height": 405
+    },
+    "anchor": "center",
+    "role": "background",
+    "tags": [
+      "投教",
+      "基金分红",
+      "渐变",
+      "橙色",
+      "金币",
+      "背景"
+    ],
+    "category": "装饰",
+    "previewColor": "#FFDBB9",
+    "palettes": [],
+    "editable": [
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "fund-star",
+    "name": "星星贴纸",
+    "renderer": "art",
+    "source": {
+      "component": "art",
+      "id": "star",
+      "name": "星星贴纸",
+      "preset": "luckyStar",
+      "width": 60,
+      "height": 60
+    },
+    "anchor": "bottom-right",
+    "role": "decorations",
+    "tags": [
+      "投教",
+      "基金分红",
+      "星星",
+      "五角星",
+      "可爱",
+      "贴纸"
+    ],
+    "category": "装饰",
+    "previewColor": "#FFF2DC",
+    "palettes": [],
+    "editable": [
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "fund-pal",
+    "name": "小红熊",
+    "renderer": "art",
+    "source": {
+      "component": "art",
+      "id": "pal",
+      "name": "小红熊",
+      "preset": "redPal",
+      "width": 91,
+      "height": 89
+    },
+    "anchor": "bottom-right",
+    "role": "decorations",
+    "tags": [
+      "投教",
+      "基金分红",
+      "红熊",
+      "吉祥物",
+      "卡通",
+      "贴纸"
+    ],
+    "category": "装饰",
+    "previewColor": "#FFF2DC",
+    "palettes": [],
+    "editable": [
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  },
+  {
+    "assetId": "fund-gift",
+    "name": "红包",
+    "renderer": "art",
+    "source": {
+      "component": "art",
+      "id": "envelope",
+      "name": "红包",
+      "preset": "redEnvelope",
+      "width": 123,
+      "height": 123
+    },
+    "anchor": "bottom-right",
+    "role": "decorations",
+    "tags": [
+      "投教",
+      "基金分红",
+      "红包",
+      "金币",
+      "祝福"
+    ],
+    "category": "节日",
+    "previewColor": "#FFF2DC",
+    "palettes": [],
+    "editable": [
+      "opacity",
+      "rotate",
+      "scale"
+    ]
+  }
+]

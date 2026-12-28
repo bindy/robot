@@ -1,0 +1,698 @@
+#typeOpen svg,
+#editType {
+  color: var(--accent);
+}
+#editType {
+  background: var(--active);
+}
+@media (max-width: 1410px) {
+  header {
+    padding-inline: 8px;
+    gap: 1px;
+  }
+  header button {
+    padding-inline: 5px;
+  }
+}
+@media (max-width: 1250px) {
+  header :is(.slash, .product, .version) {
+    display: none;
+  }
+}
+@media (max-width: 1100px) {
+  header
+    :is(
+      #typeOpen,
+      #shaderOpen,
+      #interactionOpen,
+      #directorOpen,
+      #graphicsOpen,
+      #composerOpen,
+      #libraryOpen
+    )
+    svg {
+    display: none;
+  }
+}
+@media (max-width: 930px) {
+  header .brand {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 824px) {
+  header
+    button:is(
+      #shaderOpen,
+      #interactionOpen,
+      #directorOpen,
+      #graphicsOpen,
+      #composerOpen,
+      #typeOpen
+    ) {
+    font-size: 0;
+    gap: 0;
+  }
+  header
+    button:is(
+      #shaderOpen,
+      #interactionOpen,
+      #directorOpen,
+      #graphicsOpen,
+      #composerOpen,
+      #typeOpen
+    )::after {
+    font-size: 12px;
+  }
+  #typeOpen:after {
+    content: '字效';
+  }
+  #shaderOpen:after {
+    content: '特效';
+  }
+  #interactionOpen:after {
+    content: '交互';
+  }
+  #directorOpen:after {
+    content: '动效';
+  }
+  #graphicsOpen:after {
+    content: '图形';
+  }
+  #composerOpen:after {
+    content: '合成';
+  }
+}
+@media (max-width: 590px) {
+  header .brand {
+    display: none;
+  }
+  header {
+    gap: 0;
+    padding: 0 3px;
+  }
+  header button,
+  #shaderOpen,
+  #interactionOpen {
+    padding-inline: 3px;
+  }
+}
+@media (max-width: 460px) {
+  header #export {
+    font-size: 0;
+    gap: 0;
+    padding: 6px;
+  }
+  header #export svg {
+    display: block;
+  }
+  header #libraryOpen {
+    font-size: 12px;
+  }
+  #editType {
+    font-size: 12px;
+    padding: 4px;
+  }
+  #editType svg {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  header button,
+  #shaderOpen,
+  #interactionOpen {
+    padding-inline: 2px;
+  }
+  header #reset {
+    display: none;
+  }
+  header #export {
+    padding: 4px;
+  }
+}
+#typeLab {
+  --line: #e6e4df;
+  --soft: #f3f2ee;
+  --dim: #706e68;
+  --fire: #e44729;
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  background: #f7f6f2;
+  color: #252421;
+  overflow: auto;
+  font:
+    14px/1.45 'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Microsoft YaHei',
+    'Noto Sans CJK SC',
+    sans-serif;
+}
+#typeLab :focus-visible {
+  outline-color: var(--fire);
+}
+#typeLab button {
+  transition:
+    background 0.16s,
+    color 0.16s;
+}
+.tyMast {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.tyInner,
+.tyBody {
+  width: min(1240px, 92%);
+  margin: 0 auto;
+}
+.tyInner,
+.tyHeading,
+.tyPlayback,
+.tyPlayback label,
+.tyLabel,
+.tyColors label span {
+  display: flex;
+  align-items: center;
+}
+.tyInner {
+  height: 78px;
+  gap: 10px;
+}
+.tyInner strong {
+  font-size: 25px;
+  font-weight: 950;
+  letter-spacing: -1px;
+  line-height: 1;
+  padding-bottom: 2px;
+}
+.tyInner > span {
+  border-left: 1px solid #d9d7d1;
+  padding-left: 18px;
+  margin-left: 8px;
+  color: #625f58;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+.tyInner button {
+  height: 39px;
+  padding: 0 16px;
+  border-radius: 9px;
+}
+#typeBack {
+  color: #64625d;
+}
+#typePNG {
+  border: 1px solid #d8d7d3;
+}
+#typeLab button.tyBlack,
+#typePlay {
+  background: #211f1d;
+  color: white;
+}
+#typeLab button.tyBlack:hover,
+#typePlay:hover {
+  background: #494641;
+}
+#typeLab button:disabled {
+  opacity: 0.45;
+}
+#typeLab textarea:focus {
+  outline-color: var(--fire);
+}
+@media (max-width: 840px) and (min-height: 680px) and (orientation: portrait) {
+  #typeLab {
+    scroll-padding-top: calc(67px + min(55vw, 397px));
+  }
+  #typeLab .tyBody {
+    display: block;
+  }
+  #typeLab .tyMain {
+    display: contents;
+  }
+  #typeLab #typePaper {
+    position: sticky;
+    top: 63px;
+    z-index: 2;
+    box-shadow: 0 0 0 6px #f7f6f2;
+  }
+  #typeLab .tyPanel {
+    margin-top: 22px;
+  }
+}
+.tyBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(316px, 27vw, 370px);
+  gap: clamp(22px, 3vw, 46px);
+  padding: 36px 0 48px;
+  align-items: start;
+}
+.tyMain {
+  min-width: 0;
+}
+#typePaper {
+  aspect-ratio: 12/7;
+  border-radius: 16px;
+  overflow: hidden;
+  isolation: isolate;
+  background: repeating-conic-gradient(#e6e5e4 0% 25%, white 0% 50%) 50% /24px 24px;
+  position: relative;
+}
+#typeStage {
+  transform-origin: 0 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.tyAlpha :is([data-role='background'], [data-role='decorations']) {
+  visibility: hidden;
+}
+.tyPlayback {
+  gap: 14px;
+  padding: 16px 1px 19px;
+  border-bottom: 1px solid #dedbd4;
+  margin-bottom: 22px;
+}
+#typePlay {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  padding: 0;
+}
+#typeTime {
+  min-width: 52px;
+  font:
+    13px/1.3 ui-monospace,
+    monospace;
+}
+.tyPlayback label {
+  gap: 7px;
+  white-space: nowrap;
+  cursor: pointer;
+  font-size: 13px;
+}
+#typeAlpha {
+  accent-color: var(--fire);
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+#typeLab input[type='range'] {
+  flex: 1;
+  min-width: 32px;
+  appearance: none;
+  height: 24px;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+}
+#typeLab input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--fire) var(--pos, 0%), #e4e2dd var(--pos, 0%));
+}
+#typeLab input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border: 1px solid #bcbab6;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px #0002;
+}
+#typeLab input[type='range']::-moz-range-track {
+  height: 4px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--fire) var(--pos, 0%), #e4e2dd var(--pos, 0%));
+}
+#typeLab input[type='range']::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border: 1px solid #bcbab6;
+  background: white;
+  border-radius: 50%;
+}
+#typeLab input[type='range']:active::-webkit-slider-thumb,
+#typeLab #typeTimeline::-webkit-slider-thumb {
+  background: var(--fire);
+  border-color: var(--fire);
+}
+#typeLab #typeTimeline {
+  margin-right: 12px;
+}
+.tyHeading {
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.tyHeading h2 {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+.tyHeading span {
+  color: #716f68;
+  font:
+    12px ui-monospace,
+    monospace;
+  background: #eae8e2;
+  padding: 2px 7px;
+  border-radius: 5px;
+}
+#typeChoices {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(10px, 1.25vw, 18px);
+}
+#typeChoices button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  font-size: 13px;
+  min-width: 0;
+  border-radius: 10px;
+}
+#typeChoices button:hover {
+  background: transparent;
+  color: var(--fire);
+}
+#typeChoices canvas {
+  width: 100%;
+  aspect-ratio: 12/7;
+  border-radius: 9px;
+  display: block;
+}
+#typeChoices [aria-pressed='true'] {
+  color: #ce3215;
+  font-weight: 700;
+}
+#typeChoices [aria-pressed='true'] canvas {
+  outline: 2px solid var(--fire);
+  outline-offset: 3px;
+}
+.tyPanel {
+  background: white;
+  border-radius: 16px;
+  padding: 23px 25px 25px;
+  border: 1px solid #e5e3de;
+  box-shadow: 0 3px 9px #44331e04;
+}
+.tyPanel .tyHeading {
+  margin-bottom: 20px;
+}
+#typeReset {
+  color: var(--dim);
+  padding: 4px 6px;
+  font-size: 13px;
+  margin-right: -5px;
+}
+.tyLabel,
+.tyPanel label {
+  font-size: 13px;
+  font-weight: 500;
+}
+#typeMeasure {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--dim);
+  font-weight: 400;
+}
+#typeWords,
+.tyPanel select,
+.tyColors label span {
+  border: 1px solid #deddd9;
+  background: #fff;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 8px;
+}
+#typeWords {
+  display: block;
+  font-size: 20px;
+  line-height: 1.4;
+  padding: 11px 13px;
+  font-weight: 600;
+  resize: vertical;
+  color: #242321;
+  min-height: 54px;
+}
+#typeWords[aria-invalid='true'] {
+  border-color: var(--fire);
+}
+#typeError {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #bd361c;
+}
+.tyPair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 17px;
+}
+.tyPanel select {
+  padding: 0 10px;
+  font-size: 14px;
+  font-weight: 400;
+  height: 40px;
+}
+.tySection {
+  margin: 22px 0 0;
+  padding: 19px 0 14px;
+  border-block: 1px solid var(--line);
+}
+#typeShapes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  margin: 9px 0 14px;
+  background: var(--soft);
+  padding: 4px;
+  border-radius: 9px;
+}
+#typeShapes button {
+  padding: 7px 0;
+  font-size: 13px;
+  gap: 5px;
+}
+#typeShapes [aria-pressed='true'] {
+  color: #d0371b;
+  background: white;
+  box-shadow: 0 1px 3px #47352020;
+}
+#typeShapes button:hover {
+  color: var(--fire);
+}
+.tyControl {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 40px;
+}
+#typeSliders .tyControl {
+  color: #55534e;
+  font-weight: 400;
+}
+.tyControl output {
+  width: 46px;
+  padding: 4px 2px;
+  border-radius: 6px;
+  background: #f5f4f1;
+  font:
+    13px/1.5 ui-monospace,
+    monospace;
+  text-align: center;
+  color: #242321;
+}
+.tyCurve {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: radial-gradient(#c9c5bd88 1px, transparent 1px) center/12px 12px;
+  color: var(--fire, var(--accent));
+  margin-bottom: 8px;
+}
+.tyCurve svg {
+  display: block;
+  width: 100%;
+  touch-action: none;
+}
+.tyCurve g {
+  cursor: grab;
+}
+.tyCurve g:active {
+  cursor: grabbing;
+}
+.tyColors label span {
+  padding: 7px 9px;
+  gap: 8px;
+  font:
+    13px/1.45 ui-monospace,
+    monospace;
+}
+.tyColors input {
+  padding: 0;
+  border: none;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  border-radius: 5px;
+  overflow: hidden;
+  background: none;
+}
+.tyColors input::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+.tyColors input::-webkit-color-swatch {
+  border: 1px solid #0001;
+  border-radius: 5px;
+}
+#typeWeekly {
+  margin-top: 23px;
+  height: 44px;
+  border-radius: 9px;
+  width: 100%;
+  color: #bb361d;
+  background: #fff2ec;
+  font-weight: 600;
+}
+#typeWeekly:hover {
+  background: #ffe6db;
+}
+@media (max-width: 1080px) {
+  .tyBody,
+  .tyInner {
+    width: 94%;
+  }
+  .tyBody {
+    padding-top: 24px;
+  }
+  .tyPanel {
+    padding: 18px;
+  }
+  .tyMain {
+    position: sticky;
+    top: 96px;
+  }
+}
+@media (max-width: 840px) {
+  .tyInner,
+  .tyBody {
+    width: min(94%, 680px);
+  }
+  .tyBody {
+    grid-template-columns: 1fr;
+    padding-top: 20px;
+    gap: 22px;
+  }
+  .tyInner {
+    height: 62px;
+    gap: 6px;
+  }
+  .tyInner > span {
+    display: none;
+  }
+  .tyMain {
+    position: relative;
+    top: 0;
+  }
+  .tyInner button {
+    padding: 0 10px;
+    font-size: 13px;
+    height: 36px;
+  }
+  .tyPlayback {
+    margin-bottom: 14px;
+    padding: 12px 0;
+  }
+  .tyHeading {
+    margin-bottom: 13px;
+  }
+  .tyHeading h2 {
+    font-size: 16px;
+  }
+  .tyPanel .tyHeading {
+    margin-bottom: 13px;
+  }
+  .tySection {
+    margin-top: 16px;
+    padding-top: 14px;
+  }
+  #typePath {
+    max-width: 350px;
+    margin: auto;
+  }
+  #typeWords {
+    height: 56px;
+  }
+}
+@media (max-width: 540px) {
+  .tyInner,
+  .tyBody {
+    width: 92%;
+  }
+  .tyInner > svg {
+    width: 26px;
+  }
+  .tyInner strong {
+    font-size: 20px;
+  }
+  .tyInner #typeBack {
+    font-size: 0;
+    gap: 0;
+    padding: 0 6px;
+  }
+  .tyInner button {
+    padding: 0 8px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  #typeChoices {
+    gap: 8px;
+  }
+  #typeChoices canvas {
+    border-radius: 5px;
+  }
+  #typeChoices button {
+    gap: 8px;
+    font-size: 11px;
+  }
+  .tyPlayback {
+    gap: 7px;
+  }
+  .tyPlayback label,
+  #typeTime {
+    font-size: 12px;
+  }
+  #typeLab #typeTimeline {
+    margin-right: 5px;
+  }
+  #typePaper,
+  .tyPanel {
+    border-radius: 11px;
+  }
+  .tyColors label span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 359px) {
+  #typeChoices button {
+    font-size: 10px;
+  }
+  .tyInner #typePNG svg {
+    display: none;
+  }
+  .tyPanel {
+    padding: 13px;
+  }
+  .tyColors label span {
+    padding-inline: 5px;
+  }
+}

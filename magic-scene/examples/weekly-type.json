@@ -1,0 +1,1739 @@
+{
+  "id": "weekly",
+  "name": "一周财富点睛 · 立体标题版",
+  "component": "sceneContainer",
+  "children": [
+    {
+      "id": "cover",
+      "name": "头图",
+      "component": "sceneContainer",
+      "children": [
+        {
+          "id": "heroGraphic",
+          "name": "蓝金光轨",
+          "component": "sceneContainer",
+          "children": [],
+          "height": 163,
+          "decorations": [
+            {
+              "id": "sky",
+              "name": "星空",
+              "component": "graphicsRender",
+              "width": "100%",
+              "height": 264,
+              "anchor": "top",
+              "color": "#478AFF",
+              "accent": "#D7F9FF",
+              "nodes": [
+                {
+                  "id": "glow",
+                  "name": "星幕",
+                  "type": "starfield",
+                  "colors": [
+                    "@primary",
+                    "@accent",
+                    "#FFFFFF"
+                  ],
+                  "count": 115,
+                  "opacity": 0.85,
+                  "size": 1.2,
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.33
+                  }
+                },
+                {
+                  "id": "trace",
+                  "name": "微光弧线",
+                  "type": "bezier",
+                  "colors": [
+                    "@primary",
+                    "@accent",
+                    "@primary"
+                  ],
+                  "path": [
+                    [
+                      92,
+                      -5
+                    ],
+                    [
+                      221,
+                      42
+                    ],
+                    [
+                      291,
+                      63
+                    ],
+                    [
+                      420,
+                      1
+                    ]
+                  ],
+                  "width": 1.2,
+                  "opacity": 0.24
+                },
+                {
+                  "id": "north",
+                  "name": "星光",
+                  "type": "starburst",
+                  "colors": [
+                    "@accent",
+                    "#FFFFFF"
+                  ],
+                  "x": 74,
+                  "y": 98,
+                  "radius": 9,
+                  "glow": 17
+                }
+              ]
+            },
+            {
+              "id": "wake1",
+              "name": "蓝色光带",
+              "component": "graphicsRender",
+              "width": "100%",
+              "height": 195,
+              "anchor": "top",
+              "color": "#2467FF",
+              "accent": "#65F3FF",
+              "nodes": [
+                {
+                  "id": "aura",
+                  "name": "环境光",
+                  "type": "lightRibbon",
+                  "colors": [
+                    "@primary",
+                    "@primary",
+                    "@accent"
+                  ],
+                  "path": [
+                    [
+                      -8,
+                      128
+                    ],
+                    [
+                      112,
+                      114
+                    ],
+                    [
+                      137,
+                      242
+                    ],
+                    [
+                      418,
+                      194
+                    ]
+                  ],
+                  "width": 18,
+                  "glow": 36,
+                  "strands": 6,
+                  "particles": 0,
+                  "opacity": 0.63,
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.08
+                  }
+                },
+                {
+                  "id": "fibers",
+                  "name": "光带细丝",
+                  "type": "lightRibbon",
+                  "colors": [
+                    "@primary",
+                    "@accent",
+                    "@primary"
+                  ],
+                  "path": [
+                    [
+                      -10,
+                      114
+                    ],
+                    [
+                      116,
+                      144
+                    ],
+                    [
+                      188,
+                      264
+                    ],
+                    [
+                      425,
+                      152
+                    ]
+                  ],
+                  "width": 7,
+                  "glow": 8,
+                  "strands": 25,
+                  "particles": 0,
+                  "opacity": 0.78,
+                  "blend": "screen",
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.12
+                  }
+                },
+                {
+                  "id": "beam",
+                  "name": "主光束",
+                  "type": "lightRibbon",
+                  "colors": [
+                    "@primary",
+                    "@accent",
+                    "#FFFFFF",
+                    "@accent"
+                  ],
+                  "path": [
+                    [
+                      -8,
+                      128
+                    ],
+                    [
+                      112,
+                      114
+                    ],
+                    [
+                      137,
+                      242
+                    ],
+                    [
+                      418,
+                      194
+                    ]
+                  ],
+                  "width": 5,
+                  "glow": 15,
+                  "strands": 16,
+                  "particles": 0,
+                  "blend": "screen",
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.22
+                  }
+                },
+                {
+                  "id": "sparkles",
+                  "name": "星点",
+                  "type": "particles",
+                  "colors": [
+                    "#FFFFFF",
+                    "@accent",
+                    "@primary"
+                  ],
+                  "path": [
+                    [
+                      -8,
+                      128
+                    ],
+                    [
+                      112,
+                      114
+                    ],
+                    [
+                      137,
+                      242
+                    ],
+                    [
+                      418,
+                      194
+                    ]
+                  ],
+                  "count": 145,
+                  "spread": 35,
+                  "size": 1.35,
+                  "opacity": 0.88,
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.17
+                  }
+                }
+              ]
+            },
+            {
+              "id": "wake2",
+              "name": "金色光带",
+              "component": "graphicsRender",
+              "width": "100%",
+              "height": 182,
+              "anchor": "top",
+              "color": "#FF630E",
+              "accent": "#FFE680",
+              "nodes": [
+                {
+                  "id": "aura",
+                  "name": "环境光",
+                  "type": "lightRibbon",
+                  "colors": [
+                    "@primary",
+                    "@primary",
+                    "@accent"
+                  ],
+                  "path": [
+                    [
+                      115,
+                      257
+                    ],
+                    [
+                      201,
+                      217
+                    ],
+                    [
+                      317,
+                      223
+                    ],
+                    [
+                      412,
+                      92
+                    ]
+                  ],
+                  "width": 18,
+                  "glow": 36,
+                  "strands": 6,
+                  "particles": 0,
+                  "opacity": 0.63,
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.08
+                  },
+                  "fadeIn": 0.28
+                },
+                {
+                  "id": "fibers",
+                  "name": "光带细丝",
+                  "type": "lightRibbon",
+                  "colors": [
+                    "@primary",
+                    "@accent",
+                    "@primary"
+                  ],
+                  "path": [
+                    [
+                      109,
+                      259
+                    ],
+                    [
+                      253,
+                      263
+                    ],
+                    [
+                      346,
+                      160
+                    ],
+                    [
+                      401,
+                      60
+                    ]
+                  ],
+                  "width": 7,
+                  "glow": 8,
+                  "strands": 25,
+                  "particles": 0,
+                  "opacity": 0.78,
+                  "blend": "screen",
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.12
+                  },
+                  "fadeIn": 0.28
+                },
+                {
+                  "id": "beam",
+                  "name": "主光束",
+                  "type": "lightRibbon",
+                  "colors": [
+                    "@primary",
+                    "@accent",
+                    "#FFFFFF",
+                    "@accent"
+                  ],
+                  "path": [
+                    [
+                      115,
+                      257
+                    ],
+                    [
+                      201,
+                      217
+                    ],
+                    [
+                      317,
+                      223
+                    ],
+                    [
+                      412,
+                      92
+                    ]
+                  ],
+                  "width": 5,
+                  "glow": 15,
+                  "strands": 16,
+                  "particles": 0,
+                  "blend": "screen",
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.22
+                  },
+                  "fadeIn": 0.28
+                },
+                {
+                  "id": "sparkles",
+                  "name": "星点",
+                  "type": "particles",
+                  "colors": [
+                    "#FFFFFF",
+                    "@accent",
+                    "@primary"
+                  ],
+                  "path": [
+                    [
+                      115,
+                      257
+                    ],
+                    [
+                      201,
+                      217
+                    ],
+                    [
+                      317,
+                      223
+                    ],
+                    [
+                      412,
+                      92
+                    ]
+                  ],
+                  "count": 145,
+                  "spread": 35,
+                  "size": 1.35,
+                  "opacity": 0.88,
+                  "animation": {
+                    "type": "flow",
+                    "speed": 0.17
+                  }
+                }
+              ]
+            },
+            {
+              "id": "horse",
+              "name": "冰蓝骏马",
+              "component": "imageComposer",
+              "width": 242,
+              "height": 185,
+              "anchor": "top-right",
+              "offset": [
+                -14,
+                -9
+              ],
+              "image": "chromeHorse",
+              "fit": "stretch",
+              "effects": {
+                "shadows": "#081950",
+                "middle": "#298BEB",
+                "lights": "#95F4FF",
+                "tone": 43,
+                "contrast": 7,
+                "brightness": 3,
+                "saturation": 108,
+                "rimColor": "#98F6FF",
+                "rimStrength": 75,
+                "rimAngle": -66,
+                "rimWidth": 2.2,
+                "glow": 13,
+                "shadowColor": "#050D43",
+                "shadowStrength": 66,
+                "shadowX": -3,
+                "shadowY": 6,
+                "shadowBlur": 7,
+                "zoom": 85
+              }
+            },
+            {
+              "id": "logo",
+              "name": "品牌文字",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "brandName",
+                  "name": "中文名",
+                  "component": "text",
+                  "text": "广发证券",
+                  "size": 17.1,
+                  "color": "#FFFFFF",
+                  "weight": 900,
+                  "lineHeight": 1.28,
+                  "italic": true,
+                  "tracking": 2
+                },
+                {
+                  "id": "brandEN",
+                  "name": "英文名",
+                  "component": "text",
+                  "text": "GF SECURITIES",
+                  "size": 6.9,
+                  "color": "#FFFFFF",
+                  "weight": 700,
+                  "lineHeight": 1.3,
+                  "tracking": 1.52
+                }
+              ],
+              "anchor": "top-left",
+              "offset": [
+                26,
+                22
+              ],
+              "gap": 2,
+              "width": 100
+            }
+          ]
+        },
+        {
+          "component": "creativeText",
+          "id": "title",
+          "name": "主标题",
+          "text": "一周财富点睛",
+          "material": "silver",
+          "color": "#66BBFF",
+          "accent": "#FFFFFF",
+          "width": "100%",
+          "height": 60,
+          "size": 50,
+          "weight": 900,
+          "maxLines": 1,
+          "autoFit": true,
+          "shape": "line",
+          "slant": 12,
+          "font": "sans",
+          "depth": 6,
+          "outline": 1.1,
+          "tracking": 2,
+          "motion": "shine"
+        },
+        {
+          "id": "sub",
+          "name": "会议解读",
+          "component": "text",
+          "text": "稳住当下，谋划长远——中央经济工作会议解读",
+          "size": 13.75,
+          "color": "#FFFFFF",
+          "weight": 700,
+          "lineHeight": 2.05,
+          "align": "center",
+          "finish": "lead"
+        }
+      ],
+      "finish": "sky",
+      "gap": 2,
+      "background": {
+        "id": "shaderSky",
+        "name": "星空隧道",
+        "component": "shaderRender",
+        "effect": "starTunnel",
+        "colors": [
+          "#010626",
+          "#1F4CFF",
+          "#61B7FF",
+          "#FFF7DD"
+        ],
+        "noise": {
+          "scale": 1.65,
+          "octaves": 4
+        },
+        "distortion": 0.21,
+        "metallic": 0.86,
+        "speed": 0.33,
+        "grain": 0.01,
+        "seed": 0,
+        "opacity": 0.56,
+        "interaction": "pointer",
+        "finish": "shaderSky"
+      }
+    },
+    {
+      "id": "review",
+      "name": "本周回顾",
+      "component": "sceneContainer",
+      "children": [
+        {
+          "id": "brief",
+          "name": "市场回顾",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "briefTitle",
+              "name": "标签",
+              "component": "text",
+              "text": "市场\n回顾",
+              "size": 16,
+              "color": "#FFDF88",
+              "weight": 800,
+              "lineHeight": 1.32,
+              "width": 50,
+              "align": "center",
+              "finish": "highlight"
+            },
+            {
+              "id": "briefCopy",
+              "name": "市场回顾内容",
+              "component": "text",
+              "text": "观察市场节奏，关注结构变化。以下内容为版式演示，不代表当前市场观点。",
+              "size": 14.35,
+              "color": "#ECF5FF",
+              "weight": 500,
+              "lineHeight": 1.47
+            }
+          ],
+          "layout": "horizontal",
+          "gap": 20,
+          "finish": "brief",
+          "radius": 12,
+          "padding": [
+            15,
+            14,
+            16,
+            8
+          ],
+          "decorations": [
+            {
+              "id": "briefStar",
+              "name": "星光",
+              "component": "art",
+              "preset": "twinkle",
+              "width": 18,
+              "height": 18,
+              "anchor": "top-left",
+              "offset": [
+                51,
+                -8
+              ]
+            }
+          ]
+        }
+      ],
+      "padding": [
+        15,
+        24,
+        0,
+        24
+      ],
+      "gap": 0
+    },
+    {
+      "id": "macroSection",
+      "name": "重要宏观事件及数据",
+      "component": "sceneContainer",
+      "children": [
+        {
+          "id": "section1",
+          "name": "重要宏观事件及数据",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "en1",
+              "name": "英文眉题",
+              "component": "text",
+              "text": "MACRO EVENTS",
+              "size": 7.6,
+              "color": "#93B8F3",
+              "weight": 600,
+              "lineHeight": 1.15,
+              "align": "center",
+              "tracking": 2.5
+            },
+            {
+              "id": "line1",
+              "name": "装饰标题",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "heading1",
+                  "name": "章节标题",
+                  "component": "text",
+                  "text": "重要宏观事件及数据",
+                  "size": 22.6,
+                  "color": "#E9F5FF",
+                  "weight": 900,
+                  "lineHeight": 1.31,
+                  "align": "center",
+                  "finish": "sectionTitle"
+                }
+              ],
+              "decorations": [
+                {
+                  "id": "left1",
+                  "name": "左侧饰线",
+                  "component": "art",
+                  "preset": "headingLine",
+                  "width": 57,
+                  "height": 23,
+                  "anchor": "left",
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "right1",
+                  "name": "右侧饰线",
+                  "component": "art",
+                  "preset": "headingLine",
+                  "rotate": 180,
+                  "width": 57,
+                  "height": 23,
+                  "anchor": "right",
+                  "offset": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "gap": 3
+        },
+        {
+          "id": "macro",
+          "name": "宏观事件",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "inland",
+              "name": "国内",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "inland-label",
+                  "name": "标签",
+                  "component": "text",
+                  "text": "国内",
+                  "size": 14.9,
+                  "color": "#FFDF88",
+                  "weight": 800,
+                  "lineHeight": 1.55,
+                  "width": 45,
+                  "finish": "highlight"
+                },
+                {
+                  "id": "inland-copy",
+                  "name": "正文",
+                  "component": "text",
+                  "text": "跟踪重要会议部署与经济数据，关注政策落地进度。",
+                  "size": 14.7,
+                  "color": "#EFF6FF",
+                  "weight": 500,
+                  "lineHeight": 1.55
+                }
+              ],
+              "layout": "horizontal",
+              "gap": 0,
+              "padding": [
+                8,
+                0,
+                11,
+                0
+              ],
+              "finish": "strategy"
+            },
+            {
+              "id": "overseas",
+              "name": "海外",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "overseas-label",
+                  "name": "标签",
+                  "component": "text",
+                  "text": "海外",
+                  "size": 14.9,
+                  "color": "#FFDF88",
+                  "weight": 800,
+                  "lineHeight": 1.55,
+                  "width": 45,
+                  "finish": "highlight"
+                },
+                {
+                  "id": "overseas-copy",
+                  "name": "正文",
+                  "component": "text",
+                  "text": "观察主要央行政策及全球市场变化。",
+                  "size": 14.7,
+                  "color": "#EFF6FF",
+                  "weight": 500,
+                  "lineHeight": 1.55
+                }
+              ],
+              "layout": "horizontal",
+              "gap": 0,
+              "padding": [
+                8,
+                0,
+                11,
+                0
+              ]
+            }
+          ],
+          "finish": "glass",
+          "radius": 12,
+          "padding": [
+            6,
+            16,
+            5,
+            16
+          ],
+          "decorations": [
+            {
+              "id": "macro1",
+              "name": "星光",
+              "component": "art",
+              "preset": "twinkle",
+              "width": 18,
+              "height": 18,
+              "anchor": "left",
+              "offset": [
+                -10,
+                44
+              ]
+            },
+            {
+              "id": "macro2",
+              "name": "星光",
+              "component": "art",
+              "preset": "twinkle",
+              "width": 18,
+              "height": 18,
+              "anchor": "right",
+              "offset": [
+                14,
+                -18
+              ]
+            }
+          ]
+        }
+      ],
+      "padding": [
+        15,
+        24,
+        0,
+        24
+      ],
+      "gap": 10
+    },
+    {
+      "id": "split1",
+      "name": "蓝金弧光",
+      "component": "art",
+      "preset": "crest",
+      "width": "100%",
+      "height": 64
+    },
+    {
+      "id": "allocationSection",
+      "name": "大类资产配置",
+      "component": "sceneContainer",
+      "children": [
+        {
+          "id": "section2",
+          "name": "大类资产配置和策略建议",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "en2",
+              "name": "英文眉题",
+              "component": "text",
+              "text": "ASSET ALLOCATION",
+              "size": 7.6,
+              "color": "#93B8F3",
+              "weight": 600,
+              "lineHeight": 1.15,
+              "align": "center",
+              "tracking": 2.5
+            },
+            {
+              "id": "line2",
+              "name": "装饰标题",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "heading2",
+                  "name": "章节标题",
+                  "component": "text",
+                  "text": "大类资产配置和策略建议",
+                  "size": 22.1,
+                  "color": "#E9F5FF",
+                  "weight": 900,
+                  "lineHeight": 1.31,
+                  "align": "center",
+                  "finish": "sectionTitle"
+                }
+              ],
+              "decorations": [
+                {
+                  "id": "left2",
+                  "name": "左侧饰线",
+                  "component": "art",
+                  "preset": "headingLine",
+                  "width": 37,
+                  "height": 23,
+                  "anchor": "left",
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "right2",
+                  "name": "右侧饰线",
+                  "component": "art",
+                  "preset": "headingLine",
+                  "rotate": 180,
+                  "width": 37,
+                  "height": 23,
+                  "anchor": "right",
+                  "offset": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "gap": 3
+        },
+        {
+          "id": "allocation",
+          "name": "资产配置",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "point1",
+              "name": "配置要点 1",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "diamond1",
+                  "name": "菱形标记",
+                  "component": "text",
+                  "text": "❖",
+                  "size": 13.4,
+                  "color": "#FFDF88",
+                  "weight": 800,
+                  "lineHeight": 1.7,
+                  "width": 17
+                },
+                {
+                  "id": "description1",
+                  "name": "配置说明",
+                  "component": "text",
+                  "text": "国内宏观：关注经济运行和政策方向，理解变化背后的中长期趋势。",
+                  "size": 14.65,
+                  "color": "#EFF6FF",
+                  "weight": 500,
+                  "lineHeight": 1.55
+                }
+              ],
+              "layout": "horizontal",
+              "padding": [
+                10,
+                0,
+                10,
+                0
+              ],
+              "finish": "strategy"
+            },
+            {
+              "id": "point2",
+              "name": "配置要点 2",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "diamond2",
+                  "name": "菱形标记",
+                  "component": "text",
+                  "text": "❖",
+                  "size": 13.4,
+                  "color": "#FFDF88",
+                  "weight": 800,
+                  "lineHeight": 1.7,
+                  "width": 17
+                },
+                {
+                  "id": "description2",
+                  "name": "配置说明",
+                  "component": "text",
+                  "text": "海外宏观：跟踪增长、通胀与政策节奏，关注跨市场风险变化。",
+                  "size": 14.65,
+                  "color": "#EFF6FF",
+                  "weight": 500,
+                  "lineHeight": 1.55
+                }
+              ],
+              "layout": "horizontal",
+              "padding": [
+                10,
+                0,
+                10,
+                0
+              ],
+              "finish": "strategy"
+            },
+            {
+              "id": "point3",
+              "name": "配置要点 3",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "diamond3",
+                  "name": "菱形标记",
+                  "component": "text",
+                  "text": "❖",
+                  "size": 13.4,
+                  "color": "#FFDF88",
+                  "weight": 800,
+                  "lineHeight": 1.7,
+                  "width": 17
+                },
+                {
+                  "id": "description3",
+                  "name": "配置说明",
+                  "component": "text",
+                  "text": "配置思路：结合自身期限与风险承受能力，重视分散配置与动态评估。",
+                  "size": 14.65,
+                  "color": "#EFF6FF",
+                  "weight": 500,
+                  "lineHeight": 1.55
+                }
+              ],
+              "layout": "horizontal",
+              "padding": [
+                10,
+                0,
+                10,
+                0
+              ]
+            }
+          ],
+          "finish": "glass",
+          "radius": 12,
+          "padding": [
+            6,
+            16,
+            17,
+            16
+          ],
+          "decorations": [
+            {
+              "id": "allocationStar",
+              "name": "星光",
+              "component": "art",
+              "preset": "twinkle",
+              "width": 22,
+              "height": 22,
+              "anchor": "right",
+              "offset": [
+                14,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "padding": [
+        0,
+        24,
+        0,
+        24
+      ],
+      "gap": 12
+    },
+    {
+      "id": "split2",
+      "name": "蓝金弧光",
+      "component": "art",
+      "preset": "trough",
+      "width": "100%",
+      "height": 54
+    },
+    {
+      "id": "strategySection",
+      "name": "策略解析",
+      "component": "sceneContainer",
+      "children": [
+        {
+          "id": "section3",
+          "name": "配置策略",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "en3",
+              "name": "英文眉题",
+              "component": "text",
+              "text": "STRATEGY",
+              "size": 7.6,
+              "color": "#93B8F3",
+              "weight": 600,
+              "lineHeight": 1.15,
+              "align": "center",
+              "tracking": 2.5
+            },
+            {
+              "id": "line3",
+              "name": "装饰标题",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "heading3",
+                  "name": "章节标题",
+                  "component": "text",
+                  "text": "配置策略",
+                  "size": 22.5,
+                  "color": "#E9F5FF",
+                  "weight": 900,
+                  "lineHeight": 1.31,
+                  "align": "center",
+                  "finish": "sectionTitle"
+                }
+              ],
+              "decorations": [
+                {
+                  "id": "left3",
+                  "name": "左侧饰线",
+                  "component": "art",
+                  "preset": "headingLine",
+                  "width": 112,
+                  "height": 23,
+                  "anchor": "left",
+                  "offset": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "right3",
+                  "name": "右侧饰线",
+                  "component": "art",
+                  "preset": "headingLine",
+                  "rotate": 180,
+                  "width": 112,
+                  "height": 23,
+                  "anchor": "right",
+                  "offset": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "gap": 3
+        },
+        {
+          "id": "strategies",
+          "name": "配置策略",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "strategy1",
+              "name": "权益方面",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "strategyBody1",
+                  "name": "策略文案",
+                  "component": "sceneContainer",
+                  "children": [
+                    {
+                      "id": "strategyTitle1",
+                      "name": "策略标题",
+                      "component": "text",
+                      "text": "权益方面",
+                      "size": 16.4,
+                      "color": "#FFDF88",
+                      "weight": 700,
+                      "lineHeight": 1.36,
+                      "finish": "highlight"
+                    },
+                    {
+                      "id": "strategyCopy1",
+                      "name": "策略说明",
+                      "component": "text",
+                      "text": "关注基本面与估值匹配，避免追逐短期热点；根据自身投资目标与持有期限评估波动。",
+                      "size": 14.6,
+                      "color": "#EFF6FF",
+                      "weight": 500,
+                      "lineHeight": 1.55
+                    }
+                  ],
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    20,
+                    0
+                  ],
+                  "finish": "strategy"
+                }
+              ],
+              "padding": [
+                0,
+                12,
+                0,
+                30
+              ],
+              "decorations": [
+                {
+                  "id": "strategyMarker1",
+                  "name": "节点",
+                  "component": "art",
+                  "preset": "timeline",
+                  "width": 16,
+                  "height": 108,
+                  "anchor": "top-left",
+                  "offset": [
+                    2,
+                    -1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "strategy2",
+              "name": "债市方面",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "strategyBody2",
+                  "name": "策略文案",
+                  "component": "sceneContainer",
+                  "children": [
+                    {
+                      "id": "strategyTitle2",
+                      "name": "策略标题",
+                      "component": "text",
+                      "text": "债市方面",
+                      "size": 16.4,
+                      "color": "#FFDF88",
+                      "weight": 700,
+                      "lineHeight": 1.36,
+                      "finish": "highlight"
+                    },
+                    {
+                      "id": "strategyCopy2",
+                      "name": "策略说明",
+                      "component": "text",
+                      "text": "关注利率变化、信用风险与产品期限，理解净值波动，避免将历史表现当作未来承诺。",
+                      "size": 14.6,
+                      "color": "#EFF6FF",
+                      "weight": 500,
+                      "lineHeight": 1.55
+                    }
+                  ],
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    20,
+                    0
+                  ],
+                  "finish": "strategy"
+                }
+              ],
+              "padding": [
+                0,
+                12,
+                0,
+                30
+              ],
+              "decorations": [
+                {
+                  "id": "strategyMarker2",
+                  "name": "节点",
+                  "component": "art",
+                  "preset": "timeline",
+                  "width": 16,
+                  "height": 108,
+                  "anchor": "top-left",
+                  "offset": [
+                    2,
+                    -1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "strategy3",
+              "name": "另类策略方面",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "strategyBody3",
+                  "name": "策略文案",
+                  "component": "sceneContainer",
+                  "children": [
+                    {
+                      "id": "strategyTitle3",
+                      "name": "策略标题",
+                      "component": "text",
+                      "text": "另类策略方面",
+                      "size": 16.4,
+                      "color": "#FFDF88",
+                      "weight": 700,
+                      "lineHeight": 1.36,
+                      "finish": "highlight"
+                    },
+                    {
+                      "id": "strategyCopy3",
+                      "name": "策略说明",
+                      "component": "text",
+                      "text": "先理解策略机制和风险来源，再评估适配程度；分散配置不代表消除风险。",
+                      "size": 14.6,
+                      "color": "#EFF6FF",
+                      "weight": 500,
+                      "lineHeight": 1.55
+                    }
+                  ],
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    0,
+                    20,
+                    0
+                  ]
+                }
+              ],
+              "padding": [
+                0,
+                12,
+                0,
+                30
+              ],
+              "decorations": [
+                {
+                  "id": "strategyLast",
+                  "name": "末节点",
+                  "component": "art",
+                  "preset": "stud",
+                  "width": 16,
+                  "height": 16,
+                  "anchor": "top-left",
+                  "offset": [
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "gap": 12,
+          "decorations": [
+            {
+              "id": "strategyStar",
+              "name": "星光",
+              "component": "art",
+              "preset": "twinkle",
+              "width": 18,
+              "height": 18,
+              "anchor": "right",
+              "offset": [
+                14,
+                20
+              ]
+            }
+          ]
+        }
+      ],
+      "padding": [
+        0,
+        24,
+        0,
+        24
+      ],
+      "gap": 16,
+      "decorations": [
+        {
+          "id": "strategyGlow",
+          "component": "art",
+          "name": "星芒",
+          "preset": "twinkle",
+          "width": 18,
+          "height": 18,
+          "anchor": "top-left",
+          "offset": [
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foot",
+      "name": "栏目与服务",
+      "component": "sceneContainer",
+      "children": [
+        {
+          "id": "entries",
+          "name": "栏目入口",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "entry1",
+              "name": "布局全球市场",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "entryTitle1",
+                  "name": "入口名称",
+                  "component": "text",
+                  "text": "布局全球市场",
+                  "size": 21.6,
+                  "color": "#06407D",
+                  "weight": 900,
+                  "lineHeight": 1.25,
+                  "finish": "cardTitle"
+                },
+                {
+                  "id": "entrySub1",
+                  "name": "入口说明",
+                  "component": "text",
+                  "text": "栏目展示 · 测试示例",
+                  "size": 10.7,
+                  "color": "#31567D",
+                  "weight": 600,
+                  "lineHeight": 1.25
+                }
+              ],
+              "gap": 6,
+              "padding": [
+                15,
+                119,
+                15,
+                20
+              ],
+              "finish": "market",
+              "clip": true,
+              "radius": 10,
+              "decorations": [
+                {
+                  "id": "entryArt1",
+                  "name": "栏目图标",
+                  "component": "art",
+                  "preset": "globeBadge",
+                  "width": 113,
+                  "height": 68,
+                  "anchor": "right",
+                  "offset": [
+                    -6,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "entry2",
+              "name": "债券ETF",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "entryTitle2",
+                  "name": "入口名称",
+                  "component": "text",
+                  "text": "债券ETF",
+                  "size": 21.6,
+                  "color": "#123D82",
+                  "weight": 900,
+                  "lineHeight": 1.25,
+                  "finish": "cardTitle"
+                },
+                {
+                  "id": "entrySub2",
+                  "name": "入口说明",
+                  "component": "text",
+                  "text": "栏目展示 · 测试示例",
+                  "size": 10.7,
+                  "color": "#375879",
+                  "weight": 600,
+                  "lineHeight": 1.25
+                }
+              ],
+              "gap": 6,
+              "padding": [
+                15,
+                119,
+                15,
+                20
+              ],
+              "finish": "bonds",
+              "clip": true,
+              "radius": 10,
+              "decorations": [
+                {
+                  "id": "entryArt2",
+                  "name": "栏目图标",
+                  "component": "art",
+                  "preset": "bondBadge",
+                  "width": 113,
+                  "height": 68,
+                  "anchor": "right",
+                  "offset": [
+                    -6,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "entry3",
+              "name": "ETF热点排行",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "entryTitle3",
+                  "name": "入口名称",
+                  "component": "text",
+                  "text": "ETF热点排行",
+                  "size": 21.6,
+                  "color": "#A9203F",
+                  "weight": 900,
+                  "lineHeight": 1.25,
+                  "finish": "cardTitle"
+                },
+                {
+                  "id": "entrySub3",
+                  "name": "入口说明",
+                  "component": "text",
+                  "text": "栏目展示 · 测试示例",
+                  "size": 10.7,
+                  "color": "#8D3641",
+                  "weight": 600,
+                  "lineHeight": 1.25
+                }
+              ],
+              "gap": 6,
+              "padding": [
+                15,
+                119,
+                15,
+                20
+              ],
+              "finish": "hot",
+              "clip": true,
+              "radius": 10,
+              "decorations": [
+                {
+                  "id": "entryArt3",
+                  "name": "栏目图标",
+                  "component": "art",
+                  "preset": "fireBadge",
+                  "width": 113,
+                  "height": 68,
+                  "anchor": "right",
+                  "offset": [
+                    -6,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "entry4",
+              "name": "可转债进阶攻略",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "entryTitle4",
+                  "name": "入口名称",
+                  "component": "text",
+                  "text": "可转债进阶攻略",
+                  "size": 21.6,
+                  "color": "#FFE094",
+                  "weight": 900,
+                  "lineHeight": 1.25,
+                  "finish": "cardTitle"
+                },
+                {
+                  "id": "entrySub4",
+                  "name": "入口说明",
+                  "component": "text",
+                  "text": "栏目展示 · 测试示例",
+                  "size": 10.7,
+                  "color": "#FFECBF",
+                  "weight": 600,
+                  "lineHeight": 1.25
+                }
+              ],
+              "gap": 6,
+              "padding": [
+                15,
+                119,
+                15,
+                20
+              ],
+              "finish": "convert",
+              "clip": true,
+              "radius": 10,
+              "decorations": [
+                {
+                  "id": "entryArt4",
+                  "name": "栏目图标",
+                  "component": "art",
+                  "preset": "coinBadge",
+                  "width": 113,
+                  "height": 68,
+                  "anchor": "right",
+                  "offset": [
+                    -6,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "entry5",
+              "name": "短线投顾看股",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "entryTitle5",
+                  "name": "入口名称",
+                  "component": "text",
+                  "text": "短线投顾看股",
+                  "size": 21.6,
+                  "color": "#96360D",
+                  "weight": 900,
+                  "lineHeight": 1.25,
+                  "finish": "cardTitle"
+                },
+                {
+                  "id": "entrySub5",
+                  "name": "入口说明",
+                  "component": "text",
+                  "text": "栏目展示 · 测试示例",
+                  "size": 10.7,
+                  "color": "#96481E",
+                  "weight": 600,
+                  "lineHeight": 1.25
+                }
+              ],
+              "gap": 6,
+              "padding": [
+                15,
+                119,
+                15,
+                20
+              ],
+              "finish": "stock",
+              "clip": true,
+              "radius": 10,
+              "decorations": [
+                {
+                  "id": "entryArt5",
+                  "name": "栏目图标",
+                  "component": "art",
+                  "preset": "stockBadge",
+                  "width": 113,
+                  "height": 68,
+                  "anchor": "right",
+                  "offset": [
+                    -6,
+                    0
+                  ]
+                }
+              ]
+            }
+          ],
+          "gap": 8
+        },
+        {
+          "id": "footnote",
+          "name": "声明与按钮",
+          "component": "sceneContainer",
+          "children": [
+            {
+              "id": "notice",
+              "name": "风险提示",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "noticeCopy",
+                  "name": "免责声明",
+                  "component": "text",
+                  "text": "本页面为 graphicsRender 效果对照测试稿，非最新研究观点，不构成投资建议。市场有风险，投资需谨慎。请勿发布或用于对客宣传。",
+                  "size": 12.25,
+                  "color": "#E1EDFF",
+                  "weight": 500,
+                  "lineHeight": 1.65
+                }
+              ],
+              "finish": "glass",
+              "radius": 12,
+              "padding": [
+                24,
+                17
+              ]
+            },
+            {
+              "id": "buttons",
+              "name": "底部按钮",
+              "component": "sceneContainer",
+              "children": [
+                {
+                  "id": "contact",
+                  "name": "联系客服",
+                  "component": "text",
+                  "text": "联系客服",
+                  "size": 16.2,
+                  "color": "#FFFFFF",
+                  "weight": 800,
+                  "lineHeight": 1.5,
+                  "align": "center",
+                  "padding": [
+                    10,
+                    0
+                  ],
+                  "radius": 30,
+                  "finish": "contact"
+                },
+                {
+                  "id": "more",
+                  "name": "查看更多",
+                  "component": "text",
+                  "text": "查看更多",
+                  "size": 16.2,
+                  "color": "#FFFFFF",
+                  "weight": 800,
+                  "lineHeight": 1.5,
+                  "align": "center",
+                  "padding": [
+                    10,
+                    0
+                  ],
+                  "radius": 30,
+                  "finish": "more"
+                }
+              ],
+              "layout": "horizontal",
+              "gap": 16
+            }
+          ],
+          "gap": 23
+        }
+      ],
+      "padding": [
+        33,
+        24,
+        0,
+        24
+      ],
+      "gap": 31
+    },
+    {
+      "id": "split3",
+      "name": "蓝金弧光",
+      "component": "art",
+      "preset": "footerGlow",
+      "width": "100%",
+      "height": 54
+    }
+  ],
+  "version": 1,
+  "designWidth": 390,
+  "clip": true,
+  "color": "#030933"
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>一周财富点睛 · 版式测试稿</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#020623;color:#e8f0ff;font:15px/1.65 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{margin:auto;max-width:480px;overflow:clip;box-shadow:0 0 40px #0002}
+[role=button]{cursor:pointer;transition:filter .2s;outline-offset:-3px}
+[role=button]:hover{filter:brightness(1.075)}
+[role=button]:active{filter:brightness(.94)}
+dialog{color:inherit;border:1px solid #5065ad;background:linear-gradient(150deg,#192d74,#08123d);width:min(88%,400px);padding:24px;border-radius:20px;box-shadow:0 12px 48px #0005}
+dialog::backdrop{background:#01051dbb;backdrop-filter:blur(4px)}
+button{font:inherit;color:#fff;cursor:pointer;background:#1b4fb0;border:none;border-radius:12px;padding:8px 14px;margin-top:10px;width:100%}
+#dismiss{background:transparent;color:#c4d4ff}
+h2{margin:0;font-size:21px;color:#ffe499}
+p{margin:12px 0 0}
+</style>
+</head>
+<body>
+<main><div id="host"></div></main>
+<dialog aria-labelledby="dialogTitle"><h2 id="dialogTitle"></h2><div id="dialogBody"></div><button id="dismiss">关闭</button></dialog>
+<script>/* ENGINE */</script>
+<script>
+const pageScene=/* WEEKLY */;
+const dialog=document.querySelector('dialog'),host=document.getElementById('host');
+const get=(id)=>host.querySelector('[data-id="'+id+'"]');
+const read=id=>get(id)?.textContent||'';
+const entries=['entry1','entry2','entry3','entry4','entry5'];
+function showInfo(id){
+ const body=document.getElementById('dialogBody');
+ body.replaceChildren();
+ const index=entries.indexOf(id);
+ document.getElementById('dialogTitle').textContent=index<0?read(id):read('entryTitle'+(index+1));
+ const para=document.createElement('p');
+ if(id==='more'){
+   for(const [i,k] of entries.entries()){
+     if(!get(k))continue;
+     const btn=document.createElement('button');btn.textContent=read('entryTitle'+(i+1));
+     btn.onclick=()=>{dialog.close();get(k).scrollIntoView({block:'center'});get(k).focus({preventScroll:true});};
+     body.append(btn);
+   }
+ }else{
+   para.textContent=id==='contact'?'当前为版式测试稿，未接入在线客服。':'栏目预览 · 测试示例。此入口未连接真实业务页面。';
+   body.append(para);
+   const note=document.createElement('p');
+   note.textContent=read('noticeCopy');body.append(note);
+ }
+ dialog.showModal();
+}
+document.getElementById('dismiss').onclick=()=>dialog.close();
+dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+let prev=0,interaction;
+function layout(){
+  const width=Math.max(240,host.parentElement.clientWidth);
+  if(width===prev)return;
+  prev=width;
+  Scene.render(host,pageScene,width,renderArt);
+  if(pageScene.motionDirector)MotionDirector.runPage(host,pageScene.motionDirector);
+  else Graphics.play(host,0,!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  for(const id of [...entries,'contact','more']){
+    const el=get(id);if(!el||pageScene.interactionLayer?.rules.some(rule=>!rule.disabled&&rule.target===id))continue;
+    el.setAttribute('role','button');el.tabIndex=0;
+    el.onclick=()=>showInfo(id);
+    el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showInfo(id)}};
+  }
+  if(pageScene.interactionLayer)interaction=InteractionLayer.mount(host,pageScene.interactionLayer,{initial:interaction?.state});
+}
+layout();
+new ResizeObserver(layout).observe(host.parentElement);
+</script>
+</body></html>

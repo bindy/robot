@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "component": "sceneContainer",
+  "id": "tideScene",
+  "name": "星河潮汐",
+  "designWidth": 390,
+  "clip": true,
+  "children": [
+    {
+      "id": "tide",
+      "name": "星河潮汐",
+      "component": "graphicsRender",
+      "nodes": [
+        {
+          "id": "sky",
+          "type": "gradient",
+          "name": "深空底色",
+          "colors": [
+            "#03081F",
+            "#17104D",
+            "#532D94",
+            "#C860A5"
+          ],
+          "angle": 77
+        },
+        {
+          "id": "stars",
+          "type": "starfield",
+          "name": "星尘",
+          "colors": [
+            "@accent",
+            "#FFE9EA",
+            "#FFFFFF"
+          ],
+          "count": 510,
+          "size": 1,
+          "animation": {
+            "type": "flow",
+            "speed": 0.22
+          }
+        },
+        {
+          "id": "orbit",
+          "type": "energyPlanet",
+          "name": "暮光星球",
+          "colors": [
+            "#080932",
+            "#31238D",
+            "#C170FF",
+            "#FFC89C"
+          ],
+          "x": 228,
+          "y": 116,
+          "radius": 84,
+          "glow": 58,
+          "angle": -32,
+          "animation": {
+            "type": "flow",
+            "speed": 0.05
+          }
+        },
+        {
+          "id": "orbit-line",
+          "type": "bezier",
+          "name": "弧线 · orbit-line",
+          "colors": [
+            "#482887",
+            "#C28BFF",
+            "#FFE8E3"
+          ],
+          "path": [
+            [
+              61,
+              174
+            ],
+            [
+              71,
+              95
+            ],
+            [
+              361,
+              28
+            ],
+            [
+              378,
+              88
+            ]
+          ],
+          "width": 0.38,
+          "opacity": 0.68
+        },
+        {
+          "id": "ridge",
+          "type": "mountains",
+          "name": "远山剪影",
+          "colors": [
+            "#4D3978",
+            "#16134A",
+            "#050A27"
+          ],
+          "y": 213,
+          "height": 54,
+          "layers": 5,
+          "seed": 13,
+          "roughness": 0.42
+        },
+        {
+          "id": "echo",
+          "type": "lightRibbon",
+          "name": "蓝色波纹",
+          "colors": [
+            "#1451FF",
+            "@primary",
+            "#E0EDFF",
+            "#794DF9"
+          ],
+          "path": [
+            [
+              -18,
+              137
+            ],
+            [
+              104,
+              34
+            ],
+            [
+              214,
+              290
+            ],
+            [
+              424,
+              64
+            ]
+          ],
+          "width": 14,
+          "glow": 36,
+          "strands": 53,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": -0.09
+          },
+          "opacity": 0.83,
+          "blend": "screen"
+        },
+        {
+          "id": "ribbon",
+          "type": "lightRibbon",
+          "name": "流光主带",
+          "colors": [
+            "#36B9FE",
+            "@primary",
+            "#F09FFF",
+            "@accent",
+            "#FFAD73"
+          ],
+          "path": [
+            [
+              -18,
+              166
+            ],
+            [
+              125,
+              -28
+            ],
+            [
+              243,
+              334
+            ],
+            [
+              407,
+              105
+            ]
+          ],
+          "width": 10,
+          "glow": 24,
+          "strands": 52,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": 0.2
+          },
+          "opacity": 1,
+          "blend": "screen"
+        },
+        {
+          "id": "edge",
+          "type": "lightRibbon",
+          "name": "金色细丝",
+          "colors": [
+            "#1CAEEE",
+            "#8A67FE",
+            "@accent",
+            "#FFBA79"
+          ],
+          "path": [
+            [
+              -11,
+              186
+            ],
+            [
+              127,
+              -53
+            ],
+            [
+              264,
+              312
+            ],
+            [
+              410,
+              135
+            ]
+          ],
+          "width": 4,
+          "glow": 11,
+          "strands": 14,
+          "particles": 0,
+          "animation": {
+            "type": "flow",
+            "speed": 0.12
+          },
+          "opacity": 0.77,
+          "blend": "screen"
+        },
+        {
+          "id": "lights",
+          "type": "particles",
+          "name": "流动微粒",
+          "colors": [
+            "@primary",
+            "@accent",
+            "#FFFFFF"
+          ],
+          "path": [
+            [
+              -18,
+              166
+            ],
+            [
+              125,
+              -28
+            ],
+            [
+              243,
+              334
+            ],
+            [
+              407,
+              105
+            ]
+          ],
+          "count": 260,
+          "spread": 43,
+          "size": 1.2,
+          "animation": {
+            "type": "flow",
+            "speed": 0.14
+          },
+          "blend": "screen"
+        },
+        {
+          "id": "nova",
+          "type": "starburst",
+          "name": "星芒 · nova",
+          "colors": [
+            "#FFAC86",
+            "#FFFFFF"
+          ],
+          "x": 299,
+          "y": 71,
+          "radius": 13,
+          "glow": 22.099999999999998,
+          "blend": "screen"
+        },
+        {
+          "id": "mid",
+          "type": "starburst",
+          "name": "星芒 · mid",
+          "colors": [
+            "#B6CFFF",
+            "#FFFFFF"
+          ],
+          "x": 135,
+          "y": 127,
+          "radius": 8,
+          "glow": 13.6,
+          "blend": "screen"
+        },
+        {
+          "id": "far",
+          "type": "starburst",
+          "name": "星芒 · far",
+          "colors": [
+            "#648CFF",
+            "#FFFFFF"
+          ],
+          "x": 72,
+          "y": 46,
+          "radius": 6,
+          "glow": 10.2,
+          "blend": "screen"
+        }
+      ],
+      "color": "#32D7FF",
+      "accent": "#FF6F93",
+      "height": 270,
+      "width": "100%",
+      "fit": "stretch"
+    }
+  ]
+}

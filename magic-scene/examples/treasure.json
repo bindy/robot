@@ -1,0 +1,668 @@
+{
+  "version": 1,
+  "component": "sceneContainer",
+  "id": "treasure",
+  "name": "星光宝藏",
+  "designWidth": 390,
+  "height": 700,
+  "clip": true,
+  "layout": "free",
+  "color": "#0A0F33",
+  "background": {
+    "id": "night",
+    "component": "art",
+    "preset": "treasureSky",
+    "name": "星辰祭台"
+  },
+  "decorations": [
+    {
+      "id": "sparkles",
+      "name": "星空微光",
+      "component": "graphicsRender",
+      "width": 390,
+      "anchor": "top-left",
+      "offset": [
+        0,
+        0
+      ],
+      "height": 700,
+      "nodes": [
+        {
+          "id": "dust",
+          "type": "starfield",
+          "name": "闪烁星尘",
+          "count": 132,
+          "size": 0.68,
+          "colors": [
+            "#FFFAB4",
+            "#FFFFFF",
+            "#97BDFF"
+          ],
+          "animation": {
+            "type": "flow",
+            "speed": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "id": "label",
+      "name": "英文装饰",
+      "component": "text",
+      "width": 110,
+      "anchor": "top-left",
+      "offset": [
+        140,
+        35
+      ],
+      "text": "STAR VAULT",
+      "size": 10,
+      "color": "#FFE69D",
+      "lineHeight": 1.4,
+      "align": "center",
+      "weight": 700,
+      "tracking": 2.25
+    },
+    {
+      "id": "headline",
+      "name": "标题",
+      "component": "text",
+      "width": 310,
+      "anchor": "top-left",
+      "offset": [
+        40,
+        50
+      ],
+      "text": "星光宝藏",
+      "size": 44,
+      "color": "#FFE68E",
+      "lineHeight": 1.4,
+      "align": "center",
+      "weight": 900,
+      "tracking": 3,
+      "finish": "treasureTitle"
+    },
+    {
+      "id": "tip",
+      "name": "收集提示",
+      "component": "text",
+      "width": 326,
+      "anchor": "top-left",
+      "offset": [
+        32,
+        119
+      ],
+      "text": "把三枚星币拖入宝箱",
+      "size": 16,
+      "color": "#F1EEFF",
+      "lineHeight": 1.4,
+      "align": "center",
+      "tracking": 1,
+      "weight": 600
+    },
+    {
+      "id": "unlock",
+      "name": "开启提示",
+      "component": "text",
+      "width": 326,
+      "anchor": "top-left",
+      "offset": [
+        32,
+        119
+      ],
+      "text": "长按宝箱，释放星光",
+      "size": 16,
+      "color": "#FFE89A",
+      "lineHeight": 1.4,
+      "align": "center",
+      "tracking": 1,
+      "weight": 600
+    },
+    {
+      "id": "done",
+      "name": "通关提示",
+      "component": "text",
+      "width": 326,
+      "anchor": "top-left",
+      "offset": [
+        32,
+        119
+      ],
+      "text": "宝箱已开启，星光满载！",
+      "size": 16,
+      "color": "#FFE89A",
+      "lineHeight": 1.4,
+      "align": "center",
+      "tracking": 1,
+      "weight": 600
+    },
+    {
+      "id": "chest",
+      "name": "星光宝箱",
+      "component": "art",
+      "width": 292,
+      "anchor": "top-left",
+      "offset": [
+        49,
+        204
+      ],
+      "height": 205,
+      "preset": "starChest",
+      "color": "#5167F1",
+      "accent": "#FFE479"
+    },
+    {
+      "id": "prize",
+      "name": "开启的宝箱",
+      "component": "art",
+      "width": 292,
+      "anchor": "top-left",
+      "offset": [
+        49,
+        204
+      ],
+      "height": 205,
+      "preset": "openChest",
+      "color": "#5167F1",
+      "accent": "#FFE479"
+    },
+    {
+      "id": "progress",
+      "name": "进度",
+      "component": "text",
+      "width": 192,
+      "anchor": "top-left",
+      "offset": [
+        99,
+        448
+      ],
+      "text": "已收集  0 / 3",
+      "size": 16,
+      "color": "#FFF2BB",
+      "lineHeight": 1.4,
+      "align": "center",
+      "weight": 700,
+      "tracking": 1.3,
+      "finish": "treasurePill",
+      "padding": [
+        5,
+        0
+      ],
+      "radius": 20
+    },
+    {
+      "id": "coin1",
+      "name": "星币 1",
+      "component": "art",
+      "width": 88,
+      "anchor": "top-left",
+      "offset": [
+        46,
+        509
+      ],
+      "height": 88,
+      "preset": "starCoin",
+      "color": "#FFB82C",
+      "accent": "#FFF099"
+    },
+    {
+      "id": "coin2",
+      "name": "星币 2",
+      "component": "art",
+      "width": 88,
+      "anchor": "top-left",
+      "offset": [
+        151,
+        509
+      ],
+      "height": 88,
+      "preset": "starCoin",
+      "color": "#FFB82C",
+      "accent": "#FFF099"
+    },
+    {
+      "id": "coin3",
+      "name": "星币 3",
+      "component": "art",
+      "width": 88,
+      "anchor": "top-left",
+      "offset": [
+        256,
+        509
+      ],
+      "height": 88,
+      "preset": "starCoin",
+      "color": "#FFB82C",
+      "accent": "#FFF099"
+    },
+    {
+      "id": "tapTip",
+      "name": "轻点提示",
+      "component": "text",
+      "width": 320,
+      "anchor": "top-left",
+      "offset": [
+        35,
+        630
+      ],
+      "text": "也可以轻点星币收集",
+      "size": 14,
+      "color": "#C4CBFA",
+      "lineHeight": 1.4,
+      "align": "center",
+      "tracking": 1
+    },
+    {
+      "id": "pressTip",
+      "name": "长按提示",
+      "component": "text",
+      "width": 302,
+      "anchor": "top-left",
+      "offset": [
+        44,
+        624
+      ],
+      "text": "按住宝箱，直到光条充满",
+      "size": 15,
+      "color": "#FFED98",
+      "lineHeight": 1.4,
+      "align": "center",
+      "weight": 700,
+      "padding": [
+        10,
+        0
+      ]
+    },
+    {
+      "id": "again",
+      "name": "再玩一次",
+      "component": "text",
+      "width": 192,
+      "anchor": "top-left",
+      "offset": [
+        99,
+        624
+      ],
+      "text": "再玩一次",
+      "size": 16,
+      "color": "#201647",
+      "lineHeight": 1.4,
+      "align": "center",
+      "weight": 700,
+      "padding": [
+        10,
+        0
+      ],
+      "radius": 24,
+      "finish": "treasureButton"
+    },
+    {
+      "id": "restart",
+      "name": "重置",
+      "component": "text",
+      "width": 56,
+      "anchor": "top-left",
+      "offset": [
+        316,
+        21
+      ],
+      "text": "重置",
+      "size": 12,
+      "color": "#DBDCFF",
+      "lineHeight": 1.4,
+      "align": "center",
+      "padding": [
+        6,
+        0
+      ],
+      "radius": 16,
+      "finish": "treasurePill"
+    }
+  ],
+  "interactionLayer": {
+    "state": {
+      "count": 0,
+      "opened": false,
+      "got1": false,
+      "got2": false,
+      "got3": false
+    },
+    "rules": [
+      {
+        "id": "collect1",
+        "target": "coin1",
+        "label": "收集第1枚星币",
+        "trigger": "drag",
+        "tapToDrop": true,
+        "constraints": {
+          "axis": "both",
+          "bounds": "parent"
+        },
+        "when": [
+          {
+            "key": "got1",
+            "value": false,
+            "op": "eq"
+          }
+        ],
+        "onDrop": {
+          "target": "chest",
+          "actions": [
+            {
+              "type": "setState",
+              "key": "got1",
+              "value": true
+            },
+            {
+              "type": "increment",
+              "key": "count",
+              "value": 1
+            },
+            {
+              "type": "playAnimation",
+              "target": "chest",
+              "effect": "pulse"
+            },
+            {
+              "type": "playAnimation",
+              "target": "progress",
+              "effect": "pop"
+            }
+          ]
+        }
+      },
+      {
+        "id": "collect2",
+        "target": "coin2",
+        "label": "收集第2枚星币",
+        "trigger": "drag",
+        "tapToDrop": true,
+        "constraints": {
+          "axis": "both",
+          "bounds": "parent"
+        },
+        "when": [
+          {
+            "key": "got2",
+            "value": false,
+            "op": "eq"
+          }
+        ],
+        "onDrop": {
+          "target": "chest",
+          "actions": [
+            {
+              "type": "setState",
+              "key": "got2",
+              "value": true
+            },
+            {
+              "type": "increment",
+              "key": "count",
+              "value": 1
+            },
+            {
+              "type": "playAnimation",
+              "target": "chest",
+              "effect": "pulse"
+            },
+            {
+              "type": "playAnimation",
+              "target": "progress",
+              "effect": "pop"
+            }
+          ]
+        }
+      },
+      {
+        "id": "collect3",
+        "target": "coin3",
+        "label": "收集第3枚星币",
+        "trigger": "drag",
+        "tapToDrop": true,
+        "constraints": {
+          "axis": "both",
+          "bounds": "parent"
+        },
+        "when": [
+          {
+            "key": "got3",
+            "value": false,
+            "op": "eq"
+          }
+        ],
+        "onDrop": {
+          "target": "chest",
+          "actions": [
+            {
+              "type": "setState",
+              "key": "got3",
+              "value": true
+            },
+            {
+              "type": "increment",
+              "key": "count",
+              "value": 1
+            },
+            {
+              "type": "playAnimation",
+              "target": "chest",
+              "effect": "pulse"
+            },
+            {
+              "type": "playAnimation",
+              "target": "progress",
+              "effect": "pop"
+            }
+          ]
+        }
+      },
+      {
+        "id": "openVault",
+        "target": "chest",
+        "trigger": "longPress",
+        "duration": 800,
+        "label": "长按开启宝箱",
+        "when": [
+          {
+            "key": "count",
+            "value": 3,
+            "op": "eq"
+          },
+          {
+            "key": "opened",
+            "value": false,
+            "op": "eq"
+          }
+        ],
+        "actions": [
+          {
+            "type": "setState",
+            "key": "opened",
+            "value": true
+          },
+          {
+            "type": "playAnimation",
+            "target": "prize",
+            "effect": "burst"
+          },
+          {
+            "type": "playAnimation",
+            "target": "done",
+            "effect": "pop"
+          }
+        ]
+      },
+      {
+        "id": "restart",
+        "target": "restart",
+        "label": "重新开始",
+        "trigger": "tap",
+        "actions": [
+          {
+            "type": "reset"
+          },
+          {
+            "type": "playAnimation",
+            "target": "chest",
+            "effect": "pop"
+          }
+        ]
+      },
+      {
+        "id": "again",
+        "target": "again",
+        "label": "重新开始",
+        "trigger": "tap",
+        "actions": [
+          {
+            "type": "reset"
+          },
+          {
+            "type": "playAnimation",
+            "target": "chest",
+            "effect": "pop"
+          }
+        ]
+      }
+    ],
+    "bindings": [
+      {
+        "target": "progress",
+        "property": "text",
+        "template": "已收集  {count} / 3"
+      },
+      {
+        "target": "chest",
+        "property": "visible",
+        "when": [
+          {
+            "key": "opened",
+            "value": false,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "prize",
+        "property": "visible",
+        "when": [
+          {
+            "key": "opened",
+            "value": true,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "done",
+        "property": "visible",
+        "when": [
+          {
+            "key": "opened",
+            "value": true,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "again",
+        "property": "visible",
+        "when": [
+          {
+            "key": "opened",
+            "value": true,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "tip",
+        "property": "visible",
+        "when": [
+          {
+            "key": "count",
+            "value": 2,
+            "op": "lte"
+          }
+        ]
+      },
+      {
+        "target": "tapTip",
+        "property": "visible",
+        "when": [
+          {
+            "key": "count",
+            "value": 2,
+            "op": "lte"
+          }
+        ]
+      },
+      {
+        "target": "unlock",
+        "property": "visible",
+        "when": [
+          {
+            "key": "count",
+            "value": 3,
+            "op": "eq"
+          },
+          {
+            "key": "opened",
+            "value": false,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "pressTip",
+        "property": "visible",
+        "when": [
+          {
+            "key": "count",
+            "value": 3,
+            "op": "eq"
+          },
+          {
+            "key": "opened",
+            "value": false,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "coin1",
+        "property": "visible",
+        "when": [
+          {
+            "key": "got1",
+            "value": false,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "coin2",
+        "property": "visible",
+        "when": [
+          {
+            "key": "got2",
+            "value": false,
+            "op": "eq"
+          }
+        ]
+      },
+      {
+        "target": "coin3",
+        "property": "visible",
+        "when": [
+          {
+            "key": "got3",
+            "value": false,
+            "op": "eq"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "spectra",
+  "name": "光谱 · 动态特效",
+  "component": "sceneContainer",
+  "designWidth": 768,
+  "height": 480,
+  "layout": "free",
+  "clip": true,
+  "background": {
+    "id": "surface",
+    "name": "液态金属",
+    "component": "shaderRender",
+    "effect": "liquidMetal",
+    "colors": [
+      "#030C33",
+      "#154CFA",
+      "#8FD9FF",
+      "#FFFFFF"
+    ],
+    "noise": {
+      "scale": 2.8,
+      "octaves": 5
+    },
+    "distortion": 0.35,
+    "metallic": 0.95,
+    "speed": 0.25,
+    "grain": 0.014,
+    "seed": 0,
+    "interaction": "pointer"
+  }
+}

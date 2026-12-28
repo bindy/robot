@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "typePoster",
+  "name": "霓虹灯管 · 艺术字",
+  "component": "sceneContainer",
+  "designWidth": 768,
+  "height": 448,
+  "layout": "free",
+  "clip": true,
+  "background": {
+    "component": "art",
+    "id": "paper",
+    "name": "海报底纹",
+    "preset": "neonGrid"
+  },
+  "children": [
+    {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "霓虹夜游",
+      "material": "neon",
+      "color": "#E836FF",
+      "accent": "#FFF6FC",
+      "width": 634,
+      "height": 236,
+      "size": 163,
+      "weight": 700,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "path",
+      "font": "sans",
+      "depth": 0,
+      "outline": 1.6,
+      "tracking": 10,
+      "motion": "wave",
+      "path": [
+        [
+          0.01,
+          0.68
+        ],
+        [
+          0.27,
+          0.04
+        ],
+        [
+          0.66,
+          0.91
+        ],
+        [
+          0.99,
+          0.24
+        ]
+      ],
+      "anchor": "center"
+    }
+  ]
+}

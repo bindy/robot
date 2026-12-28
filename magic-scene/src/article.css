@@ -1,0 +1,99 @@
+#fundOpen,
+#fundPng {
+  background: #fff0e8;
+  color: #bb441b;
+  padding: 5px 9px;
+  margin-left: 4px;
+}
+#fundOpen:hover,
+#fundPng:hover {
+  background: #ffe0cb;
+}
+#inspector .lessonLink {
+  justify-content: flex-start;
+  padding: 6px 0;
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+#inspector .lessonLink svg {
+  color: #e56032;
+}
+#inspector .markLine {
+  gap: 5px;
+}
+#inspector .markLine input {
+  flex: 1;
+  min-width: 0;
+}
+#inspector .markLine select {
+  width: 86px;
+  flex: none;
+  padding: 8px 3px;
+}
+#inspector .markLine button {
+  padding: 6px;
+  color: var(--dim);
+}
+#inspector .markLine #addKeyword {
+  color: var(--accent);
+  background: var(--active);
+}
+#inspector .markLine input.markMissing {
+  border-color: #df5814;
+}
+@media (max-width: 1000px) and (min-width: 881px), (max-width: 456px) {
+  .toolbar #fundOpen,
+  .toolbar #fundPng {
+    margin-left: 0;
+    padding: 4px;
+    font-size: 0;
+    gap: 0;
+  }
+  .toolbar #fundOpen:after,
+  .toolbar #fundPng:after {
+    font-size: 12px;
+  }
+  .toolbar #fundOpen:after {
+    content: '长图';
+  }
+  .toolbar #fundPng:after {
+    content: 'PNG';
+  }
+  .toolbar #weeklyOpen,
+  .toolbar #saveH5 {
+    margin: 0;
+    padding: 5px;
+  }
+  .toolbar #device,
+  .toolbar .divider {
+    display: none;
+  }
+  .toolbar #width {
+    padding: 3px;
+  }
+  .toolbar {
+    padding-inline: 4px;
+    gap: 1px;
+  }
+  .toolbar #zoom {
+    min-width: 36px;
+  }
+}
+@media (max-width: 370px) {
+  .toolbar #width {
+    max-width: 72px;
+    font-size: 12px;
+  }
+  .toolbar #plus,
+  .toolbar #minus,
+  .toolbar #fit,
+  .toolbar #zoom {
+    padding-inline: 3px;
+  }
+  .toolbar #weeklyOpen,
+  .toolbar #saveH5 {
+    font-size: 12px;
+    padding: 4px;
+  }
+}

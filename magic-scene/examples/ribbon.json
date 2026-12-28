@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "component": "sceneContainer",
+  "id": "page",
+  "designWidth": 390,
+  "color": "#080D30",
+  "children": [
+    {
+      "component": "graphicsRender",
+      "id": "rays",
+      "height": 270,
+      "nodes": [
+        {
+          "id": "beam",
+          "type": "lightRibbon",
+          "path": [[0, 180], [150, 240], [300, 120], [390, 60]],
+          "colors": ["#FF7300", "#FFD86B", "#FFFFFF"],
+          "width": 12,
+          "glow": 28,
+          "strands": 36,
+          "particles": 120,
+          "animation": {"type": "flow", "speed": 0.6}
+        }
+      ]
+    }
+  ]
+}

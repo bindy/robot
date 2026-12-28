@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "typePoster",
+  "name": "赤金浮雕 · 艺术字",
+  "component": "sceneContainer",
+  "designWidth": 768,
+  "height": 448,
+  "layout": "free",
+  "clip": true,
+  "background": {
+    "component": "art",
+    "id": "paper",
+    "name": "海报底纹",
+    "preset": "garnet"
+  },
+  "children": [
+    {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "流金岁月",
+      "material": "gold",
+      "color": "#FFB632",
+      "accent": "#FFF7C4",
+      "width": 634,
+      "height": 236,
+      "size": 163,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "arc",
+      "bend": 34,
+      "font": "serif",
+      "depth": 6,
+      "outline": 1.25,
+      "tracking": 6,
+      "motion": "shine",
+      "anchor": "center"
+    }
+  ],
+  "decorations": [
+    {
+      "component": "art",
+      "id": "medallion",
+      "name": "金线星芒",
+      "preset": "crestType",
+      "width": "100%",
+      "height": "100%",
+      "color": "#FFB632",
+      "accent": "#FFF7C4"
+    }
+  ]
+}

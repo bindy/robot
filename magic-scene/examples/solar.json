@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "id": "solar",
+  "name": "逐日 · 鎏金骏马",
+  "component": "sceneContainer",
+  "color": "#150C24",
+  "designWidth": 390,
+  "clip": true,
+  "children": [
+    {
+      "id": "stallion",
+      "component": "imageComposer",
+      "image": "chromeHorse",
+      "name": "鎏金骏马",
+      "width": "100%",
+      "height": 270,
+      "fit": "contain",
+      "effects": {
+        "shadows": "#300E25",
+        "middle": "#D97132",
+        "lights": "#FFE590",
+        "tone": 98,
+        "contrast": 6,
+        "brightness": 4,
+        "saturation": 98,
+        "rimColor": "#FFF4BB",
+        "rimStrength": 82,
+        "rimAngle": -45,
+        "rimWidth": 1.55,
+        "glow": 9,
+        "shadowColor": "#240521",
+        "shadowStrength": 72,
+        "shadowX": 1,
+        "shadowY": 5,
+        "shadowBlur": 9,
+        "zoom": 78,
+        "focusY": 53
+      }
+    }
+  ],
+  "background": {
+    "id": "eclipse",
+    "name": "暮色与日轮",
+    "component": "graphicsRender",
+    "width": "100%",
+    "height": 270,
+    "nodes": [
+      {
+        "id": "sky",
+        "type": "gradient",
+        "name": "暮色",
+        "colors": [
+          "#090C23",
+          "#272042",
+          "#914451",
+          "#EB8155"
+        ],
+        "angle": 100
+      },
+      {
+        "id": "halo",
+        "type": "energyPlanet",
+        "name": "日轮",
+        "x": 216,
+        "y": 125,
+        "radius": 94,
+        "glow": 52,
+        "colors": [
+          "#231B37",
+          "#9B4233",
+          "#FFB142",
+          "#FFFDD4"
+        ],
+        "angle": -35,
+        "animation": {
+          "type": "flow",
+          "speed": 0.022
+        }
+      },
+      {
+        "id": "stars",
+        "type": "starfield",
+        "name": "星野",
+        "count": 325,
+        "size": 0.96,
+        "colors": [
+          "#FFDC83",
+          "#FFF9F5",
+          "#EACCFC"
+        ],
+        "animation": {
+          "type": "flow",
+          "speed": 0.14
+        },
+        "opacity": 0.85
+      },
+      {
+        "id": "nova",
+        "type": "starburst",
+        "name": "破晓",
+        "x": 281,
+        "y": 57,
+        "radius": 12,
+        "glow": 29,
+        "colors": [
+          "#FFD477",
+          "#FFFFFF"
+        ]
+      },
+      {
+        "id": "ridge",
+        "type": "mountains",
+        "name": "远山",
+        "layers": 6,
+        "roughness": 0.85,
+        "y": 209,
+        "height": 71,
+        "colors": [
+          "#963947",
+          "#471E3B",
+          "#180F2B"
+        ],
+        "seed": 70
+      },
+      {
+        "id": "wind",
+        "type": "lightRibbon",
+        "name": "金风",
+        "path": [
+          [
+            -20,
+            118
+          ],
+          [
+            78,
+            128
+          ],
+          [
+            164,
+            298
+          ],
+          [
+            412,
+            137
+          ]
+        ],
+        "colors": [
+          "#AF472B",
+          "#FFB350",
+          "#FFF0B0",
+          "#FFF0C9"
+        ],
+        "width": 4,
+        "glow": 11,
+        "strands": 19,
+        "particles": 80,
+        "animation": {
+          "type": "flow",
+          "speed": 0.14
+        }
+      },
+      {
+        "id": "dust",
+        "type": "particles",
+        "name": "飞沙",
+        "path": [
+          [
+            -5,
+            160
+          ],
+          [
+            65,
+            123
+          ],
+          [
+            119,
+            254
+          ],
+          [
+            404,
+            130
+          ]
+        ],
+        "colors": [
+          "#AF472B",
+          "#FFB350",
+          "#FFF0B0",
+          "#FFF0C9"
+        ],
+        "count": 650,
+        "spread": 70,
+        "size": 1.15,
+        "animation": {
+          "type": "flow",
+          "speed": 0.07
+        }
+      }
+    ]
+  },
+  "decorations": [
+    {
+      "id": "rays",
+      "name": "前景流光",
+      "component": "graphicsRender",
+      "width": "100%",
+      "height": 270,
+      "nodes": [
+        {
+          "id": "glitter",
+          "type": "particles",
+          "name": "星尘",
+          "path": [
+            [
+              0,
+              240
+            ],
+            [
+              77,
+              205
+            ],
+            [
+              265,
+              278
+            ],
+            [
+              390,
+              94
+            ]
+          ],
+          "colors": [
+            "#AF472B",
+            "#FFB350",
+            "#FFF0B0",
+            "#FFF0C9"
+          ],
+          "count": 340,
+          "size": 1.27,
+          "spread": 40,
+          "animation": {
+            "type": "flow",
+            "speed": 0.09
+          }
+        },
+        {
+          "id": "beam",
+          "type": "lightRibbon",
+          "name": "曙光",
+          "path": [
+            [
+              -30,
+              266
+            ],
+            [
+              87,
+              167
+            ],
+            [
+              283,
+              266
+            ],
+            [
+              423,
+              65
+            ]
+          ],
+          "colors": [
+            "#AF472B",
+            "#FFB350",
+            "#FFF0B0",
+            "#FFF0C9"
+          ],
+          "width": 5,
+          "glow": 13,
+          "strands": 26,
+          "particles": 135,
+          "animation": {
+            "type": "flow",
+            "speed": 0.2
+          }
+        },
+        {
+          "id": "silk",
+          "type": "bezier",
+          "name": "金丝",
+          "path": [
+            [
+              -30,
+              279
+            ],
+            [
+              87,
+              182
+            ],
+            [
+              283,
+              273
+            ],
+            [
+              427,
+              94
+            ]
+          ],
+          "colors": [
+            "#AF472B",
+            "#FFB350",
+            "#FFF0B0",
+            "#FFF0C9"
+          ],
+          "width": 0.67,
+          "opacity": 0.76
+        },
+        {
+          "id": "flare",
+          "type": "starburst",
+          "name": "星芒",
+          "x": 128,
+          "y": 218,
+          "colors": [
+            "#FFB045",
+            "#FFFFE8"
+          ],
+          "radius": 7,
+          "glow": 16
+        }
+      ],
+      "anchor": "center"
+    }
+  ]
+}

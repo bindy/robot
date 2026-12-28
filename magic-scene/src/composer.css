@@ -1,0 +1,197 @@
+#composerOpen {
+  color: #424159;
+  gap: 7px;
+  margin-right: 6px;
+}
+#composerOpen svg,
+#compare svg {
+  color: var(--accent);
+}
+#editImage,
+#compare[aria-pressed='true'] {
+  color: var(--accent);
+  background: var(--active);
+}
+#compare {
+  font-size: 12px;
+}
+#compare span {
+  font-weight: 600;
+}
+.compareSlider {
+  position: absolute;
+  z-index: 6;
+  pointer-events: none;
+}
+.compareLine {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background: white;
+  box-shadow: 0 0 5px #171b3266;
+  transform: translateX(-50%);
+}
+.compareSlider input {
+  margin: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: auto;
+  cursor: ew-resize;
+  touch-action: none;
+}
+.compareSlider:focus-within .compareLine span {
+  outline: 3px solid #abaaff;
+}
+.compareLine span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-content: center;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 3px 12px #090b324d;
+  font: 600 19px/1 Arial;
+  white-space: pre;
+  color: #474668;
+}
+#replacePhoto,
+#saveImage {
+  flex: 1;
+  padding: 6px 3px;
+  font-size: 12px;
+}
+.looks {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.looks button {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  padding: 0;
+  color: var(--dim);
+}
+.looks canvas {
+  width: 100%;
+  border-radius: 6px;
+  background: radial-gradient(ellipse at 40% 30%, #31436c, #0f102d);
+}
+.looks [aria-pressed='true'] {
+  color: var(--accent);
+  font-weight: 650;
+}
+.looks button:hover canvas,
+.looks [aria-pressed='true'] canvas {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+#inspector .effectHead button,
+#inspector .row > h3 ~ button {
+  color: var(--dim);
+  padding: 2px 4px;
+  font-size: 12px;
+}
+#inspector .effectHead:not(:nth-child(2)) {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  margin-top: 4px;
+}
+.maskPreview {
+  width: 56px;
+  height: 44px;
+  object-fit: contain;
+  background: repeating-conic-gradient(#eeeef6 0 25%, #fff 0 50%) 0 0/10px 10px;
+  border-radius: 6px;
+}
+.tonePreview {
+  border-radius: 6px;
+  height: 16px;
+}
+@media (max-width: 1040px) {
+  #compare span {
+    display: none;
+  }
+  .toolbar {
+    padding: 0 6px;
+  }
+  .toolbar .divider {
+    display: none;
+  }
+}
+@media (max-width: 950px) {
+  .version {
+    display: none;
+  }
+}
+@media (min-width: 881px) and (max-width: 975px) {
+  header {
+    padding: 0 10px;
+  }
+  header button {
+    padding: 6px;
+  }
+  header .divider {
+    display: none;
+  }
+}
+@media (max-width: 730px) {
+  header .slash,
+  header .product {
+    display: none;
+  }
+}
+@media (max-width: 710px) {
+  #composerOpen {
+    font-size: 12px;
+    padding: 5px;
+    margin: 0;
+  }
+  #composerOpen svg {
+    display: none;
+  }
+}
+@media (max-width: 465px) {
+  header .brand {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 390px) {
+  header {
+    padding: 0 4px;
+  }
+  header button,
+  #graphicsOpen,
+  #composerOpen,
+  #libraryOpen {
+    padding: 5px 4px;
+  }
+  header #export {
+    padding: 6px;
+    margin-left: 0;
+  }
+}
+@media (max-width: 355px) {
+  header .brand {
+    display: none;
+  }
+  .toolbar button {
+    padding: 6px 4px;
+  }
+  .toolbar {
+    gap: 1px;
+  }
+  #device {
+    display: none;
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>魔方 · 动态图形</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#070b1b}main{width:min(100vw,1200px);overflow:clip}#host{margin:auto}
+</style></head>
+<body><main><div id="host"></div></main>
+<script>/* ENGINE */</script>
+<script>
+const pageScene=/* WEEKLY */;
+document.title=pageScene.name||'魔方 · 动态图形';
+const host=document.getElementById('host');
+let interaction;
+if(pageScene.id==='spectra')host.style.touchAction='none';
+if(pageScene.id==='dividend'){
+  document.body.style.cssText='display:block;background:#ffdfbd';
+  host.parentElement.style.cssText='max-width:480px;margin:auto;box-shadow:0 0 60px #aa53121f';
+  host.parentElement.setAttribute('aria-label',pageScene.name);
+}
+if(pageScene.interactionLayer && pageScene.id==='treasure'){
+ host.parentElement.style.width='min(100vw, 490px, max(240px, 55.7dvh))';
+ document.body.style.background='radial-gradient(ellipse at center, #212264, #080b26 72%)';
+}
+let prev=0,start=performance.now(),running=!matchMedia('(prefers-reduced-motion: reduce)').matches,seconds=0;
+function play(){
+ start=performance.now();
+ Graphics.play(host,seconds,running);
+}
+function layout(){
+ const w=Math.max(240,host.parentElement.clientWidth);
+ if(w===prev)return;
+ prev=w;Scene.render(host,pageScene,w,renderArt);
+ if(pageScene.motionDirector)MotionDirector.runPage(host,pageScene.motionDirector);
+ else play();
+ if(pageScene.interactionLayer)interaction=InteractionLayer.mount(host,pageScene.interactionLayer,{initial:interaction?.state});
+}
+layout();new ResizeObserver(layout).observe(host.parentElement);
+if(!pageScene.motionDirector)document.onkeydown=e=>{if(e.code==='Space' && !e.defaultPrevented){e.preventDefault();if(running)seconds+=(performance.now()-start)/1000;running=!running;play()}};
+</script></body></html>

@@ -1,0 +1,179 @@
+#interactionOpen {
+  color: #454460;
+  gap: 7px;
+  margin-right: 6px;
+}
+#interactionOpen svg,
+.ruleHeader svg {
+  color: var(--accent);
+}
+#interactionOpen.isOn {
+  background: var(--active);
+  color: var(--accent);
+}
+#right .tabs {
+  justify-content: space-between;
+  padding: 0 14px;
+  gap: 4px;
+}
+#right .tabs button {
+  font-size: 13px;
+  gap: 4px;
+}
+#interactionBar {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  background: white;
+  gap: 6px;
+  padding: 8px 14px;
+}
+#interactionStatus {
+  min-width: 0;
+  flex: 1;
+  color: var(--dim);
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+#interactionBar button {
+  padding: 7px 10px;
+}
+#inspector .ruleHeader label {
+  flex: 0 0 auto;
+}
+#inspector .ruleHeader button {
+  padding: 4px;
+}
+#inspector .actionCard {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+#inspector .actionCard .row {
+  gap: 5px;
+}
+#inspector .actionCard button {
+  padding: 3px;
+}
+#inspector .actionCard input,
+#inspector .actionCard select {
+  padding: 5px 4px;
+}
+.actionNumber {
+  background: var(--active);
+  color: var(--accent);
+  width: 22px;
+  text-align: center;
+  border-radius: 6px;
+  font-size: 12px;
+  padding: 2px;
+}
+.ruleJson {
+  font:
+    12px/1.6 ui-monospace,
+    monospace;
+  height: 210px;
+}
+.ruleError {
+  color: #ac321c;
+  overflow-wrap: anywhere;
+}
+.ruleError:empty {
+  display: none;
+}
+@media (max-width: 1190px) {
+  header {
+    gap: 2px;
+    padding: 0 10px;
+  }
+  header button {
+    padding: 6px;
+  }
+  #interactionOpen,
+  #directorOpen,
+  #graphicsOpen,
+  #composerOpen {
+    margin-right: 0;
+    gap: 4px;
+  }
+}
+@media (max-width: 1040px) {
+  header .slash,
+  header .product,
+  header .version {
+    display: none;
+  }
+}
+@media (max-width: 810px), (min-width: 881px) and (max-width: 940px) {
+  header .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  header
+    button:is(#interactionOpen, #directorOpen, #graphicsOpen, #composerOpen, #libraryOpen)
+    svg {
+    display: none;
+  }
+}
+@media (max-width: 670px) {
+  header button:is(#interactionOpen, #directorOpen, #graphicsOpen, #composerOpen) {
+    font-size: 0;
+    gap: 0;
+  }
+  header button:is(#interactionOpen, #directorOpen, #graphicsOpen, #composerOpen)::after {
+    font-size: 12px;
+  }
+  #interactionOpen:after {
+    content: '交互';
+  }
+  #directorOpen:after {
+    content: '动效';
+  }
+  #graphicsOpen:after {
+    content: '图形';
+  }
+  #composerOpen:after {
+    content: '合成';
+  }
+}
+@media (max-width: 510px) {
+  header .brand {
+    display: none;
+  }
+  header {
+    padding: 0 4px;
+    gap: 0;
+  }
+  header button,
+  #interactionOpen {
+    padding: 6px 4px;
+  }
+  #interactionBar {
+    padding: 6px 8px;
+    gap: 2px;
+  }
+  #interactionBar button {
+    font-size: 12px;
+    padding: 6px;
+  }
+  #interactionBar button:not(#restartTrial) svg {
+    display: none;
+  }
+}
+@media (max-width: 360px) {
+  header #libraryOpen {
+    font-size: 12px;
+  }
+  header #export {
+    font-size: 0;
+    padding: 5px;
+    gap: 0;
+  }
+  header #export svg {
+    display: block;
+  }
+}

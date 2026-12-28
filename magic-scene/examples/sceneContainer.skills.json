@@ -1,0 +1,27 @@
+{
+  "status": "prototype",
+  "component": "sceneContainer",
+  "version": 1,
+  "skills": {
+    "summary": "用正常文档流排正文和按钮，用独立锚点放装饰，长短文案共用一份场景。",
+    "useCases": ["投教长页", "活动封面", "响应式卡片"],
+    "capabilities": ["纵横 Flex", "等宽 Grid", "父级九点锚定", "容器嵌套", "颜色主题", "按画布宽度切换布局"],
+    "limitations": [
+      "此草案面向独立原型，仅支持 sceneContainer、text、art。",
+      "绝对定位元素不撑高父容器。自由布局必须自行给出高度。",
+      "图层矩形相交是提示，无法判定图像像素是否真的遮挡或文字是否易读。"
+    ],
+    "examples": [
+      {"config":"cycle.json","width":390,"screenshot":"screens/short.png"},
+      {"config":"cycle-long.json","width":390,"screenshot":"screens/long.png"}
+    ],
+    "designGuidelines": [
+      "给每个节点稳定且唯一的 id。需要推开后续内容的文字放在 children，不设 anchor。",
+      "先渲染 320、390 和 768 px 宽度，再替换最长预期文案，检查后续按钮位置。",
+      "装饰图层默认不接收点击。点击目标留在内容层。",
+      "响应式规则按声明顺序覆盖，图层补丁需要留意命中断点的同名字段。"
+    ],
+    "compatibleComponents": ["sceneContainer", "text", "art"],
+    "performanceCost": "medium"
+  }
+}

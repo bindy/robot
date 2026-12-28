@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'"
+    />
+    <title>光谱 · 魔方特效展厅</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        color: white;
+        background: #0a0912;
+        font:
+          14px/1.5 Arial,
+          'PingFang SC',
+          'Microsoft YaHei',
+          'Noto Sans CJK SC',
+          sans-serif;
+        --edge: clamp(24px, 5.6vw, 132px);
+        --bottom: clamp(30px, 6.2vh, 84px);
+      }
+      main {
+        position: fixed;
+        inset: 0;
+        isolation: isolate;
+        overflow: hidden;
+        touch-action: manipulation;
+      }
+      #art {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 128%;
+        height: 100%;
+        z-index: -3;
+        touch-action: none;
+      }
+      main:before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: -1;
+        background:
+          linear-gradient(90deg, rgba(4, 5, 15, 0.67), rgba(4, 5, 15, 0.26) 32%, transparent 62%),
+          linear-gradient(#03030b59, transparent 20%, transparent 60%, #060513bd);
+        transition: opacity 0.35s;
+      }
+      header,
+      footer,
+      .bar,
+      .brand,
+      button,
+      a,
+      .marker,
+      .hint {
+        display: flex;
+        align-items: center;
+      }
+      header,
+      footer {
+        position: absolute;
+        left: var(--edge);
+        right: var(--edge);
+        justify-content: space-between;
+        pointer-events: none;
+      }
+      header {
+        top: max(env(safe-area-inset-top), clamp(25px, 5vh, 65px));
+      }
+      .brand {
+        gap: 13px;
+        font-weight: 600;
+        letter-spacing: 0.19em;
+        font-size: 20px;
+      }
+      .brand svg {
+        width: 40px;
+        height: 40px;
+      }
+      .brand span {
+        font-size: 13px;
+        letter-spacing: 0.17em;
+        font-weight: 500;
+        border-left: 1px solid #fff5;
+        padding-left: 17px;
+        margin-left: 3px;
+      }
+      .bar {
+        gap: 10px;
+      }
+      button,
+      a {
+        cursor: pointer;
+        pointer-events: auto;
+        appearance: none;
+        justify-content: center;
+        color: inherit;
+        background: #10111b38;
+        border: 1px solid #ffffff55;
+        backdrop-filter: blur(16px);
+        border-radius: 50%;
+        font: inherit;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        text-decoration: none;
+        transition:
+          background 0.2s,
+          transform 0.2s;
+      }
+      button:hover {
+        background: #ffffff30;
+      }
+      button:active,
+      a:active {
+        transform: scale(0.96);
+      }
+      :focus-visible {
+        outline: 2px solid white;
+        outline-offset: 4px;
+      }
+      a {
+        width: auto;
+        padding: 0 23px;
+        border-radius: 32px;
+        gap: 9px;
+        color: #141223;
+        background: white;
+        font-weight: 600;
+        margin-left: 6px;
+      }
+      a:hover {
+        background: #e8e9ff;
+      }
+      button svg,
+      a svg,
+      .hint svg {
+        width: 19px;
+        height: 19px;
+        stroke-width: 1.6;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      section {
+        position: absolute;
+        top: 45%;
+        left: var(--edge);
+        transform: translateY(-50%);
+        pointer-events: none;
+        text-shadow: 0 4px 26px #03051d30;
+      }
+      .marker {
+        font-size: 13px;
+        letter-spacing: 0.2em;
+        font-weight: bold;
+        gap: 14px;
+        line-height: 1.2;
+      }
+      #track {
+        width: 88px;
+        background: #fff4;
+        height: 1px;
+      }
+      #fill {
+        height: 1px;
+        background: #fff;
+        width: 20%;
+        transition: width 0.25s;
+      }
+      .total {
+        color: #ffffffa1;
+      }
+      h1 {
+        font-size: clamp(58px, 6vw, 124px);
+        font-weight: 600;
+        line-height: 1.2;
+        margin: 26px 0 13px;
+        letter-spacing: 0.02em;
+      }
+      #english {
+        font-size: clamp(12px, 1.1vw, 20px);
+        text-transform: uppercase;
+        font-weight: 500;
+        letter-spacing: 0.37em;
+        color: #ffffffe6;
+        margin: 0 0 0 5px;
+      }
+      .hint {
+        color: #ffffffc4;
+        gap: 10px;
+        letter-spacing: 0.08em;
+        font-size: 13px;
+        margin: 42px 0 0 3px;
+      }
+      .hint svg {
+        width: 18px;
+        height: 18px;
+      }
+      footer {
+        bottom: max(env(safe-area-inset-bottom), var(--bottom));
+        gap: 20px;
+      }
+      #strip {
+        display: flex;
+        gap: clamp(10px, 1.25vw, 28px);
+      }
+      #strip button {
+        display: grid;
+        gap: 10px;
+        text-align: left;
+        border: 0;
+        width: auto;
+        height: auto;
+        backdrop-filter: none;
+        font-size: 13px;
+        background: none;
+        border-radius: 6px;
+        letter-spacing: 0.07em;
+        color: #ffffffc9;
+        font-weight: 500;
+      }
+      #strip canvas {
+        width: clamp(86px, 10vw, 166px);
+        height: clamp(46px, 5.8vw, 92px);
+        border-radius: 9px;
+        border: 1px solid #fff4;
+        opacity: 0.75;
+        transition: opacity 0.25s;
+      }
+      #strip button[aria-pressed='true'] {
+        color: white;
+      }
+      #strip button:hover canvas,
+      #strip button[aria-pressed='true'] canvas {
+        opacity: 1;
+      }
+      #strip button[aria-pressed='true'] canvas {
+        outline: 2px solid white;
+        outline-offset: 3px;
+      }
+      #strip span {
+        margin: 1px 0 0 1px;
+      }
+      #strip button[aria-pressed='true'] span:before {
+        content: '';
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        background: white;
+        border-radius: 50%;
+        margin: 0 7px 2px 0;
+      }
+      .arrows {
+        gap: 12px;
+        margin-bottom: 31px;
+      }
+      .arrows button {
+        width: 52px;
+        height: 52px;
+      }
+      .arrows svg {
+        width: 24px;
+        height: 24px;
+      }
+      header,
+      section,
+      footer {
+        transition: opacity 0.25s;
+      }
+      .clean header,
+      .clean section,
+      .clean footer,
+      .clean:before {
+        opacity: 0;
+        visibility: hidden;
+      }
+      #restore {
+        display: none;
+        position: absolute;
+        right: var(--edge);
+        top: var(--edge);
+        background: #0909194a;
+      }
+      .clean #restore {
+        display: flex;
+      }
+      .mobile {
+        display: none;
+      }
+      @media (max-width: 800px) {
+        body {
+          --edge: 6vw;
+          --bottom: 5vh;
+        }
+        .brand {
+          font-size: 16px;
+          gap: 9px;
+        }
+        .brand svg {
+          width: 31px;
+          height: 31px;
+        }
+        .brand span {
+          display: none;
+        }
+        .arrows button {
+          width: 41px;
+          height: 41px;
+        }
+        .arrows {
+          gap: 8px;
+        }
+        button,
+        a {
+          height: 38px;
+          width: 38px;
+        }
+        a {
+          width: auto;
+          padding: 0 16px;
+          margin-left: 0;
+          font-size: 13px;
+        }
+        .bar {
+          gap: 7px;
+        }
+      }
+      @media (max-width: 900px) and (orientation: portrait) {
+        #art {
+          width: 100%;
+          top: -24%;
+          height: 124%;
+        }
+        main:before {
+          background: linear-gradient(
+            #04061199,
+            transparent 24%,
+            transparent 44%,
+            #040511b0 80%,
+            #040511fc
+          );
+        }
+        main {
+          background: #080611;
+        }
+        header {
+          top: max(env(safe-area-inset-top), 4vh);
+        }
+        #strip {
+          width: 100%;
+          justify-content: space-between;
+          gap: 0;
+        }
+        #strip canvas {
+          width: 15.4vw;
+          height: 12vw;
+          border-radius: 6px;
+        }
+        #strip button {
+          font-size: clamp(10px, 2.8vw, 13px);
+          gap: 8px;
+          letter-spacing: 0;
+          text-align: center;
+        }
+        #strip button[aria-pressed='true'] span:before {
+          display: none;
+        }
+        section {
+          top: auto;
+          bottom: calc(var(--bottom) + 12vw + 75px);
+          transform: none;
+        }
+        .marker {
+          font-size: 11px;
+          gap: 9px;
+        }
+        #track {
+          width: 54px;
+        }
+        h1 {
+          font-size: clamp(36px, 10.4vw, 58px);
+          margin: 14px 0 8px;
+        }
+        #english {
+          font-size: 10px;
+          margin: 0 0 0 2px;
+        }
+        .hint {
+          font-size: 11px;
+          margin: 18px 0 0;
+          gap: 6px;
+        }
+        .desktop {
+          display: none;
+        }
+        .mobile {
+          display: inline;
+        }
+        .arrows {
+          position: absolute;
+          right: 0;
+          bottom: calc(12vw + 107px);
+          margin: 0;
+        }
+        .arrows button {
+          width: 36px;
+          height: 36px;
+        }
+        .arrows svg {
+          width: 18px;
+        }
+        .brand {
+          font-size: 13px;
+          gap: 6px;
+        }
+        .brand svg {
+          width: 26px;
+          height: 26px;
+        }
+        .bar {
+          gap: 6px;
+        }
+        button,
+        a {
+          width: 34px;
+          height: 34px;
+        }
+        button svg,
+        a svg {
+          width: 16px;
+          height: 16px;
+        }
+        a {
+          width: auto;
+          gap: 4px;
+          font-size: 12px;
+          padding: 0 10px;
+        }
+      }
+      @media (max-width: 375px) {
+        .brand {
+          font-size: 11px;
+        }
+        .brand svg {
+          width: 21px;
+        }
+        .bar {
+          gap: 4px;
+        }
+        header button {
+          width: 30px;
+          height: 30px;
+        }
+        a {
+          padding: 0 9px;
+          height: 30px;
+          font-size: 11px;
+        }
+      }
+      @media (max-height: 565px) and (orientation: landscape) {
+        header {
+          top: 4vh;
+        }
+        footer {
+          bottom: 4vh;
+        }
+        header button,
+        header a {
+          height: 32px;
+        }
+        header button {
+          width: 32px;
+        }
+        section {
+          top: 46%;
+        }
+        h1 {
+          font-size: 9vh;
+          margin: 10px 0;
+        }
+        .hint {
+          display: none;
+        }
+        #strip canvas {
+          height: 12vh;
+          width: 10vw;
+        }
+        #strip button {
+          font-size: 11px;
+          gap: 3px;
+        }
+        .arrows {
+          margin-bottom: 18px;
+        }
+        .arrows button {
+          width: 34px;
+          height: 34px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main id="gallery">
+      <canvas id="art" aria-label="动态特效"></canvas>
+      <header>
+        <div class="brand">
+          <svg
+            viewBox="0 0 44 44"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <ellipse cx="22" cy="22" rx="9" ry="20" />
+            <ellipse cx="22" cy="22" rx="9" ry="20" transform="rotate(45 22 22)" />
+            <ellipse cx="22" cy="22" rx="9" ry="20" transform="rotate(90 22 22)" />
+            <ellipse cx="22" cy="22" rx="9" ry="20" transform="rotate(135 22 22)" /></svg
+          >SPECTRA<span>魔方特效展厅</span>
+        </div>
+        <div class="bar">
+          <button id="toggle" title="暂停">
+            <svg viewBox="0 0 24 24"><path id="playIcon" d="M8 5v14M16 5v14" /></svg>
+          </button>
+          <button id="hide" aria-label="隐藏界面" title="隐藏界面">
+            <svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg>
+          </button>
+          <button id="download" title="保存当前画面 PNG" aria-label="保存当前画面 PNG">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg>
+          </button>
+          <a id="edit" href="index.html#shader"
+            >编辑特效<svg viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+        </div>
+      </header>
+      <section aria-live="polite">
+        <div class="marker">
+          <span id="index"></span>
+          <div id="track"><div id="fill"></div></div>
+          <span class="total">05</span>
+        </div>
+        <h1 id="title"></h1>
+        <p id="english" lang="en"></p>
+        <div class="hint">
+          <svg viewBox="0 0 24 24">
+            <path d="m5 4 15 10-7 .5-3.5 6.5L5 4Zm9 0 1-2m3 5 3-1M4 13l-2 1" /></svg
+          ><span class="desktop">移动指针，扰动光影</span
+          ><span class="mobile">滑动指尖，扰动光影</span>
+        </div>
+      </section>
+      <footer>
+        <div id="strip" role="group" aria-label="选择特效"></div>
+        <div class="bar arrows">
+          <button id="prev" aria-label="上一个效果">
+            <svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+          </button>
+          <button id="next" aria-label="下一个效果">
+            <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
+          </button>
+        </div>
+      </footer>
+      <button id="restore" aria-label="显示界面" title="显示界面">
+        <svg viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5" /></svg>
+      </button>
+    </main>
+    <script>
+      /* SHADERS */
+    </script>
+    <script>
+      const $ = (id) => document.getElementById(id);
+      const art = $('art'),
+        root = $('gallery');
+      const effects = ['energyVortex', 'liquidMetal', 'fluidGradient', 'silk', 'starTunnel'];
+      const en = ['Energy Vortex', 'Liquid Metal', 'Fluid Gradient', 'Motion Silk', 'Star Tunnel'];
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let chosen = -1,
+        playing = !reduced.matches,
+        elapsed = 0,
+        start,
+        last = 0,
+        raf = 0;
+      function tick(now) {
+        if (!playing) return;
+        if (now - last >= 33) {
+          last = now;
+          art.drawGraphics(elapsed + (now - start) / 1000, true);
+        }
+        raf = requestAnimationFrame(tick);
+      }
+      function play(active) {
+        if (raf) {
+          cancelAnimationFrame(raf);
+          elapsed += (performance.now() - start) / 1000;
+          raf = 0;
+        }
+        playing = active;
+        $('toggle').title = active ? '暂停' : '播放';
+        $('toggle').setAttribute('aria-label', $('toggle').title);
+        $('playIcon').setAttribute('d', active ? 'M8 5v14M16 5v14' : 'M7 4v16l13-8Z');
+        if (active && !document.hidden) {
+          start = performance.now();
+          raf = requestAnimationFrame(tick);
+        } else art.drawGraphics(elapsed);
+      }
+      function choose(i) {
+        i = (i + effects.length) % effects.length;
+        if (i === chosen) return;
+        chosen = i;
+        const effect = effects[i],
+          name = ShaderRender.names[effect];
+        $('title').textContent = name;
+        $('english').textContent = en[i];
+        $('edit').href = 'index.html#shader/' + effect;
+        $('index').textContent = String(i + 1).padStart(2, '0');
+        $('fill').style.width = (i + 1) * 20 + '%';
+        Array.from($('strip').children).forEach((b, k) => b.setAttribute('aria-pressed', i === k));
+        art.setAttribute('aria-label', name);
+        if (raf) cancelAnimationFrame(raf);
+        raf = 0;
+        elapsed = 0;
+        ShaderRender.mount(art, { effect });
+        play(playing);
+      }
+      function size() {
+        const w = art.clientWidth,
+          h = art.clientHeight;
+        const scale = Math.min(
+          2,
+          devicePixelRatio,
+          2304 / Math.max(w, h),
+          Math.sqrt(3200000 / (w * h)),
+        );
+        const width = Math.max(1, Math.round(w * scale)),
+          height = Math.max(1, Math.round(h * scale));
+        if (art.width === width && art.height === height) return;
+        art.width = width;
+        art.height = height;
+        if (chosen >= 0)
+          art.drawGraphics(elapsed + (raf ? (performance.now() - start) / 1000 : 0), playing);
+      }
+      for (const [i, effect] of effects.entries()) {
+        const button = document.createElement('button'),
+          label = document.createElement('span'),
+          thumb = document.createElement('canvas');
+        thumb.width = 280;
+        thumb.height = 162;
+        label.textContent = ShaderRender.names[effect];
+        button.append(thumb, label);
+        button.onclick = () => choose(i);
+        $('strip').append(button);
+        ShaderRender.mount(thumb, { effect, interaction: 'none' });
+      }
+      size();
+      choose(Math.max(0, effects.indexOf(location.hash.slice(1))));
+      ShaderRender.wire(root);
+      new ResizeObserver(size).observe(art);
+      $('toggle').onclick = () => play(!playing);
+      $('prev').onclick = () => choose(chosen - 1);
+      $('next').onclick = () => choose(chosen + 1);
+      function clean(value) {
+        root.classList.toggle('clean', value);
+        $(value ? 'restore' : 'hide').focus({ preventScroll: true });
+      }
+      $('hide').onclick = () => clean(true);
+      $('restore').onclick = () => clean(false);
+      $('download').onclick = () => {
+        const effect = effects[chosen];
+        art.drawGraphics(elapsed + (raf ? (performance.now() - start) / 1000 : 0));
+        const view = document.createElement('canvas');
+        const sx = art.width / art.clientWidth,
+          sy = art.height / art.clientHeight;
+        view.width = Math.round(root.clientWidth * sx);
+        view.height = Math.round(root.clientHeight * sy);
+        view
+          .getContext('2d')
+          .drawImage(art, Math.round(art.offsetLeft * sx), Math.round(art.offsetTop * sy));
+        view.toBlob((blob) => {
+          const a = document.createElement('a');
+          a.download = effect + '.png';
+          a.href = URL.createObjectURL(blob);
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        });
+      };
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') choose(chosen - 1);
+        if (e.key === 'ArrowRight') choose(chosen + 1);
+        if (e.key === 'Escape') clean(false);
+        if (e.code === 'Space' && !e.target.closest('button,a')) {
+          e.preventDefault();
+          play(!playing);
+        }
+      });
+      document.addEventListener('visibilitychange', () => play(playing));
+      reduced.addEventListener('change', (e) => play(!e.matches));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "id": "gallop",
+  "name": "骏启新程",
+  "component": "sceneContainer",
+  "layout": "vertical",
+  "clip": true,
+  "color": "#030C2E",
+  "theme": {
+    "gold": "#FFE5A6",
+    "ice": "#B2F7FF",
+    "blue": "#166AF7"
+  },
+  "children": [
+    {
+      "id": "intro",
+      "name": "标题组",
+      "component": "sceneContainer",
+      "padding": [
+        34,
+        12,
+        0,
+        12
+      ],
+      "gap": 8,
+      "children": [
+        {
+          "id": "edition",
+          "name": "刊号",
+          "component": "text",
+          "text": "✦　 新 春 特 刊　 /　 2 0 2 6 　✦",
+          "align": "center",
+          "color": "$gold",
+          "size": 11,
+          "tracking": 1
+        },
+        {
+          "id": "heading",
+          "name": "主标题",
+          "component": "text",
+          "text": "骏启新程",
+          "font": "serif",
+          "align": "center",
+          "color": "$gold",
+          "weight": 900,
+          "size": 57,
+          "lineHeight": 1.28,
+          "tracking": 5,
+          "responsive": [
+            {
+              "min": 0,
+              "max": 364,
+              "size": 49
+            }
+          ]
+        },
+        {
+          "id": "tagline",
+          "name": "副标题",
+          "component": "text",
+          "text": "乘 风 而 起　·　共 赴 山 海",
+          "color": "#DDEFFF",
+          "size": 13,
+          "align": "center",
+          "tracking": 2
+        }
+      ]
+    },
+    {
+      "id": "hero",
+      "name": "骏马与光效",
+      "component": "sceneContainer",
+      "height": 316,
+      "layout": "free",
+      "background": {
+        "id": "energy-001",
+        "name": "星核引力",
+        "component": "art",
+        "preset": "energy",
+        "width": 248,
+        "height": 172,
+        "color": "$blue",
+        "fit": "contain",
+        "accent": "$ice",
+        "opacity": 0.55
+      },
+      "decorations": [
+        {
+          "id": "ribbon-001",
+          "name": "环绕光带 · 后",
+          "component": "art",
+          "preset": "ribbon",
+          "width": "100%",
+          "height": 245,
+          "color": "#FF7330",
+          "fit": "contain",
+          "accent": "#FFE3A0",
+          "rotate": -12,
+          "opacity": 0.7,
+          "anchor": "center",
+          "offset": [
+            0,
+            -22
+          ]
+        },
+        {
+          "id": "crystal-horse-001",
+          "name": "冰晶骏马",
+          "component": "art",
+          "preset": "crystal-horse",
+          "width": "94%",
+          "height": 268,
+          "color": "$blue",
+          "fit": "contain",
+          "accent": "$ice",
+          "rotate": -6,
+          "anchor": "center",
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "ribbon-001-1",
+          "name": "环绕光带 · 前",
+          "component": "art",
+          "preset": "ribbon",
+          "width": "100%",
+          "height": 160,
+          "color": "#FF7330",
+          "fit": "stretch",
+          "accent": "#FFE3A0",
+          "rotate": -4,
+          "opacity": 0.95,
+          "anchor": "bottom",
+          "offset": [
+            0,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "祝福语",
+      "component": "sceneContainer",
+      "gap": 9,
+      "padding": [
+        0,
+        25,
+        36,
+        25
+      ],
+      "children": [
+        {
+          "id": "divider-001",
+          "name": "星芒分割线",
+          "component": "art",
+          "preset": "divider",
+          "width": "100%",
+          "height": 64,
+          "color": "#CC7739",
+          "fit": "contain",
+          "accent": "#FFF0B8"
+        },
+        {
+          "id": "wish",
+          "name": "新年寄语",
+          "component": "text",
+          "text": "愿你心之所向，皆是坦途",
+          "color": "$gold",
+          "weight": 700,
+          "tracking": 1,
+          "size": 19,
+          "align": "center"
+        },
+        {
+          "id": "caption",
+          "name": "英文祝福",
+          "component": "text",
+          "text": "Happy Lunar New Year",
+          "color": "#A8CAFF",
+          "align": "center",
+          "font": "serif",
+          "italic": true,
+          "size": 17
+        }
+      ]
+    }
+  ],
+  "background": {
+    "id": "silk-001",
+    "name": "碧海丝绸",
+    "component": "art",
+    "preset": "silk",
+    "width": 390,
+    "height": 270,
+    "color": "#020625",
+    "fit": "stretch",
+    "accent": "#16429A",
+    "opacity": 0.48
+  }
+}

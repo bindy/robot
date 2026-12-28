@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "typePoster",
+  "name": "冰蓝银铬 · 艺术字",
+  "component": "sceneContainer",
+  "designWidth": 768,
+  "height": 448,
+  "layout": "free",
+  "clip": true,
+  "background": {
+    "component": "art",
+    "id": "paper",
+    "name": "海报底纹",
+    "preset": "midnight"
+  },
+  "children": [
+    {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "破浪而上",
+      "material": "silver",
+      "color": "#66BBFF",
+      "accent": "#FFFFFF",
+      "width": 634,
+      "height": 236,
+      "size": 163,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "line",
+      "slant": 12,
+      "font": "sans",
+      "depth": 6,
+      "outline": 1.1,
+      "tracking": 4,
+      "motion": "lift",
+      "anchor": "center"
+    }
+  ]
+}

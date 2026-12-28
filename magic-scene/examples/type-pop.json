@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "typePoster",
+  "name": "撞色漫画 · 艺术字",
+  "component": "sceneContainer",
+  "designWidth": 768,
+  "height": 448,
+  "layout": "free",
+  "clip": true,
+  "background": {
+    "component": "art",
+    "id": "paper",
+    "name": "海报底纹",
+    "preset": "popPrint"
+  },
+  "children": [
+    {
+      "component": "creativeText",
+      "id": "lettering",
+      "name": "艺术标题",
+      "text": "潮流玩家",
+      "material": "pop",
+      "color": "#FFE940",
+      "accent": "#FF4F2D",
+      "width": 634,
+      "height": 236,
+      "size": 163,
+      "weight": 900,
+      "maxLines": 1,
+      "autoFit": true,
+      "shape": "arc",
+      "bend": -22,
+      "slant": 9,
+      "font": "sans",
+      "depth": 10,
+      "outline": 2.8,
+      "tracking": 6,
+      "motion": "pulse",
+      "anchor": "center"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; frame-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'"
+    />
+    <title>魔方 · 场景实验室</title>
+    <style>
+      /* CSS */
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="31" height="32" viewBox="0 0 32 32" fill="none">
+          <path fill="#5858EB" d="M16 1 30 8.5 16 16 2 8.5Z" />
+          <path fill="#3132BA" d="M2 11 15 18 15 31 2 24Z" />
+          <path fill="#8286FA" d="M30 11 17 18 17 31 30 24Z" />
+          <path fill="white" d="m15.9 6 5 2.6-5 2.7-5-2.7Z" /></svg
+        >魔方
+      </div>
+      <span class="slash">/</span><b class="product">场景实验室</b><span class="version">2.6</span>
+      <div class="grow"></div>
+      <button id="typeOpen" data-icon="creativeText" title="艺术字工坊">艺术字</button>
+      <button id="shaderOpen" data-icon="shaderRender" title="特效工坊 · 液态金属">特效工坊</button>
+      <button id="interactionOpen" data-icon="pointer" title="交互工坊 · 载入星光宝藏">
+        交互工坊
+      </button>
+      <button id="directorOpen" data-icon="director" title="动画导演 · 载入滚动周报">
+        动画导演
+      </button>
+      <button id="composerOpen" data-icon="imageComposer" title="图片合成">图片合成</button>
+      <button id="graphicsOpen" data-icon="tune">图形工坊</button>
+      <button id="libraryOpen" data-icon="library">素材库</button>
+      <button id="undo" title="撤销 (Ctrl/⌘ Z)" data-icon="undo"></button
+      ><button id="redo" title="重做" data-icon="redo"></button>
+      <i class="divider"></i>
+      <button id="reset" data-icon="reset" title="重置示例"><span>重置</span></button>
+      <button id="export" data-icon="download" class="primary" title="导出 JSON">导出 JSON</button>
+    </header>
+    <main>
+      <aside id="left">
+        <div class="bar">
+          <strong>图层</strong><span id="count"></span>
+          <div class="grow"></div>
+          <button hidden id="addGraphic" data-icon="plus">节点</button
+          ><button id="fold" title="折叠所有分组" data-icon="fold"></button>
+        </div>
+        <div id="tree"></div>
+        <div id="diagnostics">
+          <button id="check">
+            <span id="health"></span><strong>布局检查</strong>
+            <div class="grow"></div>
+            <span id="healthText"></span><span id="chev"></span>
+          </button>
+          <div id="issues" hidden></div>
+        </div>
+      </aside>
+      <section id="middle">
+        <div class="bar toolbar">
+          <span id="device"></span>
+          <select id="width" aria-label="画布宽度">
+            <option value="320">320 px</option>
+            <option value="390" selected>390 px</option>
+            <option value="768">768 px</option>
+            <option value="1024">1024 px</option>
+          </select>
+          <button id="fundOpen" title="载入基金分红投教长图">投教长图</button>
+          <button id="fundPng" title="导出 2 倍尺寸的 PNG 长图" hidden>导出长图</button>
+          <button id="weeklyOpen" title="载入周报示例">周报示例</button
+          ><button id="saveH5" hidden>导出 H5</button>
+          <div class="grow"></div>
+          <button hidden id="compare" data-icon="compare" aria-pressed="false" title="对比原图">
+            <span>原图对比</span>
+          </button>
+          <button id="minus" title="缩小" data-icon="minus"></button
+          ><button id="zoom" title="切换实际尺寸与适应画布"></button
+          ><button id="plus" title="放大" data-icon="plus"></button> <i class="divider"></i
+          ><button id="fit" title="适应画布" data-icon="fit"></button>
+        </div>
+        <div id="stage">
+          <div id="frame">
+            <div id="viewport"><div id="scene"></div></div>
+            <div id="outline" hidden></div>
+            <div id="caption"></div>
+          </div>
+        </div>
+        <section hidden id="director" aria-label="动画时间轴">
+          <div class="transport">
+            <button id="timelinePlay" title="播放"></button>
+            <button id="timelineReset" data-icon="reset" title="回到开头"></button>
+            <output id="timelineTime">0.00</output><span id="timelineLength"></span>
+            <div class="grow"></div>
+            <button
+              id="focusLayer"
+              title="只看选中图层的轨道"
+              aria-pressed="false"
+              data-icon="layers"
+            >
+              筛选
+            </button>
+            <button id="addTrack" data-icon="plus">轨道</button>
+            <button id="watch" data-icon="phone">预览 H5</button>
+            <button id="collapseTimeline" data-icon="down" title="折叠时间轴"></button>
+          </div>
+          <div id="ruler">
+            <span id="laneCount"></span>
+            <div id="ticks"></div>
+          </div>
+          <div id="lanes"></div>
+        </section>
+        <div hidden id="interactionBar">
+          <output id="interactionStatus" aria-live="polite"></output>
+          <button id="restartTrial" data-icon="reset" title="重新试玩" hidden></button>
+          <button id="trial" class="primary" data-icon="pointer"><span>画布试玩</span></button>
+          <button id="tryInteraction" data-icon="phone">预览 H5</button>
+        </div>
+        <div hidden id="motionBar">
+          <button id="motionPlay" title="播放"></button
+          ><button id="motionReset" title="回到开头" data-icon="reset"></button
+          ><span class="meta">动画预览</span
+          ><input
+            aria-label="动画时间"
+            type="range"
+            id="motionPos"
+            min="0"
+            max="10"
+            step="0.01"
+            value="0"
+          /><output id="motionTime">0.00 s</output>
+        </div>
+      </section>
+      <aside id="right">
+        <div class="bar tabs">
+          <button id="properties" class="active">属性</button
+          ><button id="effectsTab" data-icon="director">动效</button
+          ><button id="interactionTab" data-icon="pointer">交互</button
+          ><button id="json" data-icon="code">JSON</button>
+        </div>
+        <div id="inspector"></div>
+        <div id="editor" hidden>
+          <div class="description">完整场景配置</div>
+          <textarea id="source" spellcheck="false" aria-label="场景 JSON"></textarea>
+          <div role="alert" id="error"></div>
+          <div class="row">
+            <button class="secondary" id="discard">放弃修改</button
+            ><button class="primary" id="apply">应用配置</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+    <nav>
+      <button data-pane="left" data-icon="layers">图层</button
+      ><button data-pane="middle" data-icon="fit" class="active">画布</button
+      ><button data-pane="right" data-icon="tune">属性</button>
+    </nav>
+    <!-- TYPE -->
+    <section id="library" hidden aria-label="素材库">
+      <div class="libraryHead">
+        <div id="libBrand" class="brand">魔方</div>
+        <span class="slash">/</span><b class="product">素材库</b>
+        <div class="grow"></div>
+        <button id="back" class="secondary" data-icon="back">返回画布</button>
+      </div>
+      <div id="shelf">
+        <div class="libTools">
+          <h1>视觉素材</h1>
+          <span id="assetCount"></span>
+          <div class="grow"></div>
+          <label class="finder"
+            ><span id="findIcon"></span
+            ><input
+              id="query"
+              type="search"
+              placeholder="搜索素材、标签或编号"
+              aria-label="搜索素材"
+          /></label>
+          <button id="showcase" data-icon="layers">组合示例</button>
+          <button class="secondary" id="import" data-icon="upload">导入素材</button>
+          <input type="file" accept=".json,application/json" id="importFile" multiple hidden />
+        </div>
+        <div id="filters"></div>
+        <div id="results"></div>
+        <div id="empty" hidden></div>
+      </div>
+    </section>
+    <dialog id="filmDialog" aria-label="H5 预览">
+      <div class="transport">
+        <strong>H5 预览</strong>
+        <div class="grow"></div>
+        <button id="watchAgain" data-icon="reset">重播</button
+        ><button class="close" data-icon="close" aria-label="关闭"></button>
+      </div>
+      <iframe id="film" sandbox="allow-scripts" title="H5 场景预览"></iframe>
+    </dialog>
+    <dialog id="nodeDialog">
+      <button id="nodeClose" class="close" data-icon="close" aria-label="关闭"></button>
+      <h2>添加图形节点</h2>
+      <div id="nodeChoices"></div>
+    </dialog>
+    <dialog id="assetDialog" aria-labelledby="assetName">
+      <button class="close" data-icon="close" aria-label="关闭"></button>
+      <div class="assetBody">
+        <div class="assetLeft">
+          <div id="assetBig"></div>
+          <div class="row underArt">
+            <button id="clearBG" class="textButton">透明底</button>
+            <div class="grow"></div>
+            <button hidden id="editType" data-icon="creativeText">编辑艺术字</button>
+            <button hidden id="editShader" data-icon="shaderRender">编辑特效</button>
+            <button hidden id="editImage" data-icon="imageComposer">编辑合成</button>
+            <button hidden id="editNodes" data-icon="tune">编辑节点</button
+            ><button id="downloadPng" data-icon="download">PNG</button>
+            <button id="downloadAsset" data-icon="download">JSON</button>
+          </div>
+          <div id="tagList"></div>
+          <div class="row provenance">
+            <span id="assetCode"></span>
+            <div class="grow"></div>
+            <button id="removeAsset" hidden>移除本地素材</button>
+          </div>
+        </div>
+        <div class="assetRight">
+          <h2 id="assetName"></h2>
+          <div id="paletteOptions"></div>
+          <div id="assetOptions"></div>
+          <label>目标容器<select id="parentId"></select></label>
+          <label
+            >插入位置<select id="assetRole">
+              <option value="decorations">前景装饰</option>
+              <option value="children">内容层</option>
+              <option value="background">容器背景</option>
+            </select></label
+          >
+          <label id="assetAnchorLabel">定位锚点<select id="assetAnchor"></select></label>
+          <div role="alert" class="libError" id="assetError"></div>
+          <button id="insert" class="primary" data-icon="plus">插入画布</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="saveDialog" aria-labelledby="saveHeading">
+      <button class="close" data-icon="close" aria-label="关闭"></button>
+      <form id="saveForm">
+        <h2 id="saveHeading">存为素材</h2>
+        <label>素材名称<input id="saveName" required maxlength="60" /></label>
+        <label>分类<select id="saveCategory"></select></label>
+        <label>关键词<input id="saveTags" placeholder="用空格或逗号分隔" maxlength="200" /></label>
+        <div class="description">
+          在此浏览器中保存当前图层的副本，含子图层和当前主题色。可在素材库下载 JSON 备份。
+        </div>
+        <div role="alert" class="libError" id="saveError"></div>
+        <button class="primary" type="submit">保存到本地素材库</button>
+      </form>
+    </dialog>
+    <input type="file" accept="image/png,image/jpeg,image/webp" id="pictureFile" hidden />
+    <div id="toast" role="status" hidden></div>
+    <script id="engine">
+      /* ENGINE */
+    </script>
+    <script>
+      /* JS */
+    </script>
+  </body>
+</html>
