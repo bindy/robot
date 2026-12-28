@@ -2,6 +2,8 @@
 
 用于评估 sceneContainer 与 Agent 局部预览能否解决长文案改版问题。当前没有接入魔方源码或业务服务。所有配置都是提案，不应直接导入生产编辑器。
 
+[开发聊天记录（公开整理版）](docs/chat-history.md) · [最初的创作需求与 JSON 提案](docs/initial-request.md) · [Rust 与 WASM 讨论](docs/chat-history.md#wasm)
+
 ## 从 Git 启动
 
 在本目录用 Python 3.11 或更高版本执行以下命令。构建仅依赖标准库，生成的 `dist/` 目录由本地构建产生。
